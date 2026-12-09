@@ -196,5 +196,22 @@
       "Faites préciser les modules disponibles, l’accompagnement proposé et les conditions de facturation."
     ]
   ],
-  "pricingLink": "Consulter les tarifs"
+  "pricingLink": "Consulter les tarifs",
+  "captureSource": "Interface en français · Données de test",
+  "enlarge": "Agrandir la capture",
+  "captures": {
+    "activity": [
+      "Tableau de bord · Mon activité",
+      "Le tableau de bord distingue le montant facturé, le solde à encaisser et les encaissements de l’année."
+    ],
+    "stock": [
+      "Stock · Contrôle des écarts",
+      "La ligne de test indique deux unités facturées, cinq reçues et trois restant à facturer."
+    ],
+    "cheques": [
+      "Trésorerie · Chèques et traites",
+      "Le registre de test présente des instruments encaissés et impayés, avec leur montant et leur échéance."
+    ]
+  },
+  "stockReading": "Dans la capture : 5 unités reçues, 2 facturées, 3 à facturer."
 }

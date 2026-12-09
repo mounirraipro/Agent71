@@ -11,7 +11,7 @@ export default function LegalPage({ type }) {
     <InfoHeader />
     <main id="main" tabIndex="-1">
       <section className="legal-hero">
-        <img src="/art/legal-trust-archive.png" alt="" width="1880" height="868" />
+        <img src="/art/legal-trust-archive.webp" alt="" width="1880" height="868" />
         <div><span className="legal-hero-icon"><Icon aria-hidden="true" /></span>
           <h1>{privacy ? t.privacyTitle : t.termsTitle}</h1>
           <p>{privacy ? t.privacyDesc : t.termsDesc}</p><small>{t.effective}</small>

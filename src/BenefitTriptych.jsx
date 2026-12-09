@@ -1,20 +1,21 @@
-import { MessagesSquare, PackageCheck, Landmark, ArrowRight } from 'lucide-react'
-import BanknoteArt from './BanknoteArt'
+import { ArrowRight } from 'lucide-react'
+import ProductCapture from './ProductCapture'
 import { useI18n } from './i18n'
 
 export default function BenefitTriptych() {
   const { t } = useI18n()
-  return <section className="work-section" id="benefits">
-    <BanknoteArt variant="rural" className="currency-art--benefits" />
-    <div className="work-inner">
-      <h2>{t.workTitle}</h2>
-      <div className="work-cards">
-        {[[MessagesSquare, t.chatTitle, t.chatText], [PackageCheck, t.goodsTitle, t.goodsText], [Landmark, t.cashTitle, t.cashText]]
-          .map(([Icon, title, body]) => <article key={title}>
-            <Icon aria-hidden="true" /><h3>{title}</h3><p>{body}</p>
-          </article>)}
+  return <section className="fieldwork" id="benefits">
+    <div className="measure">
+      <header><h2>{t.workTitle}</h2><a className="text-link" href="/start.html#modules">{t.scopeLink}<ArrowRight aria-hidden="true" /></a></header>
+      <div className="work-spread">
+        <article><p className="kicker">{t.stock}</p><h3>{t.goodsTitle}</h3>
+          <p>{t.goodsText}</p><p>{t.discrepText}</p><p className="stock-reading">{t.stockReading}</p></article>
+        <ProductCapture view="stock" />
       </div>
-      <a className="text-link" href="/start.html#modules">{t.scopeLink}<ArrowRight aria-hidden="true" /></a>
+      <div className="work-spread">
+        <article><p className="kicker">{t.finance}</p><h3>{t.cashTitle}</h3><p>{t.cashText}</p></article>
+        <ProductCapture view="cheques" />
+      </div>
     </div>
   </section>
 }

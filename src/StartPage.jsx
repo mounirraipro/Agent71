@@ -54,7 +54,6 @@ export default function StartPage() {
         <DocumentFlow />
       </section>
       <section className="scope-section" id="modules" tabIndex="-1">
-        <BanknoteArt variant="rural" className="currency-art--scope" />
         <div className="scope-heading"><div><h2>{t.modules}</h2><p>{t.modIntro}</p></div><aside>{t.status}</aside></div>
         <ProductExplorer />
         <a className="text-link scope-pricing" href="/pricing.html">{t.pricingLink}<ArrowRight aria-hidden="true" /></a>

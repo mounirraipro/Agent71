@@ -196,5 +196,22 @@
       "Ask which modules are available, what help is offered and which billing terms would apply."
     ]
   ],
-  "pricingLink": "Explore pricing"
+  "pricingLink": "Explore pricing",
+  "captureSource": "French interface · Test data",
+  "enlarge": "Enlarge screenshot",
+  "captures": {
+    "activity": [
+      "Dashboard · My activity",
+      "The dashboard distinguishes monthly invoicing, outstanding balances and receipts for the year."
+    ],
+    "stock": [
+      "Inventory · Discrepancy report",
+      "The test row shows two units invoiced, five received and three still to invoice."
+    ],
+    "cheques": [
+      "Treasury · Cheques and bills",
+      "The test register shows cleared and unpaid instruments with amounts and due dates."
+    ]
+  },
+  "stockReading": "In the screenshot, 5 units were received, 2 were invoiced and 3 remain to invoice."
 }
