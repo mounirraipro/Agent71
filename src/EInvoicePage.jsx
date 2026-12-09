@@ -1,5 +1,4 @@
 import { ArrowRight, FileText, Fingerprint, ListChecks, Files } from 'lucide-react'
-import { Amount } from './DocumentFlow'
 import { InfoFooter, InfoHeader } from './InfoPageChrome'
 import { useI18n } from './i18n'
 
@@ -9,7 +8,7 @@ const sources = [
 ]
 
 export default function EInvoicePage() {
-  const { t } = useI18n()
+  const { language, t } = useI18n()
   return <div className="info-page einvoice-page">
     <InfoHeader />
     <main id="main" tabIndex="-1">
@@ -22,9 +21,7 @@ export default function EInvoicePage() {
         <figure className="document-flow export-sample">
           <figcaption><FileText aria-hidden="true" />{t.sample}</figcaption>
           <div className="sample-sheet"><p className="kicker">{t.invoice}</p><h2><bdi dir="ltr">FAC-EX-01</bdi></h2>
-            <div><span>{t.seller}</span><bdi>Détroit</bdi></div>
-            <div><span>{t.buyer}</span><bdi>Circuit</bdi></div>
-            <div><span>{t.invoiceAmount}</span><Amount /></div></div>
+            <div><span>{t.invoiceAmount}</span><bdi dir="ltr">{new Intl.NumberFormat(language).format(2400)} MAD</bdi></div></div>
           <p>{t.invoiceFields}. {t.noExchange}</p>
         </figure>
       </section>

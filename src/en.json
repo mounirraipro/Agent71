@@ -1,10 +1,10 @@
 {
-  "homeTitle": "From quote to collection",
-  "homeAccent": "Follow every document.",
-  "homeIntro": "An ERP for Moroccan businesses. Follow a sale between partners, from the order and handover of goods through to bank reconciliation.",
-  "homeMeta": "Agent 71 | From quote to collection",
-  "scopeMeta": "Workflows and modules | Agent 71",
-  "scopeDesc": "Explore sales, stock, treasury and accounting review workflows tested in development.",
+  "homeTitle": "From Excel to Agent71.",
+  "homeAccent": "One shared workspace.",
+  "homeIntro": "An ERP for Moroccan businesses. Your teams follow sales, stock and payments without retyping the same transaction into separate files.",
+  "homeMeta": "Agent71 | From Excel files to a shared ERP",
+  "scopeMeta": "Business modules and tools | Agent71",
+  "scopeDesc": "Explore the modules, core functions and shared tools in the Agent71 workspace.",
   "eiMeta": "E-invoicing in Morocco | Agent 71",
   "eiDesc": "Understand invoice data, preparing a structured export and what to check with the DGI.",
   "termsMeta": "Website terms of use | Agent 71",
@@ -16,55 +16,20 @@
   "open": "Open menu",
   "close": "Close menu",
   "lang": "Language",
-  "journey": "Workflow",
+  "journey": "Teamwork",
   "modules": "Modules",
   "ei": "E-invoicing",
-  "scope": "Product scope",
+  "scope": "Product catalogue",
   "terms": "Terms of use",
   "privacy": "Privacy",
   "demo": "Request a demo",
-  "view": "Follow the quote",
-  "demoIntro": "Which workflow would you like to see?",
-  "demoText": "Tell HikariTech what you’d like to try with your team. The link opens your email app, where you can review and send your request.",
+  "demoIntro": "Which team should the demo focus on?",
+  "demoText": "Tell HikariTech which teams and modules you’d like to see. The link opens your email app.",
   "mailAction": "Email HikariTech",
   "company": "About HikariTech",
   "sample": "Fictional example · Illustrative documents",
-  "quote": "Shared quote",
-  "accepted": "Accepted",
-  "buyer": "Buyer",
-  "seller": "Seller",
-  "po": "Purchase order",
-  "so": "Sales order",
-  "pending": "Draft awaiting approval",
-  "recorded": "Order created",
-  "caseTitle": "One quote, two orders",
-  "caseText": "Détroit shares a quote in its conversation with Circuit. When Circuit accepts, each partner can open its own order. Détroit can see the approval it still needs to complete.",
-  "status": "These workflows were tested in development. Ask HikariTech in a demo which ones your business can access.",
-  "workTitle": "After the order",
-  "chatTitle": "Keep the quote in the conversation",
-  "chatText": "Partners can share a quote or invoice in their chat and reopen the document they discussed.",
-  "goodsTitle": "Hand over the goods",
-  "goodsText": "With Stock enabled, the team checks quantities, hands over the goods and prepares a draft invoice. This flow also works with Deliveries switched off.",
-  "cashTitle": "Track deposits and cleared funds",
-  "cashText": "Track a cheque from receipt and deposit through to clearance. Bank reconciliation lets the team match entries against the statement.",
-  "scopeTitle": "Connected documents,",
-  "scopeAccent": "team by team.",
-  "modIntro": "Choose a team to see the documents and checks in its workflow.",
-  "sales": "Sales and purchasing",
-  "stock": "Stock and deliveries",
-  "finance": "Treasury",
-  "accounts": "Accounting review",
-  "delivery": "Optional deliveries",
-  "deliveryText": "For shipments that need tracking, the Deliveries workflow covers the mission, proof of delivery and incident follow-up.",
-  "discrep": "Stock discrepancy report",
-  "discrepText": "Compare quantities ordered, received and invoiced to see what still needs receiving or invoicing.",
-  "recon": "Bank reconciliation statement",
-  "reconText": "Keep the reconciliation as a PDF for reading or an XLSX workbook to review matched entries and differences.",
-  "statements": "Balance sheet and CPC",
-  "statementsText": "The balance sheet presents assets and liabilities. The income statement (CPC) presents revenue, expenses and the result for the period.",
-  "vat": "VAT review pack",
-  "vatText": "The VAT pack brings together a summary, workbook, supporting documents and checklist for the accountant. Filing the return is a separate step.",
-  "sampleAmount": "Quoted amount",
+  "scopeTitle": "Choose your modules.",
+  "scopeAccent": "Team by team.",
   "scopeLink": "Explore the modules",
   "eiHead": "Prepare the invoice",
   "eiAccent": "for e-invoicing.",
@@ -165,19 +130,12 @@
     ]
   ],
   "invoiceAmount": "Invoice amount",
-  "ocr": "Reading supplier invoices",
-  "ocrText": "If optical character recognition (OCR) is offered in your configuration, a team member must check the line items, taxes and total. Ask to see this review in the demo.",
-  "vatFiles": "Illustrative VAT pack contents",
-  "summary": "Period summary",
-  "workbook": "Review workbook",
-  "evidence": "Supporting documents",
-  "review": "Review checklist",
   "pricing": "Pricing",
   "pricingMeta": "Request a pricing quote | Agent 71",
   "pricingDesc": "Prepare an Agent 71 quote request by outlining the modules, teams and workflow you want to discuss with HikariTech.",
   "pricingTitle": "A quote for",
   "pricingAccent": "your business.",
-  "pricingIntro": "Start with the modules your team needs. Tell HikariTech which workflow you want to put in place, discuss its availability and ask for a written quote.",
+  "pricingIntro": "Start with your teams and the modules they need. HikariTech will review the scope with you and prepare a quote.",
   "priceRequest": "Request a quote",
   "pricingMailNote": "The link opens your email app. You can add details before sending your request.",
   "pricingMailBody": "Hello,\n\nI’d like a quote for Agent 71.\n\nWorkflows or modules of interest:\nTeams and sites involved:\nQuestions for the demo:\n",
@@ -197,21 +155,346 @@
     ]
   ],
   "pricingLink": "Explore pricing",
-  "captureSource": "French interface · Test data",
+  "captureSource": "Test capture · French interface",
   "enlarge": "Enlarge screenshot",
   "captures": {
     "activity": [
       "Dashboard · My activity",
-      "The dashboard distinguishes monthly invoicing, outstanding balances and receipts for the year."
+      "Amounts invoiced, outstanding and collected in the dashboard."
     ],
     "stock": [
       "Inventory · Discrepancy report",
-      "The test row shows two units invoiced, five received and three still to invoice."
+      "The row shows two units invoiced, five received and three still to invoice."
     ],
     "cheques": [
-      "Treasury · Cheques and bills",
-      "The test register shows cleared and unpaid instruments with amounts and due dates."
+      "Treasury · Cheque register",
+      "An excerpt showing amounts, due dates and cleared or unpaid status."
+    ],
+    "network": [
+      "Shared quote",
+      "The recipient can read the PDF, request a change or review the quote for acceptance."
+    ],
+    "order": [
+      "Purchasing · Accepted quote",
+      "The quote shows its accepted status and a link to open the order."
     ]
   },
-  "stockReading": "In the screenshot, 5 units were received, 2 were invoiced and 3 remain to invoice."
+  "scattered": "Separate tools",
+  "legacy": "Legacy software",
+  "teamLabel": "Inside your company",
+  "teamTitle": "From order to settlement.",
+  "teamIntro": "Choose a team to see the part of the work it handles.",
+  "steps": [
+    [
+      "Purchasing",
+      "Open the order",
+      "When a quote is accepted, the buyer can open the purchase order. The seller sees its own order and any pending approval."
+    ],
+    [
+      "Inventory",
+      "Check quantities",
+      "Five units received, two invoiced. The warehouse can see the three still to invoice."
+    ],
+    [
+      "Treasury",
+      "Check settlement",
+      "Treasury can distinguish a cleared cheque from an unpaid one and see when each was due."
+    ]
+  ],
+  "networkTitle": "A quote crosses company lines.",
+  "networkIntro": "Find a partner in the opt-in directory. Share a quote in your conversation. Each company keeps its own workspace.",
+  "yourCompany": "Your company",
+  "shareQuote": "Shares a version of the quote",
+  "yourPartner": "Your partner",
+  "decideQuote": "Requests a change or accepts",
+  "networkLink": "Explore partner exchanges",
+  "ecoLabel": "The Agent71 ecosystem",
+  "ecoTitle": "Access for each role.",
+  "roles": [
+    [
+      "Your team",
+      "Share a record, add a message and assign the next task to a colleague."
+    ],
+    [
+      "Your accountant",
+      "A mandate sets the scope and duration of access."
+    ],
+    [
+      "Your tools",
+      "An authorized connection gives an assistant access to the tools you select."
+    ]
+  ],
+  "networkNav": "Network",
+  "catalogNote": "These functions have been observed in development. Confirm module access and team permissions for your business during a demo.",
+  "familiesLabel": "Module families",
+  "families": {
+    "commercial": "Customers and sales",
+    "operations": "Purchasing and logistics",
+    "finance": "Finance and reporting",
+    "people": "People and scheduling",
+    "partners": "Network and partners",
+    "workspace": "Workspace tools"
+  },
+  "coreType": "Core function",
+  "toolType": "Tool or feature",
+  "moduleType": "Module",
+  "catalog": {
+    "crm": [
+      "CRM",
+      "See the next action for each prospect.",
+      [
+        "Opportunities",
+        "Portfolios",
+        "Follow-ups"
+      ]
+    ],
+    "quotes": [
+      "Quotes",
+      "Keep the accepted offer linked to the order and the rest of the sale.",
+      [
+        "Quote versions",
+        "Sales orders",
+        "Pending approvals",
+        "Delivery notes"
+      ]
+    ],
+    "subscriptions": [
+      "Customer subscriptions",
+      "Find service contracts due for renewal and instalments ready to invoice.",
+      [
+        "Service contracts",
+        "Billing dates",
+        "Renewals"
+      ]
+    ],
+    "pos": [
+      "Point of sale",
+      "Follow a counter sale from ticket to closing cash count.",
+      [
+        "Held tickets",
+        "Sessions and cash",
+        "Tables and kitchen"
+      ]
+    ],
+    "clients": [
+      "Customer records",
+      "Keep contact details and business identifiers on one record.",
+      [
+        "Contacts",
+        "Addresses",
+        "History"
+      ]
+    ],
+    "products": [
+      "Products and services",
+      "Reuse items, units and prices on sales documents.",
+      [
+        "Catalogue",
+        "Packs and units",
+        "Barcodes"
+      ]
+    ],
+    "invoices": [
+      "Customer invoices",
+      "Trace invoices and corrections back to the sale.",
+      [
+        "Invoices",
+        "Credit notes",
+        "Returns"
+      ]
+    ],
+    "purchasing": [
+      "Purchasing",
+      "Match purchase orders, goods receipts and bills in the supplier record.",
+      [
+        "Suppliers",
+        "Goods receipts",
+        "Landed costs",
+        "PDF or photo capture with review"
+      ]
+    ],
+    "stock": [
+      "Inventory and warehouses",
+      "Check goods received or handed over before preparing the invoice, even with Deliveries turned off.",
+      [
+        "Locations and lots",
+        "Picking and transfers",
+        "Counts and discrepancies",
+        "Valuation"
+      ]
+    ],
+    "delivery": [
+      "Deliveries",
+      "Assign a transport mission and find the proof or incident that needs attention.",
+      [
+        "Missions and trips",
+        "Fleet and fuel",
+        "Proof and incidents",
+        "Transport billing"
+      ]
+    ],
+    "finance": [
+      "Finance",
+      "Connect settlements, entries and the files prepared for your accountant.",
+      [
+        "Treasury",
+        "Accounting",
+        "Tax"
+      ]
+    ],
+    "payments": [
+      "Customer receipts",
+      "See the amount collected and the outstanding balance on invoices.",
+      [
+        "Receipts",
+        "Balances",
+        "Due dates"
+      ]
+    ],
+    "reports": [
+      "Reporting",
+      "Read margins and results by activity or sales team.",
+      [
+        "Dashboards",
+        "Targets",
+        "Results history"
+      ]
+    ],
+    "bank": [
+      "Treasury and banking",
+      "Track a deposited cheque through clearance, then match it to the bank statement.",
+      [
+        "Supplier payments",
+        "Collections",
+        "PDF or XLSX reconciliation"
+      ]
+    ],
+    "books": [
+      "Accounting",
+      "Trace an entry back to its document and through to financial statements.",
+      [
+        "Journals and general ledger",
+        "Matching and fixed assets",
+        "Year-end close",
+        "Balance sheet and income statement"
+      ]
+    ],
+    "tax": [
+      "Tax workpapers",
+      "Gather supporting records in the VAT pack for accountant review. Filing is a separate step.",
+      [
+        "VAT pack",
+        "Corporate tax file",
+        "Tax rates"
+      ]
+    ],
+    "hr": [
+      "Human resources",
+      "Follow an employee from recruitment to payslip.",
+      [
+        "Contracts and training",
+        "Leave and attendance",
+        "Payroll and salaries payable",
+        "Expenses"
+      ]
+    ],
+    "planning": [
+      "Team scheduling",
+      "Plan the week’s shifts and publish them for the team.",
+      [
+        "Shifts",
+        "Weekly schedule"
+      ]
+    ],
+    "appointments": [
+      "Appointments",
+      "Book a time slot and find it in the calendar.",
+      [
+        "CRM calendar",
+        "Service bookings",
+        "Partner meetings"
+      ]
+    ],
+    "network": [
+      "Agent71 Network",
+      "Find a listed company and establish a relationship before sharing records.",
+      [
+        "Opt-in directory",
+        "Partner connections",
+        "Shared documents"
+      ]
+    ],
+    "exchanges": [
+      "Messaging",
+      "Share a quote or invoice with a partner. An accepted quote links the buyer’s purchase order to the seller’s sales order, including any pending approval.",
+      [
+        "Team messages",
+        "Partner conversations",
+        "Change requests"
+      ]
+    ],
+    "mandate": [
+      "Accountant mandate",
+      "Grant an external accountant access to a specific accounting file.",
+      [
+        "Scope",
+        "Duration",
+        "Revocation"
+      ]
+    ],
+    "approvals": [
+      "Approvals",
+      "See who needs to review a document and which task remains open.",
+      [
+        "Review steps",
+        "Tasks",
+        "Reminders"
+      ]
+    ],
+    "intelligence": [
+      "Agent71 Intelligence",
+      "Connect an assistant to authorized company tools, depending on configuration.",
+      [
+        "MCP connections",
+        "Read-only advice",
+        "Authorized actions",
+        "Activity log"
+      ]
+    ],
+    "documents": [
+      "Documents and templates",
+      "Design a template and find earlier versions of a document.",
+      [
+        "Layout editor",
+        "Numbering",
+        "PDF preview and export"
+      ]
+    ],
+    "roles": [
+      "Teams and access",
+      "Invite a colleague and set their permissions for each company.",
+      [
+        "Invitations",
+        "Roles",
+        "Workspace switching"
+      ]
+    ],
+    "support": [
+      "Support",
+      "Open a ticket and follow the replies in one place.",
+      [
+        "Requests",
+        "Replies",
+        "Temporary access by consent"
+      ]
+    ],
+    "referrals": [
+      "Referrals",
+      "Find your referral code and track invitations in the referral area.",
+      [
+        "Referral code",
+        "Invitation tracking"
+      ]
+    ]
+  }
 }

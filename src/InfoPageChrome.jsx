@@ -11,7 +11,7 @@ export function InfoHeader() {
   const [open, setOpen] = useState(false)
   const toggle = useRef(null)
   const close = () => setOpen(false)
-  const links = [['/#platform', t.journey], ['/start.html#modules', t.modules], ['/einvoicing.html', t.ei], ['/pricing.html', t.pricing]]
+  const links = [['/#platform', t.journey], ['/#network', t.networkNav], ['/start.html#modules', t.modules], ['/einvoicing.html', t.ei], ['/pricing.html', t.pricing]]
   function onEscape(event) {
     if (event.key === 'Escape' && open) {
       close()

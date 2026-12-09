@@ -7,5 +7,6 @@ import StartPage from './StartPage'
 import { I18nProvider } from './i18n'
 import './graphite.css'
 import './motion.css'
+import './story.css'
 
 createRoot(document.getElementById('root')).render(<StrictMode><I18nProvider><StartPage /></I18nProvider></StrictMode>)

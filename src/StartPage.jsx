@@ -1,63 +1,54 @@
 import { useState } from 'react'
-import { ArrowRight, Boxes, Calculator, Landmark, ShoppingCart } from 'lucide-react'
-import BanknoteArt from './BanknoteArt'
-import DocumentFlow from './DocumentFlow'
-import { InfoFooter, InfoHeader } from './InfoPageChrome'
+import { ArrowRight, Boxes, BriefcaseBusiness, Building2, ChevronDown, Landmark, Network, SlidersHorizontal, Store } from 'lucide-react'
+import { InfoHeader, InfoFooter } from './InfoPageChrome'
 import { useI18n } from './i18n'
+import { useStoryMotion } from './useStoryMotion'
 
-const areas = [
-  { label: 'sales', icon: ShoppingCart, accent: 'purple', sections: [['chatTitle', 'chatText'], ['caseTitle', 'caseText'], ['ocr', 'ocrText']] },
-  { label: 'stock', icon: Boxes, accent: 'green', sections: [['goodsTitle', 'goodsText'], ['delivery', 'deliveryText'], ['discrep', 'discrepText']] },
-  { label: 'finance', icon: Landmark, accent: 'orange', sections: [['cashTitle', 'cashText'], ['recon', 'reconText']] },
-  { label: 'accounts', icon: Calculator, accent: 'blue', sections: [['statements', 'statementsText'], ['vat', 'vatText']] },
+// Families organize the product settings catalogue, core capabilities and shared workspace tools.
+const families = [
+  ['commercial', Store, ['crm','quotes','subscriptions','pos','clients','products','invoices']],
+  ['operations', Boxes, ['purchasing','stock','delivery']],
+  ['finance', Landmark, ['finance','payments','reports','bank','books','tax']],
+  ['people', BriefcaseBusiness, ['hr','planning','appointments']],
+  ['partners', Network, ['network','exchanges','mandate']],
+  ['workspace', SlidersHorizontal, ['approvals','intelligence','documents','roles','support','referrals']],
 ]
-
-function ProductExplorer() {
-  const { t } = useI18n()
-  const [selected, setSelected] = useState(0)
-  const area = areas[selected]
-  return <div className={'product-explorer product-explorer--' + area.accent}>
-    <div className="product-index" role="group" aria-label={t.modules}>
-      {areas.map(({ label, icon: Icon }, i) => <button type="button" key={label}
-        className={selected === i ? 'is-active' : ''} aria-pressed={selected === i}
-        aria-controls="area-content" onClick={() => setSelected(i)}>
-        <Icon aria-hidden="true" /><span>{t[label]}</span><ArrowRight aria-hidden="true" />
-      </button>)}
-    </div>
-    <article id="area-content" className="product-stage" aria-live="polite" aria-atomic="true">
-      <h3>{t[area.label]}</h3>
-      {area.sections.map(([title, body]) => <section className="module-detail" key={title}>
-        <h4>{t[title]}</h4><p>{t[body]}</p>
-      </section>)}
-      {area.label === 'accounts' && <figure className="pack-sample">
-        <figcaption>{t.vatFiles}</figcaption>
-        <ul>{[t.summary, t.workbook, t.evidence, t.review].map(label => <li key={label}>{label}</li>)}</ul>
-      </figure>}
-    </article>
-  </div>
-}
+const core = new Set(['clients','products','invoices','payments'])
+const tools = new Set(['bank','books','tax','mandate','documents','roles','support','referrals'])
 
 export default function StartPage() {
   const { t } = useI18n()
+  const main = useStoryMotion()
+  const [key, select] = useState(() => {
+    const requested = new URLSearchParams(location.search).get('family')
+    return families.some(([id]) => id === requested) ? requested : 'commercial'
+  })
+  const [, Icon, items] = families.find(([id]) => id === key)
   return <div className="start-page">
     <InfoHeader />
-    <main id="main" tabIndex="-1">
-      <section className="start-hero">
-        <BanknoteArt variant="city" className="currency-art--start-hero" />
-        <div className="start-hero-copy">
-          <p className="kicker">{t.scope}</p>
-          <h1>{t.scopeTitle}<br /><em>{t.scopeAccent}</em></h1>
-          <p>{t.caseText}</p>
-          <div><a className="action-link" href="/#demo">{t.demo}</a>
-            <a className="text-link" href="#modules">{t.scopeLink}<ArrowRight aria-hidden="true" /></a></div>
+    <main id="main" tabIndex="-1" ref={main}>
+      <section className="catalog-cover">
+        <div className="story-material" data-parallax aria-hidden="true" />
+        <div className="measure"><p className="kicker">{t.scope}</p><h1>{t.scopeTitle}<br /><em>{t.scopeAccent}</em></h1>
+          <p>{t.scopeDesc}</p><a className="text-link" href="#modules">{t.scopeLink}<ArrowRight aria-hidden="true" /></a>
         </div>
-        <DocumentFlow />
       </section>
-      <section className="scope-section" id="modules" tabIndex="-1">
-        <div className="scope-heading"><div><h2>{t.modules}</h2><p>{t.modIntro}</p></div><aside>{t.status}</aside></div>
-        <ProductExplorer />
-        <a className="text-link scope-pricing" href="/pricing.html">{t.pricingLink}<ArrowRight aria-hidden="true" /></a>
+      <section className="catalog-section measure" id="modules" tabIndex="-1">
+        <div className="chapter-head" data-reveal><h2>{t.modules}</h2><p>{t.catalogNote}</p></div>
+        <div className="catalog-layout">
+          <div className="catalog-index" role="group" aria-label={t.familiesLabel}>
+            {families.map(([id, FamilyIcon]) => <button key={id} type="button" aria-controls="catalog-content" aria-pressed={key===id} onClick={() => select(id)}><FamilyIcon aria-hidden="true" />{t.families[id]}<ArrowRight aria-hidden="true" /></button>)}
+          </div>
+          <section id="catalog-content" className="catalog-content" aria-labelledby="family-title" key={key}>
+            <h3 id="family-title"><Icon aria-hidden="true" />{t.families[key]}</h3>
+            {items.map((id,i) => <details key={id} name="module-detail" open={i === 0}>
+              <summary><span>{t.catalog[id][0]}</span><small>{core.has(id) ? t.coreType : tools.has(id) ? t.toolType : t.moduleType}</small><ChevronDown aria-hidden="true" /></summary>
+              <div className="catalog-detail"><p>{t.catalog[id][1]}</p><ul>{t.catalog[id][2].map(label=><li key={label}>{label}</li>)}</ul></div>
+            </details>)}
+          </section>
+        </div>
       </section>
+      <aside className="guide-band measure"><Building2 aria-hidden="true" /><span>{t.demoIntro}</span><a className="action-link" href="/#demo">{t.demo}</a><a className="text-link" href="/pricing.html">{t.pricing}</a></aside>
     </main>
     <InfoFooter />
   </div>
