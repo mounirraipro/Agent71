@@ -1,10 +1,11 @@
-[data-motion="heading"] { will-change: transform, opacity; }
-[data-motion-card], [data-parallax], [data-motion-art] { will-change: transform; }
-
-@media (prefers-reduced-motion: reduce) {
-  [data-motion="heading"], [data-motion-card], [data-parallax], [data-motion-art] {
-    opacity: 1 !important;
-    transform: none !important;
-    clip-path: none !important;
+/* Keep text and fragment targets visible throughout the entrance. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero .currency-art img, .start-hero .currency-art img, .einvoice-page-hero .currency-art img {
+    animation: landscape-arrive 1.2s ease-out both;
   }
+  @keyframes landscape-arrive { from { scale: 1.035; } to { scale: 1; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

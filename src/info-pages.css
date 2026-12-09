@@ -1,3 +1,5 @@
+@layer base, details;
+@layer details {
 .info-page { min-width: 320px; overflow: hidden; color: #28282b; background: #f4f4f1; }
 .info-page h1, .info-page h2, .info-page h3, .info-page p { text-wrap: pretty; }
 .info-header { position: relative; z-index: 20; }
@@ -275,3 +277,4 @@
 [dir="rtl"] .einvoice-agent, [dir="rtl"] .legal-hero { text-align: right; }
 [dir="rtl"] .einvoice-agent a, [dir="rtl"] .legal-hero p, [dir="rtl"] .legal-hero small { margin-right: 0; margin-left: auto; }
 [dir="rtl"] .einvoice-agent-copy > span { margin-right: 0; margin-left: auto; }
+}

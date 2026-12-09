@@ -1,3 +1,5 @@
+@layer base, details;
+@layer base {
 :root {
   font-family: 'Manrope Variable', Manrope, Arial, sans-serif;
   color: #28282b;
@@ -369,4 +371,5 @@ svg { display: block; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
+}
 }

@@ -1,0 +1,200 @@
+{
+  "homeTitle": "Du devis à l’encaissement",
+  "homeAccent": "Suivez chaque pièce.",
+  "homeIntro": "Un ERP pour les entreprises marocaines. Suivez une vente entre partenaires, de la commande à la remise des marchandises, puis jusqu’au rapprochement en banque.",
+  "homeMeta": "Agent 71 | Du devis à l’encaissement",
+  "scopeMeta": "Parcours et modules | Agent 71",
+  "scopeDesc": "Découvrez les parcours de vente, de stock, de trésorerie et de révision comptable testés en développement.",
+  "eiMeta": "Facturation électronique au Maroc | Agent 71",
+  "eiDesc": "Comprendre les données de facture, la préparation d’un export structuré et les points à vérifier auprès de la DGI.",
+  "termsMeta": "Conditions d’utilisation du site | Agent 71",
+  "privacyMeta": "Confidentialité du site | Agent 71",
+  "nav": "Navigation principale",
+  "footNav": "Liens de pied de page",
+  "home": "Accueil Agent 71",
+  "skip": "Aller au contenu",
+  "open": "Ouvrir le menu",
+  "close": "Fermer le menu",
+  "lang": "Langue",
+  "journey": "Parcours",
+  "modules": "Modules",
+  "ei": "Facturation électronique",
+  "scope": "Périmètre produit",
+  "terms": "Conditions d’utilisation",
+  "privacy": "Confidentialité",
+  "demo": "Demander une démo",
+  "view": "Suivre le devis",
+  "demoIntro": "Quel parcours souhaitez-vous voir ?",
+  "demoText": "Écrivez à HikariTech en précisant ce que vous aimeriez tester avec votre équipe. Le lien ouvre votre messagerie. Vous choisissez quand envoyer votre demande.",
+  "mailAction": "Écrire à HikariTech",
+  "company": "À propos de HikariTech",
+  "sample": "Exemple fictif · Documents illustratifs",
+  "quote": "Devis partagé",
+  "accepted": "Accepté",
+  "buyer": "Acheteur",
+  "seller": "Vendeur",
+  "po": "Bon de commande fournisseur",
+  "so": "Commande client",
+  "pending": "Brouillon à valider",
+  "recorded": "Commande créée",
+  "caseTitle": "Un devis, deux commandes",
+  "caseText": "Détroit partage un devis dans la conversation avec Circuit. Quand Circuit l’accepte, chaque partenaire retrouve sa commande. Détroit voit aussi la validation qu’il lui reste à faire.",
+  "status": "Parcours testés en développement. HikariTech peut préciser en démo lesquels sont ouverts à votre entreprise.",
+  "workTitle": "Après la commande",
+  "chatTitle": "Garder le devis dans la conversation",
+  "chatText": "Les partenaires peuvent partager un devis ou une facture dans leur discussion et retrouver le document auquel se rapporte leur échange.",
+  "goodsTitle": "Remettre les marchandises",
+  "goodsText": "Avec Stock activé, l’équipe vérifie les quantités, remet les marchandises puis prépare le brouillon de facture. Ce parcours fonctionne avec Livraisons désactivé.",
+  "cashTitle": "Distinguer remise et encaissement",
+  "cashText": "Un chèque reçu ou remis à la banque reste à suivre jusqu’à son encaissement. Le rapprochement bancaire permet de vérifier les écritures avec le relevé.",
+  "scopeTitle": "Des pièces reliées,",
+  "scopeAccent": "équipe par équipe.",
+  "modIntro": "Choisissez une équipe pour voir les documents et les contrôles de son parcours.",
+  "sales": "Ventes et achats",
+  "stock": "Stock et livraisons",
+  "finance": "Trésorerie",
+  "accounts": "Révision comptable",
+  "delivery": "Livraisons en option",
+  "deliveryText": "Pour un transport à suivre, le parcours Livraisons distingue la mission, la preuve de livraison et le suivi d’un incident.",
+  "discrep": "Rapport des écarts de stock",
+  "discrepText": "Comparez les quantités commandées, reçues et facturées pour repérer ce qui reste à recevoir ou à facturer.",
+  "recon": "État de rapprochement bancaire",
+  "reconText": "Conservez le rapprochement en PDF pour la lecture ou en XLSX pour revoir les lignes pointées et les écarts.",
+  "statements": "Bilan et CPC",
+  "statementsText": "Le bilan présente les actifs et passifs. Le compte de produits et charges (CPC) présente les produits, les charges et le résultat de l’exercice.",
+  "vat": "Pack TVA pour le comptable",
+  "vatText": "Le Pack TVA réunit une synthèse, un classeur, les justificatifs et une liste de contrôle pour la révision du comptable. Le dépôt de la déclaration reste une démarche distincte.",
+  "sampleAmount": "Montant du devis",
+  "scopeLink": "Explorer les modules",
+  "eiHead": "Préparer la facture",
+  "eiAccent": "électronique.",
+  "eiHome": "De la facture à l’export structuré",
+  "eiCopy": "Un fichier structuré permet de relire les champs d’une facture dans un autre logiciel. L’échange avec la DGI, l’accusé de réception et le dépôt fiscal sont des étapes distinctes.",
+  "eiLink": "Lire le guide",
+  "invoice": "Brouillon de facture",
+  "invoiceFields": "Référence, devise et montant à contrôler",
+  "noExchange": "Exemple d’export. Aucun envoi à la DGI.",
+  "prep": "Préparer ses données",
+  "check": "Points à vérifier",
+  "ident": "Identifier les parties",
+  "identText": "Vérifiez les noms, les adresses et les identifiants du vendeur et de l’acheteur.",
+  "lines": "Relire les lignes",
+  "linesText": "Rapprochez les quantités, les prix et les montants de taxe des pièces de vente.",
+  "trail": "Conserver les références",
+  "trailText": "Gardez le lien entre le devis, la commande, la facture et les corrections pour pouvoir expliquer un écart.",
+  "framework": "Vérifier le cadre applicable",
+  "frameworkText": "La DGI a publié l’édition 2026 du Code général des impôts. La loi 43-20 concerne les services de confiance pour les transactions électroniques. Vérifiez auprès de la DGI et de votre conseil le calendrier, les formats et les canaux applicables à votre entreprise.",
+  "cgi": "Publication du CGI 2026 · Maroc.ma",
+  "trust": "Loi 43-20 · DGSSI",
+  "serviceTerms": "Pour évaluer le service, demandez à HikariTech les conditions commerciales et d’assistance applicables à votre entreprise.",
+  "dataNotice": "Ce site mémorise la langue choisie dans votre navigateur. Le lien de démonstration ouvre votre messagerie. Pour des données que vous confieriez au produit, demandez la notice de traitement du service à HikariTech.",
+  "termsTitle": "Conditions générales.",
+  "termsDesc": "Les règles d’utilisation du site Agent 71, en langage clair, pendant le développement du produit.",
+  "privacyTitle": "Politique de confidentialité.",
+  "privacyDesc": "Comment HikariTech traite les données personnelles liées au site public Agent 71.",
+  "effective": "En vigueur le 1er septembre 2026",
+  "contents": "Sur cette page",
+  "questions": "Vous avez encore une question ?",
+  "cndp": "Découvrir vos droits auprès de la CNDP",
+  "termsSections": [
+    [
+      "Utilisation du site",
+      "Vous pouvez utiliser ce site pour découvrir Agent 71 et contacter HikariTech. Il est interdit d’en faire un usage abusif, de tenter un accès non autorisé, de perturber son fonctionnement, d’introduire du code malveillant ou d’utiliser son contenu illégalement."
+    ],
+    [
+      "État du produit",
+      "Agent 71 est en développement. Descriptions, écrans, modules, disponibilité, calendrier, tarifs et intégrations sont indicatifs et peuvent évoluer. Ce site ne garantit aucune sortie à une date ou sous une forme précise."
+    ],
+    [
+      "Absence de conseil professionnel",
+      "Le contenu est général et ne constitue pas un conseil comptable, fiscal, juridique, réglementaire ou professionnel. Consultez un spécialiste adapté à votre activité avant de vous appuyer sur les informations de conformité."
+    ],
+    [
+      "Propriété intellectuelle",
+      "Le nom, le logo, l’interface, les illustrations, les textes et les autres éléments du site appartiennent à HikariTech ou à ses concédants et sont protégés. Vous pouvez les consulter pour évaluer le produit, sans les reproduire ni les exploiter sans autorisation."
+    ],
+    [
+      "Services et liens tiers",
+      "Les liens vers des portails publics, réseaux sociaux et autres sites sont fournis par commodité. HikariTech ne contrôle pas ces services et n’est pas responsable de leur contenu, disponibilité, sécurité ou confidentialité."
+    ],
+    [
+      "Disponibilité et responsabilité",
+      "Nous cherchons à maintenir un site exact et disponible, fourni toutefois « selon disponibilité ». Dans les limites légales, HikariTech n’est pas responsable des pertes indirectes résultant de son utilisation. Rien n’exclut une responsabilité qui ne peut légalement l’être."
+    ],
+    [
+      "Modifications et droit applicable",
+      "Nous pouvons modifier ces conditions avec l’évolution du site et d’Agent 71. La version affichée s’applique à sa date d’effet. Elles sont régies par le droit marocain, sous réserve de vos droits impératifs."
+    ],
+    [
+      "Contact",
+      "Envoyez vos questions à contact@hikaritech.ma. Les conditions commerciales du service Agent 71 seront fournies séparément avant tout abonnement ou contrat."
+    ]
+  ],
+  "privacySections": [
+    [
+      "Responsable du traitement",
+      "HikariTech est responsable des données décrites ici. Contact : contact@hikaritech.ma. Cet avis couvre le site public Agent 71 ; un avis de service ou accord de traitement distinct pourra s’appliquer au lancement."
+    ],
+    [
+      "Données reçues",
+      "Nous pouvons recevoir votre nom, e-mail professionnel, société, fonction, message et les informations fournies lors d’un contact. L’infrastructure peut aussi générer des données techniques : IP, appareil, navigateur, pages, dates et événements de sécurité."
+    ],
+    [
+      "Finalités",
+      "Nous utilisons les données pour répondre, comprendre l’intérêt, améliorer et protéger le site et Agent 71, tenir nos dossiers et envoyer les actualités demandées. Seules les données pertinentes sont utilisées."
+    ],
+    [
+      "Partage des données",
+      "Des prestataires d’hébergement, communication, sécurité, analyse ou opérations peuvent traiter les données sous instructions et garanties appropriées. Nous pouvons aussi les divulguer si la loi l’exige ou pour protéger droits, utilisateurs ou systèmes. Nous ne vendons pas les données personnelles."
+    ],
+    [
+      "Traitement international",
+      "Certains prestataires peuvent traiter les données hors du Maroc. HikariTech évaluera et appliquera les garanties et formalités prévues par le droit marocain, notamment les exigences de la CNDP le cas échéant."
+    ],
+    [
+      "Conservation et sécurité",
+      "Nous conservons les données le temps nécessaire aux finalités, obligations légales, litiges ou archives légitimes. Nous appliquons des mesures raisonnables, sans qu’aucun service internet puisse garantir une sécurité absolue."
+    ],
+    [
+      "Vos droits",
+      "En vertu de la loi marocaine 09-08, vous pouvez disposer de droits d’information, d’accès, de rectification et d’opposition dans les conditions légales. Écrivez à contact@hikaritech.ma ou contactez la CNDP."
+    ],
+    [
+      "Cookies et mises à jour",
+      "Le site peut utiliser un stockage essentiel au fonctionnement et à la sécurité. Si des outils non essentiels sont ajoutés, nous mettrons l’avis à jour et proposerons les choix requis. Cet avis peut évoluer avec le site, le produit ou la loi."
+    ]
+  ],
+  "invoiceAmount": "Montant de la facture",
+  "ocr": "Lecture des factures fournisseurs",
+  "ocrText": "Si la lecture automatique (OCR) est proposée dans votre configuration, un collaborateur doit vérifier les lignes, les taxes et le total. Demandez à l’équipe de vous montrer ce contrôle en démo.",
+  "vatFiles": "Contenu illustratif du Pack TVA",
+  "summary": "Synthèse de la période",
+  "workbook": "Classeur de contrôle",
+  "evidence": "Pièces justificatives",
+  "review": "Liste des points à vérifier",
+  "pricing": "Tarifs",
+  "pricingMeta": "Tarifs sur devis | Agent 71",
+  "pricingDesc": "Préparez votre demande de devis Agent 71 en précisant les modules, les équipes et le parcours à examiner avec HikariTech.",
+  "pricingTitle": "Un devis pour",
+  "pricingAccent": "votre entreprise.",
+  "pricingIntro": "Commencez par les modules dont votre équipe a besoin. Indiquez à HikariTech le parcours que vous souhaitez mettre en place pour discuter de sa disponibilité et demander une proposition chiffrée.",
+  "priceRequest": "Demander un devis",
+  "pricingMailNote": "Le lien ouvre votre messagerie. Vous pouvez compléter la demande avant de l’envoyer.",
+  "pricingMailBody": "Bonjour,\n\nJe souhaite recevoir une proposition pour Agent 71.\n\nParcours ou modules souhaités :\nÉquipes et sites concernés :\nQuestions à aborder en démo :\n",
+  "pricingPrep": "À préciser lors de la démo",
+  "pricingItems": [
+    [
+      "Votre premier parcours",
+      "Souhaitez-vous commencer par les ventes et le stock, ou par la trésorerie et la révision comptable ?"
+    ],
+    [
+      "Les équipes concernées",
+      "Indiquez qui utilisera les modules, qui validera les opérations et combien de sites sont concernés."
+    ],
+    [
+      "Le contenu du devis",
+      "Faites préciser les modules disponibles, l’accompagnement proposé et les conditions de facturation."
+    ]
+  ],
+  "pricingLink": "Consulter les tarifs"
+}

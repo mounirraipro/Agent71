@@ -1,3 +1,5 @@
+@layer base, details;
+@layer base {
 :root { font-family: 'Manrope Variable', Manrope, sans-serif; color: #28282b; background: #f4f4f1; font-synthesis: none; text-rendering: optimizeLegibility; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -166,3 +168,4 @@ svg { display: block; }
 
 @keyframes console-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes stage-enter { from { opacity: .4; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+}
