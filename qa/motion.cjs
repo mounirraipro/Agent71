@@ -1,0 +1,21 @@
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome'})
+ try {
+   const page=await browser.newPage({viewport:{width:1440,height:960},reducedMotion:'no-preference'})
+   await page.goto('http://127.0.0.1:5174/')
+   await page.mouse.move(5,5)
+   const reveal=page.locator('.aperture')
+   await reveal.evaluate(el=>el.getAnimations({subtree:true}).forEach(a=>{a.pause();a.currentTime=115}))
+   await page.evaluate(()=>Promise.all(['/studio/portal.webp','/product/graphite.webp'].map(src=>{const i=new Image();i.src=src;return i.decode()})))
+   await page.locator('.studio-desk').scrollIntoViewIfNeeded()
+   await page.locator('.studio-desk').screenshot({path:'qa/evidence/after-aperture.jpg',quality:92})
+   await reveal.evaluate(el=>el.getAnimations({subtree:true}).forEach(a=>a.currentTime=425))
+   await page.locator('.studio-desk').screenshot({path:'qa/evidence/after-opening.jpg',quality:92})
+   await reveal.evaluate(el=>el.getAnimations({subtree:true}).forEach(a=>a.play()))
+   await reveal.waitFor({state:'hidden',timeout:3000})
+   assert(await page.locator('.studio-desk img').first().isVisible())
+   console.log('Aperture verified')
+ } finally {await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

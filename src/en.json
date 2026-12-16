@@ -1,10 +1,10 @@
 {
-  "homeTitle": "From Excel to Agent71.",
-  "homeAccent": "One shared workspace.",
-  "homeIntro": "An ERP for Moroccan businesses. Your teams follow sales, stock and payments without retyping the same transaction into separate files.",
-  "homeMeta": "Agent71 | From Excel files to a shared ERP",
-  "scopeMeta": "Business modules and tools | Agent71",
-  "scopeDesc": "Explore the modules, core functions and shared tools in the Agent71 workspace.",
+  "homeTitle": "Every team.",
+  "homeAccent": "One ERP.",
+  "homeIntro": "Agent71 brings purchasing, production, inventory, sales, accounting and HR together for Moroccan businesses.",
+  "homeMeta": "Agent71 | ERP for Moroccan businesses",
+  "scopeMeta": "Agent71 | Explore the ERP",
+  "scopeDesc": "Prepare a quote, split the delivery and track the balance after a payment or credit note.",
   "eiMeta": "E-invoicing in Morocco | Agent 71",
   "eiDesc": "Understand invoice data, preparing a structured export and what to check with the DGI.",
   "termsMeta": "Website terms of use | Agent 71",
@@ -17,9 +17,9 @@
   "close": "Close menu",
   "lang": "Language",
   "journey": "Teamwork",
-  "modules": "Modules",
+  "modules": "Features",
   "ei": "E-invoicing",
-  "scope": "Product catalogue",
+  "scope": "Explore Agent71",
   "terms": "Terms of use",
   "privacy": "Privacy",
   "demo": "Request a demo",
@@ -28,9 +28,9 @@
   "mailAction": "Email HikariTech",
   "company": "About HikariTech",
   "sample": "Fictional example · Illustrative documents",
-  "scopeTitle": "Choose your modules.",
-  "scopeAccent": "Team by team.",
-  "scopeLink": "Explore the modules",
+  "scopeTitle": "One ERP.",
+  "scopeAccent": "Your entire team.",
+  "scopeLink": "Explore features",
   "eiHead": "Prepare the invoice",
   "eiAccent": "for e-invoicing.",
   "eiHome": "From invoice to structured export",
@@ -38,7 +38,7 @@
   "eiLink": "Read the guide",
   "invoice": "Draft invoice",
   "invoiceFields": "Reference, currency and amount to review",
-  "noExchange": "Export example. No transmission to the DGI.",
+  "noExchange": "Illustrative only. Saving, internal approval, issuing and external transmission are separate steps. Nothing is sent to the DGI.",
   "prep": "Prepare your data",
   "check": "What to check",
   "ident": "Identify both parties",
@@ -132,10 +132,10 @@
   "invoiceAmount": "Invoice amount",
   "pricing": "Pricing",
   "pricingMeta": "Request a pricing quote | Agent 71",
-  "pricingDesc": "Prepare an Agent 71 quote request by outlining the modules, teams and workflow you want to discuss with HikariTech.",
+  "pricingDesc": "Prepare an Agent71 quote request with the number of users and locations in your business.",
   "pricingTitle": "A quote for",
   "pricingAccent": "your business.",
-  "pricingIntro": "Start with your teams and the modules they need. HikariTech will review the scope with you and prepare a quote.",
+  "pricingIntro": "Agent71 pricing is by quote. Tell us how many people will use the ERP and where they work to prepare your request.",
   "priceRequest": "Request a quote",
   "pricingMailNote": "The link opens your email app. You can add details before sending your request.",
   "pricingMailBody": "Hello,\n\nI’d like a quote for Agent 71.\n\nWorkflows or modules of interest:\nTeams and sites involved:\nQuestions for the demo:\n",
@@ -147,15 +147,15 @@
     ],
     [
       "The people involved",
-      "Outline who will use the modules, who approves transactions and how many sites are involved."
+      "Who prepares the order, confirms delivery and approves the payment in Agent71?"
     ],
     [
       "What the quote covers",
-      "Ask which modules are available, what help is offered and which billing terms would apply."
+      "Confirm available features, onboarding support and billing terms."
     ]
   ],
   "pricingLink": "Explore pricing",
-  "captureSource": "Test capture · French interface",
+  "captureSource": "Local preview · French interface · Sample data",
   "enlarge": "Enlarge screenshot",
   "captures": {
     "activity": [
@@ -181,28 +181,28 @@
   },
   "scattered": "Separate tools",
   "legacy": "Legacy software",
-  "teamLabel": "Inside your company",
+  "teamLabel": "Sales example · Two deliveries",
   "teamTitle": "From order to settlement.",
   "teamIntro": "Choose a team to see the part of the work it handles.",
   "steps": [
     [
-      "Purchasing",
-      "Open the order",
-      "When a quote is accepted, the buyer can open the purchase order. The seller sees its own order and any pending approval."
+      "Sales",
+      "Prepare a quote",
+      "When the buyer accepts, each workspace shows its linked order. A supplier recording the order can confirm they hold the supporting document or attach it."
     ],
     [
       "Inventory",
-      "Check quantities",
+      "Split delivery",
       "Five units received, two invoiced. The warehouse can see the three still to invoice."
     ],
     [
       "Treasury",
-      "Check settlement",
+      "Check the balance",
       "Treasury can distinguish a cleared cheque from an unpaid one and see when each was due."
     ]
   ],
-  "networkTitle": "A quote crosses company lines.",
-  "networkIntro": "Find a partner in the opt-in directory. Share a quote in your conversation. Each company keeps its own workspace.",
+  "networkTitle": "One quote, two businesses.",
+  "networkIntro": "Find a listed company in Agent71 and invite it to connect. Each partner keeps its own data and permissions.",
   "yourCompany": "Your company",
   "shareQuote": "Shares a version of the quote",
   "yourPartner": "Your partner",
@@ -213,67 +213,65 @@
   "roles": [
     [
       "Your team",
-      "Share a record, add a message and assign the next task to a colleague."
+      "Invite colleagues mid-call, take notes and present an authorized document without sending it as an attachment."
     ],
     [
       "Your accountant",
-      "A mandate sets the scope and duration of access."
+      "Specify records and the mandate duration, then revoke access when needed."
     ],
     [
-      "Your tools",
-      "An authorized connection gives an assistant access to the tools you select."
+      "Your partner",
+      "Find invitations and shared documents in the activity center. “To do” gathers pending decisions."
     ]
   ],
   "networkNav": "Network",
-  "catalogNote": "These functions have been observed in development. Confirm module access and team permissions for your business during a demo.",
-  "familiesLabel": "Module families",
+  "catalogNote": "Explore Agent71 by activity. The ERP is in development. Confirm available features and team permissions during your demo.",
+  "familiesLabel": "Activities in Agent71",
   "families": {
     "commercial": "Customers and sales",
-    "operations": "Purchasing and logistics",
-    "finance": "Finance and reporting",
-    "people": "People and scheduling",
+    "operations": "Purchasing & production",
+    "finance": "Finance & accounting",
+    "people": "HR & scheduling",
     "partners": "Network and partners",
-    "workspace": "Workspace tools"
+    "workspace": "Insights & automation"
   },
   "coreType": "Core function",
   "toolType": "Tool or feature",
-  "moduleType": "Module",
+  "moduleType": "Feature",
   "catalog": {
     "crm": [
       "CRM",
-      "See the next action for each prospect.",
+      "Assign portfolios, schedule follow-ups and turn a lead into a customer at the point of sale.",
       [
         "Opportunities",
-        "Portfolios",
-        "Follow-ups"
+        "Appointments",
+        "Service bookings"
       ]
     ],
     "quotes": [
-      "Quotes",
-      "Keep the accepted offer linked to the order and the rest of the sale.",
+      "Quotes and orders",
+      "Check customer credit terms. Turn an accepted quote into an order and follow partial deliveries and their invoices.",
       [
-        "Quote versions",
-        "Sales orders",
-        "Pending approvals",
+        "Custom lines",
+        "Due dates",
         "Delivery notes"
       ]
     ],
     "subscriptions": [
       "Customer subscriptions",
-      "Find service contracts due for renewal and instalments ready to invoice.",
+      "Contracts prepare recurring draft invoices. Review amounts before issuing them.",
       [
-        "Service contracts",
-        "Billing dates",
+        "Due dates",
         "Renewals"
       ]
     ],
     "pos": [
       "Point of sale",
-      "Follow a counter sale from ticket to closing cash count.",
+      "At a retail counter or restaurant, resume a parked cart, select a table and take one or more forms of payment.",
       [
-        "Held tickets",
-        "Sessions and cash",
-        "Tables and kitchen"
+        "Table layouts",
+        "Cash movements",
+        "Receipts"
       ]
     ],
     "clients": [
@@ -296,7 +294,7 @@
     ],
     "invoices": [
       "Customer invoices",
-      "Trace invoices and corrections back to the sale.",
+      "Find each delivery’s invoice from the order. Distinguish the physical return, issued credit, payment and refund.",
       [
         "Invoices",
         "Credit notes",
@@ -305,32 +303,29 @@
     ],
     "purchasing": [
       "Purchasing",
-      "Match purchase orders, goods receipts and bills in the supplier record.",
+      "From supplier quote to payment, match partial receipts to orders and bills. One partner can be both buyer and supplier with separate histories.",
       [
-        "Suppliers",
-        "Goods receipts",
+        "Receipts",
         "Landed costs",
-        "PDF or photo capture with review"
+        "Supplier bills"
       ]
     ],
     "stock": [
       "Inventory and warehouses",
-      "Check goods received or handed over before preparing the invoice, even with Deliveries turned off.",
+      "Track receipts, picking and transfers by location. Distinguish delivered items from those still to ship.",
       [
-        "Locations and lots",
-        "Picking and transfers",
-        "Counts and discrepancies",
+        "Lots and units",
+        "Counts and variances",
         "Valuation"
       ]
     ],
     "delivery": [
-      "Deliveries",
-      "Assign a transport mission and find the proof or incident that needs attention.",
+      "Delivery and fleet",
+      "Group shipments and assign stops to drivers and vehicles. Record refused quantities, proof of delivery and incidents.",
       [
-        "Missions and trips",
-        "Fleet and fuel",
-        "Proof and incidents",
-        "Transport billing"
+        "Routes",
+        "Trip costs",
+        "Fuel"
       ]
     ],
     "finance": [
@@ -361,22 +356,21 @@
       ]
     ],
     "bank": [
-      "Treasury and banking",
-      "Track a deposited cheque through clearance, then match it to the bank statement.",
+      "Banking and collections",
+      "Track partial receipts, balances and due dates. Match payments to bank movements.",
       [
-        "Supplier payments",
-        "Collections",
-        "PDF or XLSX reconciliation"
+        "Follow-ups",
+        "Cheques and bills",
+        "Reconciliation"
       ]
     ],
     "books": [
-      "Accounting",
-      "Trace an entry back to its document and through to financial statements.",
+      "Moroccan accounting",
+      "Review accounts, debits and credits before posting entries. Inspect journals, the general ledger and trial balances by financial period.",
       [
-        "Journals and general ledger",
-        "Matching and fixed assets",
-        "Year-end close",
-        "Balance sheet and income statement"
+        "Matching",
+        "Closing",
+        "Balance sheet and CPC"
       ]
     ],
     "tax": [
@@ -417,7 +411,7 @@
     ],
     "network": [
       "Agent71 Network",
-      "Find a listed company and establish a relationship before sharing records.",
+      "Find a participating company in the directory and send an invitation. Each company keeps its own workspace.",
       [
         "Opt-in directory",
         "Partner connections",
@@ -425,39 +419,37 @@
       ]
     ],
     "exchanges": [
-      "Messaging",
-      "Share a quote or invoice with a partner. An accepted quote links the buyer’s purchase order to the seller’s sales order, including any pending approval.",
+      "Shared documents",
+      "Only explicitly shared documents cross workspaces. The recipient can request a change. Sending a quote and accepting it are separate actions.",
       [
-        "Team messages",
-        "Partner conversations",
-        "Change requests"
+        "Quotes",
+        "Invoices",
+        "Conversations"
       ]
     ],
     "mandate": [
       "Accountant mandate",
-      "Grant an external accountant access to a specific accounting file.",
+      "Give an accountant or firm scoped, revocable access. A professional can switch between authorized client files.",
       [
         "Scope",
-        "Duration",
+        "Time limit",
         "Revocation"
       ]
     ],
     "approvals": [
-      "Approvals",
-      "See who needs to review a document and which task remains open.",
+      "Workflows and approvals",
+      "Build a visual flow to assign a task or request approval based on an amount threshold. Return documents for correction and schedule reminders.",
       [
-        "Review steps",
-        "Tasks",
-        "Reminders"
+        "Conditions",
+        "Assignments",
+        "Approval"
       ]
     ],
     "intelligence": [
       "Agent71 Intelligence",
-      "Connect an assistant to authorized company tools, depending on configuration.",
+      "Explore indicators, investigate discrepancies and prepare proposals. A compatible external AI client connects via OAuth and MCP subject to permissions and confirmations.",
       [
-        "MCP connections",
-        "Read-only advice",
-        "Authorized actions",
+        "Authorized access",
         "Activity log"
       ]
     ],
@@ -471,12 +463,12 @@
       ]
     ],
     "roles": [
-      "Teams and access",
-      "Invite a colleague and set their permissions for each company.",
+      "Teams and companies",
+      "One profile can switch companies. Each keeps separate data, features, teams and permissions. Organize departments and reporting lines.",
       [
-        "Invitations",
         "Roles",
-        "Workspace switching"
+        "Invitations",
+        "Org chart"
       ]
     ],
     "support": [
@@ -495,6 +487,620 @@
         "Referral code",
         "Invitation tracking"
       ]
+    ],
+    "scanner": [
+      "Document scanning",
+      "Check extracted rows against the original. Accept correct values or edit the cells, match totals and prepare a draft.",
+      [
+        "PDFs and photos",
+        "OCR review",
+        "Discrepancies"
+      ]
+    ],
+    "manufacturing": [
+      "Manufacturing and quality",
+      "Plan material needs from bills of materials, schedule operations by workstation and track production costs.",
+      [
+        "Production orders",
+        "Scheduling",
+        "Quality checks"
+      ]
+    ],
+    "history": [
+      "History suggestions",
+      "On eligible new documents, select an accessible previous item, change its quantity or price and add it. Customer and supplier histories stay separate within each company.",
+      [
+        "Suggestions",
+        "Unit price",
+        "Quantities"
+      ]
+    ],
+    "assets": [
+      "Fixed assets",
+      "Review company assets, acquisition documents, depreciation and net book value.",
+      [
+        "Asset register",
+        "Net value"
+      ]
+    ],
+    "pulse": [
+      "Dashboard and Pulse",
+      "See role-specific priorities, recent documents and indicators. Analyze customer and supplier billing over 3, 6 or 12 months.",
+      [
+        "Overdue items",
+        "Due dates",
+        "Low stock"
+      ]
+    ],
+    "activity": [
+      "Activity center",
+      "Find pending decisions under “To do”. Events, invitations and incoming documents have separate views.",
+      [
+        "Approvals",
+        "Notifications",
+        "Inbox"
+      ]
+    ],
+    "personal": [
+      "My day and mobile access",
+      "Manage private tasks and reminders. Opt in to personal message, invitation and company chat alerts per supported device, subject to permissions and installation.",
+      [
+        "Installable web app",
+        "Opt-in Web Push",
+        "Company chat"
+      ]
+    ],
+    "orbite": [
+      "Orbite",
+      "Follow role-aware lessons and locate a field with “Show me”. Resume after a detour. Orbite never submits forms.",
+      [
+        "Setup",
+        "Validation help"
+      ]
+    ],
+    "calls": [
+      "Messages and calls",
+      "Chat privately, in teams or with partners. Invite someone mid-call and take notes. Presenting an authorized document does not send an attachment.",
+      [
+        "Voice and video",
+        "Group calls",
+        "Document presentation"
+      ]
+    ],
+    "data": [
+      "Data and recovery",
+      "Map table columns during import. Export permitted data and restore available items from the trash according to your permissions.",
+      [
+        "Mapping",
+        "Export",
+        "Recovery"
+      ]
     ]
+  },
+  "morocco": "Built for Morocco",
+  "product": "The ERP",
+  "solutions": "By team",
+  "resources": "Resources",
+  "overview": "Overview",
+  "watch": "See it in action",
+  "dashboard": "Dashboard",
+  "dashTabs": [
+    "Overview",
+    "Sales",
+    "Inventory",
+    "Cash flow"
+  ],
+  "dashMetrics": [
+    "Revenue",
+    "Payments received",
+    "Outstanding",
+    "Orders",
+    "Accepted quotes",
+    "Units in stock",
+    "Receipts",
+    "Deliveries",
+    "Cash out",
+    "Balance"
+  ],
+  "dashPeriods": [
+    "This month",
+    "Last month",
+    "This year"
+  ],
+  "dashCaption": "Interactive preview · Sample data",
+  "recent": "Recent activity",
+  "events": [
+    "Order approved",
+    "Payment received",
+    "Delivered"
+  ],
+  "alerts": "Notifications",
+  "salesTrend": "Sales trend",
+  "tour": "Guided tour",
+  "next": "Next",
+  "prev": "Previous",
+  "play": "Play",
+  "pause": "Pause",
+  "networkMore": "Explore Network in Agent71",
+  "allSolutions": "All solutions",
+  "seeDemo": "Explore Agent71 with your team.",
+  "faq": "Frequently asked questions",
+  "answers": [
+    [
+      "What does Agent71 bring together?",
+      "Agent71 is one ERP for customer relationships, sales, purchasing, inventory, finance and HR. Teams work in the same workspace and use its Network feature to exchange quotes with partners."
+    ],
+    [
+      "Can we start with just one team?",
+      "Yes. Pick a task such as turning a quote into an invoice. HikariTech can show you the steps in Agent71 and which permissions to give colleagues."
+    ],
+    [
+      "How do I move away from spreadsheets?",
+      "Identify files that multiple people update. Bring an anonymized example to check with HikariTech which data can be transferred and how."
+    ],
+    [
+      "Can my accountant access my records?",
+      "An accounting mandate lets you specify which records they can access and for how long. You can also revoke access."
+    ],
+    [
+      "How much does Agent71 cost?",
+      "HikariTech prepares a quote for your business. Share your user count, locations and workflows. Agent71 is in development. Confirm feature availability during the demo."
+    ]
+  ],
+  "solutionsMeta": "Agent71 by team | Sales, logistics, finance and HR",
+  "solutionsTitle": "One workspace,",
+  "solutionsAccent": "every team.",
+  "solutionsDesc": "See what each team works on in Agent71 and what the next team can pick up.",
+  "teams": [
+    "Sales",
+    "Logistics",
+    "Finance",
+    "Human resources"
+  ],
+  "scenarios": [
+    "From first follow-up to invoice.",
+    "From receipt to delivery.",
+    "From payment to closing the books.",
+    "From schedules to payroll."
+  ],
+  "networkMeta": "Business connections | Agent71 Network",
+  "networkHead": "From one partner",
+  "networkAccent": "to another.",
+  "networkDesc": "Share a quote, discuss changes and find the order in your own workspace.",
+  "networkSteps": [
+    "Find a partner",
+    "Share a quote",
+    "Follow the order"
+  ],
+  "contactMeta": "Request a demo or quote | Agent71",
+  "contactDesc": "Tell HikariTech about a task you handle every day so they can show you how to do it in Agent71.",
+  "contactTitle": "Let’s talk about",
+  "contactAccent": "your needs.",
+  "contactFields": [
+    "Demo",
+    "Quote",
+    "Your name",
+    "Work email",
+    "Company",
+    "Your priorities",
+    "Your message",
+    "Open email app",
+    "Copy request",
+    "Request copied",
+    "Select the text to copy it."
+  ],
+  "contactHint": "Include teams, locations or a task to see in the demo…",
+  "contactNote": "Review and send the request in your email app. You can also copy it and send it to",
+  "contact": "Contact",
+  "pricingTag": "Custom quote",
+  "orderStory": [
+    "From order",
+    "to payment."
+  ],
+  "harborTitle": [
+    "One quote,",
+    "two businesses."
+  ],
+  "harborCopy": "Send your partner a quote. They can request a change or accept it from their own workspace.",
+  "orderCaptions": [
+    [
+      "Quote accepted",
+      "The customer accepts a quote for ten chairs. The order carries over the agreed items."
+    ],
+    [
+      "Two shipments",
+      "Six chairs leave today. The remaining four will be delivered and invoiced separately."
+    ],
+    [
+      "Balance due",
+      "Of 6,000 MAD invoiced including VAT, a payment of 2,000 leaves 4,000 to collect before any credit."
+    ]
+  ],
+  "seeScreen": "View in Agent71",
+  "catalogLink": "All features",
+  "tryNow": "Try a sample sale",
+  "tryTitle": "From quote",
+  "tryAccent": "to payment.",
+  "tryNote": "No sign-up · Example with 20% VAT",
+  "trySteps": [
+    "Quote",
+    "Order",
+    "Delivery",
+    "Invoice",
+    "Payment"
+  ],
+  "tryActions": [
+    "Accept quote",
+    "Confirm delivery",
+    "Create invoice",
+    "Collect balance"
+  ],
+  "tryTips": [
+    "Riad Atlas needs new lighting. Adjust the quantity and accept the quote as your partner would in Agent71.",
+    "The order carries over the quoted price and quantity. Confirm delivery to see available inventory change.",
+    "Delivery is recorded. Create the invoice from the delivered quantities without typing them again.",
+    "The invoice is now part of the customer balance. Try a partial payment or collect the full amount.",
+    "The first payment has been deducted. The balance shows exactly what is still due.",
+    "The invoice is paid. Sales, inventory and finance share one reference from quote to final payment."
+  ],
+  "tryLabels": [
+    "Brass pendant light",
+    "Quantity",
+    "Total",
+    "In stock",
+    "Balance due",
+    "Collected",
+    "Collect 50%",
+    "Start again",
+    "Invoice paid",
+    "Unit price",
+    "Decrease quantity",
+    "Increase quantity"
+  ],
+  "scaleLabels": [
+    "Users",
+    "Locations",
+    "Prepare my request",
+    "Your company size"
+  ],
+  "actualScreen": "Inside your dashboard",
+  "actualCopy": "Open Agent71 to see what you billed, what you collected and what is outstanding. From there, find the customer records and invoices that need attention.",
+  "teamWalkthrough": [
+    [
+      "A riad needs ten chairs. Save the decision-maker’s contact on the lead and schedule a follow-up.",
+      "Share the quote with Riad Atlas. Use the version they accept to prepare the order.",
+      "After delivery, find the items sold and check the balance due without opening another spreadsheet."
+    ],
+    [
+      "Match the items ordered with the parcels received and the supplier invoice.",
+      "Ship six of the 24 chairs today. That leaves 18 in stock and four still to dispatch for this order.",
+      "Assign the delivery. If a customer calls, find the delivery receipt or incident report."
+    ],
+    [
+      "The riad pays 2,000 MAD of the 6,000 MAD total. A 600 MAD credit note brings the amount due to 3,400 MAD.",
+      "Follow a cheque until it clears and match the payment to the line on your bank statement.",
+      "Open the original document from a ledger entry to explain a discrepancy to your accountant."
+    ],
+    [
+      "Book an onboarding appointment and find it in the team calendar.",
+      "Assign shifts for the week and publish the schedule to the team.",
+      "Review absences, time records and expenses in Agent71 when preparing payroll."
+    ]
+  ],
+  "exportToggle": [
+    "View data",
+    "View invoice"
+  ],
+  "groupTitle": "Your quote request",
+  "quoteHelp": "These numbers carry over to your request. HikariTech will confirm pricing with you.",
+  "closeView": "Close",
+  "sourceNote": "These development captures use different records from the simulation. Features may vary by version, plan and permissions.",
+  "fullSize": "Open full-size detail",
+  "viewModes": [
+    "Desktop",
+    "Phone"
+  ],
+  "seeInAction": "Guided tour",
+  "shots": {
+    "pulse": [
+      "Dashboard",
+      "Pulse brings together today’s payments, overdue balances and low stock. Shortcuts reflect your role."
+    ],
+    "quote": [
+      "Quote",
+      "Choose a client and a catalog item, or type a one-off line. Edit the price and leave the delivery date open if needed."
+    ],
+    "delivery": [
+      "Deliveries",
+      "Ship a confirmed order in several batches. Track the delivery notes and the quantity left to dispatch."
+    ],
+    "invoices": [
+      "Invoices",
+      "Open the order to see its invoices. One invoice can be paid while the next still has a balance."
+    ],
+    "credit": [
+      "Credits",
+      "On a phone, see payments, credits and refunds separately to explain the remaining balance."
+    ],
+    "analysis": [
+      "Analysis",
+      "Compare sales, purchases and margins across two periods. The dashboard plots customer and supplier billing over three, six or twelve months."
+    ],
+    "due": [
+      "Due dates",
+      "Separate overdue amounts from those due within seven days and later. Opening a record sends no reminder and takes no payment."
+    ],
+    "network": [
+      "Agent71 Network",
+      "Find a listed business and invite it to connect. Then choose which documents to share."
+    ],
+    "scan": [
+      "Read the PDF",
+      "Compare the PDF with the proposed rows. Check uncertain quantities, accept correct values or edit individual cells."
+    ],
+    "review": [
+      "Review totals",
+      "Compare net, VAT and gross amounts with the original before saving the draft. Recognition can make mistakes."
+    ],
+    "entry": [
+      "Draft entry",
+      "In this separate example, check the assigned accounts and compare debits with credits. Posting requires a separate action."
+    ],
+    "room": [
+      "Floor plan",
+      "Move from the register to a phone. Select the terrace and a free table to open a ticket."
+    ],
+    "ticket": [
+      "Open ticket",
+      "Add two coffees, note “no sugar” and mark the order ready to serve. At checkout, combine payment methods if needed."
+    ],
+    "production": [
+      "Manufacturing",
+      "Spot missing materials and unscheduled orders. Assign operations to workstations, then track quality and costs."
+    ],
+    "flow": [
+      "Approvals",
+      "In this example, invoices under 600 MAD including VAT follow a task. At 600 MAD or more, management is notified and approval is requested."
+    ],
+    "design": [
+      "PDF templates",
+      "Choose a template, edit its title, type and variable fields, then preview the PDF before exporting."
+    ],
+    "guide": [
+      "Orbite",
+      "Choose “Me montrer” to locate an action on screen. Resume after a detour. Orbite never submits a form for you."
+    ],
+    "personal": [
+      "My day",
+      "Keep tasks private and opt in to notifications on each supported device. Web Push depends on permission and installation requirements."
+    ],
+    "organisation": [
+      "Org chart",
+      "See how departments are organized, who reports to whom and what each team member can access."
+    ]
+  },
+  "stories": [
+    "From supplier PDF to draft entry.",
+    "The café opens its terrace.",
+    "From workshop to approval.",
+    "Your daily workspace.",
+    "What needs attention today?"
+  ],
+  "scenesLabel": "In practice",
+  "saleStages": [
+    "Quote",
+    "Order",
+    "Delivery",
+    "Invoices",
+    "Balance",
+    "Review"
+  ],
+  "stageCopy": [
+    [
+      "Prepare the quote",
+      "Select a customer, change the quantity and set the price before tax. The delivery date can stay open.",
+      "Share quote"
+    ],
+    [
+      "The buyer decides",
+      "The shared quote is awaiting a reply. Accept it as the buyer to place the order.",
+      "Accept quote"
+    ],
+    [
+      "Order confirmed",
+      "Choose how many to deliver now. The customer order and the seller’s invoice remain separate records.",
+      "Deliver first batch"
+    ],
+    [
+      "First delivery",
+      "Stock has decreased. Invoice only the delivered items. The rest of the order stays open.",
+      "Create invoice 1"
+    ],
+    [
+      "Invoice 1 issued",
+      "The first invoice is due. Dispatch the outstanding items on a second delivery note.",
+      "Deliver remaining items"
+    ],
+    [
+      "Second delivery",
+      "Everything has shipped. The second delivery needs its own invoice.",
+      "Create invoice 2"
+    ],
+    [
+      "Two invoices to track",
+      "Record a partial payment against the first invoice or collect the full amount.",
+      "Collect"
+    ],
+    [
+      "Payment recorded",
+      "Go to the dashboard or simulate a one-chair return from the second delivery.",
+      "Record return"
+    ],
+    [
+      "One chair returned",
+      "The chair is back in stock. The physical return leaves the balance unchanged. Issue a separate credit against invoice 2.",
+      "Issue credit note"
+    ],
+    [
+      "Credit applied",
+      "The credit lowers the amount due on the second invoice. No additional payment was recorded.",
+      "View dashboard"
+    ],
+    [
+      "Dashboard",
+      "Inspect the records behind the balance. Opening them sends no reminder and collects no money.",
+      "View documents"
+    ],
+    [
+      "Paid in full",
+      "Both invoices are settled. Review payments and any credit notes in the order file.",
+      "View documents"
+    ]
+  ],
+  "saleFields": [
+    "Customer",
+    "Wooden chair",
+    "Unit price excl. VAT · MAD",
+    "Deliver now",
+    "Net",
+    "VAT",
+    "Gross",
+    "To ship",
+    "Invoiced incl. VAT",
+    "Credit",
+    "In stock",
+    "Collected",
+    "Outstanding",
+    "Invoice",
+    "Return",
+    "Delivered",
+    "Settle balance",
+    "Edit quote",
+    "Hide details",
+    "Batch",
+    "Amount",
+    "Payment",
+    "Total incl. VAT",
+    "Enter a whole number from 100 to 9,999 MAD."
+  ],
+  "planHeading": "How many people will use Agent71?",
+  "planNote": "Limits count active internal users, including the owner. Apex Dédié capacity is contractual. HikariTech confirms scope and pricing in your quote.",
+  "contract": "By contract",
+  "exploreFeatures": "Explore {count} features",
+  "featureHeading": "{count} features",
+  "featureAccent": "across your business.",
+  "byRole": "A day with each team",
+  "areaLabels": {
+    "pulse": "Pulse",
+    "scan": "Purchasing",
+    "production": "Production",
+    "analysis": "Finance",
+    "organisation": "Team",
+    "room": "Restaurant",
+    "network": "Network",
+    "flow": "Approvals"
+  },
+  "featureTeaser": {
+    "operations": "Check material stocks before starting a production run.",
+    "finance": "Match payments to your bank statement.",
+    "people": "Plan shifts, manage leave and prepare payroll.",
+    "commercial": "Follow a customer from first contact to invoice.",
+    "partners": "Present a document during a partner call.",
+    "workspace": "Request approval when a purchase exceeds your limit."
+  },
+  "featureNote": "Availability depends on your version, plan and permissions.",
+  "familyCount": {
+    "other": "{count} features"
+  },
+  "viewPlans": "Compare plans",
+  "networkExchange": [
+    "Supplier",
+    "Customer",
+    "Quote sent",
+    "Quote accepted",
+    "Example of a supplier sending a quote and the customer accepting it."
+  ],
+  "situations": {
+    "crm": "A hotel asks for a quote for 40 rooms. Who follows up tomorrow?",
+    "quotes": "The customer orders ten chairs but needs only six today. How do you track the remaining four?",
+    "history": "A shop reorders the same items at a new price. Do you need to retype every line?",
+    "subscriptions": "A maintenance contract renews monthly. When do you review the next invoice?",
+    "pos": "Two guests on the terrace want to split the bill between card and cash. How do you take payment?",
+    "clients": "A delivery location changes. Where can you find the customer’s addresses and contact details?",
+    "products": "A café sells tea by the box and by the unit. How do you keep the right units on quotes?",
+    "invoices": "One chair comes back after two deliveries. How do you distinguish the stock return from the credit note?",
+    "purchasing": "A supplier delivers 30 out of 50 cartons. What remains to be received and invoiced?",
+    "scanner": "The PDF shows 18 units but the scan suggests 13. Where can you correct the quantity before approval?",
+    "stock": "The Rabat warehouse is preparing a transfer to Casablanca. Where can you check stock by location?",
+    "manufacturing": "A batch of tables is due to start Monday. Which materials are missing?",
+    "delivery": "A customer refuses two packages on a three-stop route. How do you record what happened?",
+    "finance": "The accountant is preparing closing entries. How do you trace payments to the documents under review?",
+    "payments": "A customer pays 2,000 MAD of 6,000 MAD. Where can you see the 4,000 MAD outstanding?",
+    "reports": "Sales are up but margins are down. Which activity explains the difference?",
+    "bank": "A transfer appears on the statement. Which customer payment does it match?",
+    "books": "Before closing, how do you check whether a journal entry balances?",
+    "assets": "A machine arrives in the workshop. Where can you find its invoice and year-end net value?",
+    "tax": "Your accountant asks for the quarter’s VAT records. What should you prepare?",
+    "hr": "An employee takes three days off. What should you review before payroll?",
+    "planning": "The store opens earlier on Saturday. How do you share the new hours with the team?",
+    "appointments": "A prospect suggests a visit on Tuesday morning. Where do you reserve the time?",
+    "exchanges": "A customer needs a different delivery date. Can they respond before accepting the quote?",
+    "calls": "How can you present an authorized invoice in a meeting without sending a copy?",
+    "mandate": "Your accounting firm changes in June. How do you limit the access period?",
+    "pulse": "When the day starts, which needs attention first, an overdue payment or low stock?",
+    "activity": "Which requests still need your approval among today’s updates?",
+    "personal": "On the road, how do you keep a reminder private and choose which phone alerts to receive?",
+    "orbite": "You left a guide to check a record. How do you find the right field again?",
+    "approvals": "How do you request approval on a 750 MAD purchase when the threshold is 600 MAD?",
+    "intelligence": "This month’s margin is lower. How do you investigate using only the data you can access?",
+    "documents": "A new quote needs a different reference. Where can you preview it before export?",
+    "data": "Your catalogue is in a spreadsheet. How do you map its columns to the right fields?",
+    "roles": "A manager works across two companies. How are permissions separated for each one?",
+    "support": "A data entry problem keeps recurring. Where do you follow the support response?",
+    "referrals": "A partner wants to discover Agent71. Where do you find your code and track their invitation?"
+  },
+  "caseLabel": "Practical example",
+  "related": "Related features",
+  "catalogSearch": "Find a feature",
+  "emptySearch": "No matches. Try a different term.",
+  "scopeIntro": "Explore how teams work in Agent71. Inspect a screen, try a sale or choose a feature.",
+  "answersByFeature": {
+    "crm": "Assign the lead to the person preparing the quote. Set a follow-up for tomorrow and record the hotel’s decision.",
+    "quotes": "Confirm the ten-chair order. Enter six units on the first delivery note. Four remain open on the order.",
+    "history": "Pick a line from the previous customer quote and adjust the price before adding it. Check the quantity carried over.",
+    "subscriptions": "At renewal, open the contract’s invoice draft. Check the period and amount before deciding whether to issue it.",
+    "pos": "Select the table on the floor plan. Open its ticket and split the total across both payment methods.",
+    "clients": "Open the customer record before preparing the delivery note. Confirm the shipping address with your contact.",
+    "products": "Check the item’s pack size. When entering the quote, make sure the price matches the selected unit.",
+    "invoices": "Record the returned chair in stock. If the customer needs a financial adjustment, handle the credit against the relevant invoice.",
+    "purchasing": "Record the 30 cartons received. Another 20 are expected. Compare the supplier invoice with the quantities actually received.",
+    "scanner": "Keep the PDF next to the proposed lines. Change 13 to 18, then compare the totals before saving the draft.",
+    "stock": "Check availability at the source, then review the transfer and destination location in Casablanca.",
+    "manufacturing": "Start with the table’s bill of materials. Compare batch requirements with stock on hand before assigning workstations.",
+    "delivery": "Find the stop on the route. Record the rejected quantities and keep proof of delivery for the other packages.",
+    "finance": "Trace a payment to its invoice and check the associated accounting entry before the file is reviewed.",
+    "payments": "Apply the 2,000 MAD payment to the invoice. Review the open balance and check the next due date.",
+    "reports": "Compare the same periods across activities. Review purchases and sales for the activity with the largest margin change.",
+    "bank": "Compare the amount, date and reference of the bank transaction with the customer payment before matching them.",
+    "books": "Open the draft. Check account assignments and compare total debits with total credits. Posting is a separate step.",
+    "assets": "In the register, review the machine’s purchase document and depreciation to check its net value.",
+    "tax": "Prepare the VAT pack for the period and ask your accountant to review the supporting records. This does not file a return.",
+    "hr": "Compare leave dates with the month’s attendance. Review the payslip details before paying the salary.",
+    "planning": "Adjust Saturday’s start time for that week. Review the other shifts and publish the schedule.",
+    "appointments": "Check Tuesday in the CRM calendar. Reserve the agreed slot and confirm the time with the prospect.",
+    "exchanges": "The recipient requests a change in their workspace. Once the date is updated, they can review and accept the quote.",
+    "calls": "During the call, select the authorized document to present. Take notes and share a copy separately only if needed.",
+    "mandate": "Set the files and duration covered by the mandate. At the end of the engagement, review access and revoke it if needed.",
+    "pulse": "Open today’s priorities. Check the due date and available stock to decide which action comes first.",
+    "activity": "Start with items awaiting action. Open the request and review the document before deciding.",
+    "personal": "Create a private task. On a compatible phone, select the alerts you want and check browser permissions.",
+    "orbite": "Resume the lesson and ask Orbite to show you the field. You keep control of entry and confirmation.",
+    "approvals": "In this example, the amount rule routes the purchase to management. They can approve it or ask for a correction.",
+    "intelligence": "Compare periods and review the records behind the suggestion. Check permissions and confirmations before taking action.",
+    "documents": "Choose the quote template. Adjust the variable field and check its position in the PDF preview.",
+    "data": "Map the reference, description and price to the corresponding columns. Check units and values before importing.",
+    "roles": "Select the active company and check the team and permissions linked to the profile in that company.",
+    "support": "Describe the affected step in a ticket. Follow replies there and review any request for temporary access.",
+    "referrals": "Find the code in your referral area. After inviting the partner, review the invitation status there."
   }
 }

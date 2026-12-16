@@ -1,10 +1,10 @@
 {
-  "homeTitle": "D’Excel à Agent71.",
-  "homeAccent": "Un espace partagé.",
-  "homeIntro": "L’ERP pour les entreprises marocaines. Vos équipes suivent les ventes, le stock et les règlements sans recopier la même opération dans plusieurs fichiers.",
-  "homeMeta": "Agent71 | Des fichiers Excel à un ERP partagé",
-  "scopeMeta": "Modules et outils de gestion | Agent71",
-  "scopeDesc": "Explorez les modules, les fonctions de base et les outils partagés de l’espace Agent71.",
+  "homeTitle": "Toutes vos équipes.",
+  "homeAccent": "Un seul ERP.",
+  "homeIntro": "Agent71 réunit les achats, la production, les stocks, les ventes, la comptabilité et les RH des entreprises marocaines.",
+  "homeMeta": "Agent71 | L’ERP des entreprises marocaines",
+  "scopeMeta": "Agent71 | Découvrir l’ERP",
+  "scopeDesc": "Préparez un devis, livrez en deux fois et suivez le solde après un règlement ou un avoir.",
   "eiMeta": "Facturation électronique au Maroc | Agent 71",
   "eiDesc": "Comprendre les données de facture, la préparation d’un export structuré et les points à vérifier auprès de la DGI.",
   "termsMeta": "Conditions d’utilisation du site | Agent 71",
@@ -17,9 +17,9 @@
   "close": "Fermer le menu",
   "lang": "Langue",
   "journey": "En équipe",
-  "modules": "Modules",
+  "modules": "Fonctionnalités",
   "ei": "Facturation électronique",
-  "scope": "Catalogue produit",
+  "scope": "Découvrir Agent71",
   "terms": "Conditions d’utilisation",
   "privacy": "Confidentialité",
   "demo": "Demander une démo",
@@ -28,9 +28,9 @@
   "mailAction": "Écrire à HikariTech",
   "company": "À propos de HikariTech",
   "sample": "Exemple fictif · Documents illustratifs",
-  "scopeTitle": "Choisissez vos modules.",
-  "scopeAccent": "Équipe par équipe.",
-  "scopeLink": "Explorer les modules",
+  "scopeTitle": "Un seul ERP.",
+  "scopeAccent": "Toute votre équipe.",
+  "scopeLink": "Explorer les fonctionnalités",
   "eiHead": "Préparer la facture",
   "eiAccent": "électronique.",
   "eiHome": "De la facture à l’export structuré",
@@ -38,7 +38,7 @@
   "eiLink": "Lire le guide",
   "invoice": "Brouillon de facture",
   "invoiceFields": "Référence, devise et montant à contrôler",
-  "noExchange": "Exemple d’export. Aucun envoi à la DGI.",
+  "noExchange": "Exemple pédagogique. Enregistrer, valider en interne, émettre et transmettre à un tiers sont des étapes distinctes. Aucun envoi à la DGI.",
   "prep": "Préparer ses données",
   "check": "Points à vérifier",
   "ident": "Identifier les parties",
@@ -132,10 +132,10 @@
   "invoiceAmount": "Montant de la facture",
   "pricing": "Tarifs",
   "pricingMeta": "Tarifs sur devis | Agent 71",
-  "pricingDesc": "Préparez votre demande de devis Agent 71 en précisant les modules, les équipes et le parcours à examiner avec HikariTech.",
+  "pricingDesc": "Préparez un devis pour votre entreprise en indiquant le nombre d’utilisateurs et de sites concernés.",
   "pricingTitle": "Un devis pour",
   "pricingAccent": "votre entreprise.",
-  "pricingIntro": "Commencez par vos équipes et leurs modules. HikariTech vérifie le périmètre avec vous et prépare un devis.",
+  "pricingIntro": "Le tarif d’Agent71 est établi sur devis. Indiquez qui utilisera l’ERP et sur combien de sites pour préparer votre demande.",
   "priceRequest": "Demander un devis",
   "pricingMailNote": "Le lien ouvre votre messagerie. Vous pouvez compléter la demande avant de l’envoyer.",
   "pricingMailBody": "Bonjour,\n\nJe souhaite recevoir une proposition pour Agent 71.\n\nParcours ou modules souhaités :\nÉquipes et sites concernés :\nQuestions à aborder en démo :\n",
@@ -147,15 +147,15 @@
     ],
     [
       "Les équipes concernées",
-      "Indiquez qui utilisera les modules, qui validera les opérations et combien de sites sont concernés."
+      "Qui prépare la commande, qui confirme la livraison et qui valide le règlement dans Agent71 ?"
     ],
     [
       "Le contenu du devis",
-      "Faites préciser les modules disponibles, l’accompagnement proposé et les conditions de facturation."
+      "Vérifiez les fonctionnalités disponibles, l’accompagnement au démarrage et les conditions de facturation."
     ]
   ],
   "pricingLink": "Consulter les tarifs",
-  "captureSource": "Capture de test · Interface française",
+  "captureSource": "Aperçu local · Interface française · Exemples fictifs",
   "enlarge": "Agrandir la capture",
   "captures": {
     "activity": [
@@ -181,28 +181,28 @@
   },
   "scattered": "Outils séparés",
   "legacy": "Ancien logiciel",
-  "teamLabel": "Dans votre entreprise",
+  "teamLabel": "Exemple de vente · Deux livraisons",
   "teamTitle": "De la commande au règlement.",
   "teamIntro": "Choisissez une équipe pour voir ce qu’elle retrouve dans son espace.",
   "steps": [
     [
-      "Achats",
-      "Ouvrir la commande",
-      "À l’acceptation du devis, l’acheteur peut ouvrir sa commande. Le vendeur retrouve la sienne avec la validation éventuelle."
+      "Ventes",
+      "Préparer le devis",
+      "Quand l’acheteur accepte, retrouvez les commandes liées dans les deux espaces. Lors de la saisie côté fournisseur, confirmez que vous détenez le justificatif ou joignez-le."
     ],
     [
       "Stock",
-      "Vérifier les quantités",
+      "Livrer en deux fois",
       "Cinq unités reçues, deux facturées. L’entrepôt retrouve les trois qui restent à facturer."
     ],
     [
       "Trésorerie",
-      "Vérifier le règlement",
+      "Vérifier le solde",
       "La trésorerie distingue le chèque encaissé de l’impayé et retrouve son échéance."
     ]
   ],
-  "networkTitle": "Le devis traverse les entreprises.",
-  "networkIntro": "Retrouvez un partenaire dans l’annuaire sur inscription. Partagez un devis dans votre conversation. Chacun conserve son propre espace.",
+  "networkTitle": "Un devis, deux entreprises.",
+  "networkIntro": "Dans Agent71, trouvez une entreprise inscrite et invitez-la à se connecter. Chaque partenaire conserve ses données et ses propres autorisations.",
   "yourCompany": "Votre entreprise",
   "shareQuote": "Partage une version du devis",
   "yourPartner": "Votre partenaire",
@@ -213,67 +213,65 @@
   "roles": [
     [
       "Votre équipe",
-      "Une fiche, un message et une tâche pour le collègue qui prend la suite."
+      "Invitez des collègues en cours d’appel, prenez des notes et présentez une pièce autorisée sans l’envoyer en pièce jointe."
     ],
     [
       "Votre comptable",
-      "Un mandat précise le dossier et la durée d’accès."
+      "Précisez les dossiers et la durée du mandat, puis révoquez l’accès si nécessaire."
     ],
     [
-      "Vos outils",
-      "Une connexion autorisée donne à un assistant accès aux outils choisis."
+      "Votre partenaire",
+      "Retrouvez les invitations et les pièces reçues dans le Centre d’activité. « À traiter » regroupe les décisions en attente."
     ]
   ],
   "networkNav": "Réseau",
-  "catalogNote": "Fonctions observées en développement. En démo, vérifiez les modules accessibles à votre entreprise et les droits de chaque équipe.",
-  "familiesLabel": "Familles de modules",
+  "catalogNote": "Explorez les fonctions d’Agent71 par activité. L’ERP est en développement. En démo, vérifiez les fonctions disponibles et les droits de chaque équipe.",
+  "familiesLabel": "Activités dans Agent71",
   "families": {
     "commercial": "Relation client et ventes",
-    "operations": "Achats et logistique",
-    "finance": "Finance et pilotage",
-    "people": "Personnel et planning",
+    "operations": "Achats et production",
+    "finance": "Finance et comptabilité",
+    "people": "RH et planning",
     "partners": "Réseau et partenaires",
-    "workspace": "Outils de l’espace"
+    "workspace": "Pilotage et automatisation"
   },
   "coreType": "Fonction de base",
   "toolType": "Outil ou fonction",
-  "moduleType": "Module",
+  "moduleType": "Fonctionnalité",
   "catalog": {
     "crm": [
       "CRM",
-      "Retrouvez la prochaine action pour chaque prospect.",
+      "Répartissez les portefeuilles, planifiez les relances et transformez le prospect en client au moment de la vente.",
       [
         "Opportunités",
-        "Portefeuilles",
-        "Relances"
+        "Rendez-vous",
+        "Prestations"
       ]
     ],
     "quotes": [
-      "Devis",
-      "Gardez le lien entre l’offre acceptée, la commande et la suite de la vente.",
+      "Devis et commandes",
+      "Vérifiez les conditions de crédit client. Reprenez le devis accepté en commande puis suivez les livraisons partielles et les factures correspondantes.",
       [
-        "Versions du devis",
-        "Commandes clients",
-        "Validation en attente",
+        "Lignes libres",
+        "Échéances",
         "Bons de livraison"
       ]
     ],
     "subscriptions": [
       "Abonnements clients",
-      "Repérez les contrats à renouveler et les échéances à facturer.",
+      "Les contrats préparent les factures récurrentes en brouillon. Vérifiez les montants avant émission.",
       [
-        "Contrats de service",
         "Échéances",
         "Renouvellements"
       ]
     ],
     "pos": [
       "Point de vente",
-      "Du ticket au comptage de fin de session, suivez la vente au comptoir.",
+      "Au comptoir ou en salle, reprenez un panier en attente, choisissez une table et encaissez le ticket avec un ou plusieurs moyens de paiement.",
       [
-        "Tickets en attente",
-        "Sessions et espèces",
-        "Tables et cuisine"
+        "Plan de salle",
+        "Mouvements de caisse",
+        "Reçus"
       ]
     ],
     "clients": [
@@ -296,7 +294,7 @@
     ],
     "invoices": [
       "Factures clients",
-      "Retrouvez les factures et leurs corrections à partir des pièces de vente.",
+      "Depuis la commande, retrouvez les factures de chaque livraison. Distinguez le retour physique, l’avoir émis, le paiement et le remboursement.",
       [
         "Factures",
         "Avoirs",
@@ -305,32 +303,29 @@
     ],
     "purchasing": [
       "Achats",
-      "Rapprochez commandes, réceptions et factures dans le dossier fournisseur.",
+      "Du devis fournisseur au règlement, comparez les réceptions partielles aux commandes et aux factures. Le même partenaire peut être client et fournisseur avec deux historiques distincts.",
       [
-        "Fournisseurs",
-        "Bons de réception",
+        "Réceptions",
         "Frais d’approche",
-        "Lecture PDF ou photo à vérifier"
+        "Factures fournisseurs"
       ]
     ],
     "stock": [
       "Stock et entrepôts",
-      "Vérifiez ce qui a été reçu ou remis avant de préparer la facture, même sans le module Livraisons.",
+      "Suivez les entrées, les préparations et les transferts par emplacement. Distinguez les quantités livrées de celles restant à expédier.",
       [
-        "Emplacements et lots",
-        "Préparations et transferts",
+        "Lots et unités",
         "Inventaires et écarts",
         "Valorisation"
       ]
     ],
     "delivery": [
-      "Livraisons",
-      "Affectez une mission de transport et retrouvez sa preuve ou l’incident à traiter.",
+      "Livraison et flotte",
+      "Groupez les expéditions et affectez les arrêts aux chauffeurs et véhicules. Documentez les quantités refusées, les preuves et les incidents.",
       [
-        "Missions et tournées",
-        "Flotte et carburant",
-        "Preuves et incidents",
-        "Facturation transport"
+        "Tournées",
+        "Coûts de trajet",
+        "Carburant"
       ]
     ],
     "finance": [
@@ -361,20 +356,19 @@
       ]
     ],
     "bank": [
-      "Trésorerie et banques",
-      "Suivez le chèque remis jusqu’à son encaissement, puis pointez-le sur le relevé.",
+      "Banque et recouvrement",
+      "Suivez les encaissements partiels, soldes et échéances. Rapprochez chaque règlement du mouvement bancaire correspondant.",
       [
-        "Règlements fournisseurs",
-        "Recouvrement",
-        "Rapprochement PDF ou XLSX"
+        "Relances",
+        "Chèques et effets",
+        "Rapprochement"
       ]
     ],
     "books": [
-      "Comptabilité",
-      "Passez d’une écriture à sa pièce puis aux états de synthèse.",
+      "Comptabilité marocaine",
+      "Contrôlez les comptes, les débits et crédits avant de valider les écritures. Examinez les journaux, le grand livre et les balances par exercice.",
       [
-        "Journaux et grand livre",
-        "Lettrage et immobilisations",
+        "Lettrage",
         "Clôture",
         "Bilan et CPC"
       ]
@@ -417,7 +411,7 @@
     ],
     "network": [
       "Agent71 Network",
-      "Trouvez une entreprise inscrite à l’annuaire et établissez une relation avant de partager des pièces.",
+      "Recherchez une entreprise participante dans l’annuaire et envoyez une invitation. Chaque entreprise conserve son propre espace.",
       [
         "Annuaire volontaire",
         "Relations partenaires",
@@ -425,39 +419,37 @@
       ]
     ],
     "exchanges": [
-      "Échanges",
-      "Partagez un devis ou une facture avec un partenaire. Un devis accepté relie la commande acheteur à la commande vendeur, avec sa validation éventuelle.",
+      "Pièces partagées",
+      "Seuls les documents que vous choisissez de partager passent d’un espace à l’autre. Le destinataire peut demander une modification. L’envoi et l’acceptation du devis sont deux actions distinctes.",
       [
-        "Messages d’équipe",
-        "Conversations partenaires",
-        "Demandes de modification"
+        "Devis",
+        "Factures",
+        "Conversations"
       ]
     ],
     "mandate": [
       "Mandat comptable",
-      "Accordez à un comptable externe un accès limité au dossier concerné.",
+      "Accordez un mandat limité et révocable à un expert ou cabinet. Le professionnel passe d’un dossier client autorisé à un autre.",
       [
-        "Périmètre du mandat",
+        "Périmètre",
         "Durée",
         "Révocation"
       ]
     ],
     "approvals": [
-      "Approbations",
-      "Identifiez qui doit relire une pièce et quelle tâche reste ouverte.",
+      "Workflows et approbations",
+      "Dessinez un circuit qui attribue une tâche ou demande un accord selon un seuil de montant. Retournez une pièce pour correction et prévoyez les rappels.",
       [
-        "Validations",
-        "Tâches",
-        "Rappels"
+        "Conditions",
+        "Affectations",
+        "Validation"
       ]
     ],
     "intelligence": [
       "Agent71 Intelligence",
-      "Reliez un assistant aux outils autorisés de l’entreprise, selon la configuration.",
+      "Explorez les indicateurs, cherchez la cause d’un écart et préparez des propositions. Un client IA externe compatible se connecte via OAuth et MCP selon vos droits et confirmations.",
       [
-        "Connexions MCP",
-        "Conseil en lecture",
-        "Actions sur autorisation",
+        "Accès autorisé",
         "Journal d’activité"
       ]
     ],
@@ -471,12 +463,12 @@
       ]
     ],
     "roles": [
-      "Équipes et accès",
-      "Invitez un collaborateur et réglez ses droits dans chaque entreprise.",
+      "Équipes et entreprises",
+      "Un même profil peut passer d’une entreprise à l’autre. Chacune conserve ses données, ses fonctions, ses équipes et ses droits. Organisez les services et la hiérarchie.",
       [
-        "Invitations",
         "Rôles",
-        "Changement d’espace"
+        "Invitations",
+        "Organigramme"
       ]
     ],
     "support": [
@@ -495,6 +487,620 @@
         "Code de parrainage",
         "Suivi des invitations"
       ]
+    ],
+    "scanner": [
+      "Scan de documents",
+      "Comparez les lignes extraites au document source. Confirmez les valeurs justes ou corrigez les cellules, rapprochez les totaux puis préparez un brouillon.",
+      [
+        "PDF et photos",
+        "OCR à vérifier",
+        "Écarts"
+      ]
+    ],
+    "manufacturing": [
+      "Fabrication et qualité",
+      "De la nomenclature au coût de production, calculez les besoins en matières et planifiez les opérations par poste.",
+      [
+        "Ordres de fabrication",
+        "Ordonnancement",
+        "Contrôle qualité"
+      ]
+    ],
+    "history": [
+      "Saisie assistée",
+      "Sur les nouvelles pièces compatibles, choisissez une ancienne ligne accessible, modifiez la quantité ou le prix puis ajoutez-la. Les historiques client et fournisseur restent distincts dans chaque entreprise.",
+      [
+        "Suggestions",
+        "Prix unitaire",
+        "Quantités"
+      ]
+    ],
+    "assets": [
+      "Immobilisations",
+      "Retrouvez les biens de l’entreprise, les pièces d’acquisition, les amortissements et la valeur nette à réviser.",
+      [
+        "Registre",
+        "Valeur nette"
+      ]
+    ],
+    "pulse": [
+      "Tableau de bord et Pulse",
+      "Consultez les priorités du jour, les documents récents et les indicateurs selon votre rôle. Analysez la facturation client et fournisseur sur 3, 6 ou 12 mois.",
+      [
+        "Retards",
+        "Échéancier",
+        "Stock faible"
+      ]
+    ],
+    "activity": [
+      "Centre d’activité",
+      "« À traiter » réunit les décisions attendues. Consultez séparément les événements, les invitations et les documents reçus.",
+      [
+        "Validations",
+        "Notifications",
+        "Réception"
+      ]
+    ],
+    "personal": [
+      "Ma journée et mobilité",
+      "Gérez tâches privées et rappels. Choisissez les alertes pour messages personnels, invitations et chat d’entreprise sur chaque appareil compatible, selon les autorisations et l’installation.",
+      [
+        "Application web installable",
+        "Web Push sur accord",
+        "Chat d’entreprise"
+      ]
+    ],
+    "orbite": [
+      "Orbite",
+      "Suivez les leçons adaptées à votre rôle et repérez un champ avec « Me montrer ». Reprenez le parcours après une interruption. Orbite ne soumet aucun formulaire.",
+      [
+        "Prise en main",
+        "Aide à la validation"
+      ]
+    ],
+    "calls": [
+      "Messages et appels",
+      "Discutez en privé, en équipe ou avec un partenaire. Invitez un collègue en cours d’appel et prenez des notes. Présenter une pièce autorisée ne l’envoie pas en pièce jointe.",
+      [
+        "Audio et vidéo",
+        "Appels de groupe",
+        "Présentation de documents"
+      ]
+    ],
+    "data": [
+      "Données et récupération",
+      "Associez les colonnes d’un tableau à l’import. Exportez les données autorisées et restaurez les éléments disponibles dans la corbeille selon vos droits.",
+      [
+        "Correspondance",
+        "Export",
+        "Restauration"
+      ]
     ]
+  },
+  "morocco": "Pensé pour le Maroc",
+  "product": "L’ERP",
+  "solutions": "Par équipe",
+  "resources": "Ressources",
+  "overview": "Vue d’ensemble",
+  "watch": "Voir en action",
+  "dashboard": "Tableau de bord",
+  "dashTabs": [
+    "Vue d’ensemble",
+    "Ventes",
+    "Stock",
+    "Trésorerie"
+  ],
+  "dashMetrics": [
+    "Chiffre d’affaires",
+    "Encaissements",
+    "À encaisser",
+    "Commandes",
+    "Devis acceptés",
+    "Articles en stock",
+    "Réceptions",
+    "Livraisons",
+    "Décaissements",
+    "Solde"
+  ],
+  "dashPeriods": [
+    "Ce mois",
+    "Mois dernier",
+    "Cette année"
+  ],
+  "dashCaption": "Aperçu interactif · Données fictives",
+  "recent": "Activité récente",
+  "events": [
+    "Commande validée",
+    "Paiement reçu",
+    "Livraison effectuée"
+  ],
+  "alerts": "Notifications",
+  "salesTrend": "Évolution des ventes",
+  "tour": "Visite guidée",
+  "next": "Suivant",
+  "prev": "Précédent",
+  "play": "Lire",
+  "pause": "Pause",
+  "networkMore": "Voir le réseau dans Agent71",
+  "allSolutions": "Toutes les solutions",
+  "seeDemo": "Découvrez Agent71 avec votre équipe.",
+  "faq": "Questions fréquentes",
+  "answers": [
+    [
+      "Que regroupe Agent71 ?",
+      "Agent71 est un seul ERP. Vos équipes gèrent la relation client, les ventes, les achats, le stock, la finance et les ressources humaines dans le même espace. Network y relie vos échanges avec les partenaires."
+    ],
+    [
+      "Puis-je commencer avec une seule équipe ?",
+      "Oui. Choisissez une opération, comme le passage du devis à la facture. HikariTech vous montre les étapes dans Agent71 et les droits à accorder à vos collègues."
+    ],
+    [
+      "Comment remplacer mes fichiers Excel ?",
+      "Identifiez les fichiers que plusieurs personnes mettent à jour. Préparez un exemple anonymisé pour vérifier avec HikariTech quelles données peuvent être reprises et comment."
+    ],
+    [
+      "Mon comptable peut-il consulter mes dossiers ?",
+      "Le mandat comptable permet de préciser le dossier et la durée d’accès. Vous pouvez aussi révoquer le mandat."
+    ],
+    [
+      "Combien coûte Agent71 ?",
+      "HikariTech prépare un devis pour votre entreprise. Précisez le nombre d’utilisateurs, les sites et les opérations à couvrir. Agent71 est en développement. Confirmez les fonctions disponibles lors de la démo."
+    ]
+  ],
+  "solutionsMeta": "Agent71 par équipe | Ventes, logistique, finance et RH",
+  "solutionsTitle": "Un seul espace,",
+  "solutionsAccent": "toutes vos équipes.",
+  "solutionsDesc": "Découvrez ce que chaque équipe retrouve dans Agent71 et comment elle passe le relais à la suivante.",
+  "teams": [
+    "Commerce",
+    "Logistique",
+    "Finance",
+    "Ressources humaines"
+  ],
+  "scenarios": [
+    "De la première relance à la facture.",
+    "De la réception à la livraison.",
+    "Du paiement à la clôture.",
+    "Du planning à la paie."
+  ],
+  "networkMeta": "Échanges entre entreprises | Agent71 Network",
+  "networkHead": "D’un partenaire",
+  "networkAccent": "à l’autre.",
+  "networkDesc": "Partagez un devis, discutez des modifications et retrouvez la commande depuis votre propre espace.",
+  "networkSteps": [
+    "Trouver un partenaire",
+    "Partager un devis",
+    "Suivre la commande"
+  ],
+  "contactMeta": "Demander une démo ou un devis | Agent71",
+  "contactDesc": "Indiquez un exemple de votre quotidien. L’équipe HikariTech pourra vous montrer comment le traiter dans Agent71.",
+  "contactTitle": "Parlons de",
+  "contactAccent": "vos besoins.",
+  "contactFields": [
+    "Démo",
+    "Devis",
+    "Votre nom",
+    "E-mail professionnel",
+    "Entreprise",
+    "Vos priorités",
+    "Votre message",
+    "Ouvrir ma messagerie",
+    "Copier la demande",
+    "Demande copiée",
+    "Sélectionnez le texte pour le copier."
+  ],
+  "contactHint": "Précisez les équipes, les sites ou une opération à voir en démo…",
+  "contactNote": "Relisez et envoyez la demande dans votre messagerie. Vous pouvez aussi la copier et l’envoyer à",
+  "contact": "Contact",
+  "pricingTag": "Sur devis",
+  "orderStory": [
+    "De la commande",
+    "au règlement."
+  ],
+  "harborTitle": [
+    "Un devis,",
+    "deux entreprises."
+  ],
+  "harborCopy": "Partagez un devis avec votre partenaire. Il peut demander une modification ou l’accepter dans son propre espace.",
+  "orderCaptions": [
+    [
+      "Devis accepté",
+      "Le client accepte le devis pour dix chaises. La commande reprend les lignes convenues."
+    ],
+    [
+      "Deux livraisons",
+      "Six chaises partent aujourd’hui. Les quatre restantes seront livrées et facturées à part."
+    ],
+    [
+      "Solde à suivre",
+      "Sur 6 000 MAD TTC facturés, un règlement de 2 000 MAD laisse 4 000 MAD à encaisser avant tout avoir."
+    ]
+  ],
+  "seeScreen": "Voir dans Agent71",
+  "catalogLink": "Toutes les fonctionnalités",
+  "tryNow": "Essayer une vente",
+  "tryTitle": "Du devis",
+  "tryAccent": "à l’encaissement.",
+  "tryNote": "Simulation sans inscription · TVA fictive de 20 %",
+  "trySteps": [
+    "Devis",
+    "Commande",
+    "Livraison",
+    "Facture",
+    "Règlement"
+  ],
+  "tryActions": [
+    "Accepter le devis",
+    "Confirmer la livraison",
+    "Créer la facture",
+    "Encaisser le solde"
+  ],
+  "tryTips": [
+    "Riad Atlas veut renouveler ses luminaires. Ajustez la quantité et acceptez le devis comme le ferait votre partenaire dans Agent71.",
+    "La commande reprend le prix et la quantité du devis. Confirmez la sortie des articles pour voir le stock disponible évoluer.",
+    "La livraison est enregistrée. Créez la facture à partir des quantités livrées, sans les ressaisir.",
+    "Le montant facturé apparaît dans le solde client. Testez un premier versement ou encaissez la totalité.",
+    "L’acompte est déduit. Le solde indique exactement ce qu’il reste à encaisser.",
+    "La facture est soldée. Les ventes, le stock et la trésorerie partagent la même référence, du devis au dernier versement."
+  ],
+  "tryLabels": [
+    "Suspension en laiton",
+    "Quantité",
+    "Total",
+    "En stock",
+    "Solde client",
+    "Encaissé",
+    "Encaisser 50 %",
+    "Recommencer",
+    "Facture réglée",
+    "Prix unitaire",
+    "Réduire la quantité",
+    "Augmenter la quantité"
+  ],
+  "scaleLabels": [
+    "Utilisateurs",
+    "Sites",
+    "Préparer mon devis",
+    "Taille de votre entreprise"
+  ],
+  "actualScreen": "Dans votre tableau de bord",
+  "actualCopy": "En ouvrant Agent71, vous voyez ce qui a été facturé, ce qui a été encaissé et ce qu’il reste à recouvrer. Retrouvez ensuite les fiches clients et les factures à suivre.",
+  "teamWalkthrough": [
+    [
+      "Un riad souhaite dix chaises. Sur la fiche du prospect, gardez le contact du décideur et fixez la prochaine relance.",
+      "Envoyez votre offre à Riad Atlas. La version acceptée sert de référence pour préparer la commande.",
+      "À la livraison, retrouvez les articles vendus et suivez le solde dû sans ouvrir un autre fichier."
+    ],
+    [
+      "Rapprochez les articles commandés des colis reçus et de la facture fournisseur.",
+      "Sur 24 chaises en stock, six partent aujourd’hui. Il en reste 18 en stock et quatre à expédier sur cette commande.",
+      "Confiez la tournée au livreur. En cas de litige, retrouvez la preuve de livraison ou l’incident signalé."
+    ],
+    [
+      "Sur 6 000 MAD TTC, le riad paie 2 000 MAD. Une fois l’avoir de 600 MAD émis, il reste 3 400 MAD à encaisser.",
+      "Suivez le chèque jusqu’à son encaissement, puis rapprochez le règlement de la ligne du relevé bancaire.",
+      "Depuis une écriture, ouvrez la pièce d’origine pour expliquer un écart au comptable."
+    ],
+    [
+      "Réservez un créneau pour accueillir une nouvelle recrue et retrouvez le rendez-vous dans l’agenda.",
+      "Affectez les horaires de la semaine à l’équipe et publiez le planning.",
+      "Pour préparer la paie, retrouvez les absences, les pointages et les frais du mois dans Agent71."
+    ]
+  ],
+  "exportToggle": [
+    "Voir les données",
+    "Voir la facture"
+  ],
+  "groupTitle": "Votre demande de devis",
+  "quoteHelp": "Ces chiffres seront repris dans votre demande. HikariTech confirmera le tarif avec vous.",
+  "closeView": "Fermer",
+  "sourceNote": "Les captures montrent des dossiers de test distincts de la simulation. Les fonctionnalités peuvent varier selon la version, l’offre et vos droits.",
+  "fullSize": "Ouvrir le détail en taille réelle",
+  "viewModes": [
+    "Ordinateur",
+    "Téléphone"
+  ],
+  "seeInAction": "Visite guidée",
+  "shots": {
+    "pulse": [
+      "Tableau de bord",
+      "Pulse réunit les échéances du jour, les retards et le stock faible. Les raccourcis dépendent de votre rôle."
+    ],
+    "quote": [
+      "Devis",
+      "Choisissez un client et un article, ou saisissez une ligne libre. Le prix reste modifiable et la date de livraison peut rester ouverte."
+    ],
+    "delivery": [
+      "Livraisons",
+      "Une commande confirmée peut partir en plusieurs fois. Suivez les bons de livraison et les quantités qui restent à expédier."
+    ],
+    "invoices": [
+      "Factures",
+      "Ouvrez la commande pour retrouver les factures associées. Un règlement peut solder une facture et laisser la suivante ouverte."
+    ],
+    "credit": [
+      "Avoirs",
+      "Sur mobile, distinguez les paiements, les avoirs et les remboursements pour expliquer le solde."
+    ],
+    "analysis": [
+      "Analyses",
+      "Comparez les ventes, les achats et les marges entre deux périodes. Sur le tableau de bord, affichez trois, six ou douze mois de facturation."
+    ],
+    "due": [
+      "Échéancier",
+      "Consultez les montants en retard, à sept jours et au-delà. Ouvrir le dossier ne déclenche ni relance ni paiement."
+    ],
+    "network": [
+      "Agent71 Network",
+      "Trouvez une entreprise inscrite et invitez-la à se connecter. Vous choisissez ensuite les pièces à partager."
+    ],
+    "scan": [
+      "Lecture du PDF",
+      "Comparez le PDF aux lignes proposées. Vérifiez chaque quantité incertaine, confirmez la bonne valeur ou corrigez la cellule."
+    ],
+    "review": [
+      "Contrôle des totaux",
+      "Vérifiez le HT, la TVA et le TTC avec l’original. Enregistrez le brouillon après votre contrôle. La reconnaissance peut se tromper."
+    ],
+    "entry": [
+      "Écriture en brouillon",
+      "Dans cet autre dossier, contrôlez les imputations et comparez le débit au crédit. La validation comptable reste une action distincte."
+    ],
+    "room": [
+      "Plan de salle",
+      "Passez de la caisse au téléphone. Sélectionnez la terrasse et une table libre pour ouvrir le ticket."
+    ],
+    "ticket": [
+      "Ticket en cours",
+      "Ajoutez deux cafés, notez « sans sucre », puis marquez la commande prête à servir. À l’encaissement, combinez les moyens de paiement si besoin."
+    ],
+    "production": [
+      "Fabrication",
+      "Repérez les matières manquantes et les ordres à planifier. Affectez les opérations aux postes puis suivez la qualité et les coûts."
+    ],
+    "flow": [
+      "Approbations",
+      "Dans cet exemple, sous 600 MAD TTC, une tâche suffit. À partir de 600 MAD, la direction est avertie et un accord est demandé."
+    ],
+    "design": [
+      "Modèles PDF",
+      "Choisissez un modèle, ajustez le titre, la police et les champs variables, puis prévisualisez le PDF avant export."
+    ],
+    "guide": [
+      "Orbite",
+      "Choisissez « Me montrer » pour retrouver une action à l’écran. Reprenez le guide après un détour. Orbite ne soumet aucun formulaire."
+    ],
+    "personal": [
+      "Ma journée",
+      "Gardez vos tâches privées et choisissez les alertes sur chaque appareil compatible. Les notifications Web Push dépendent des autorisations et de l’installation."
+    ],
+    "organisation": [
+      "Organigramme",
+      "Visualisez les services, les responsables et les droits de chaque membre de l’équipe."
+    ]
+  },
+  "stories": [
+    "Du PDF fournisseur à l’écriture.",
+    "Le café ouvre sa terrasse.",
+    "De l’atelier à la validation.",
+    "Votre espace au quotidien.",
+    "Sur quoi agir aujourd’hui ?"
+  ],
+  "scenesLabel": "En situation",
+  "saleStages": [
+    "Devis",
+    "Commande",
+    "Livraisons",
+    "Factures",
+    "Solde",
+    "Suivi"
+  ],
+  "stageCopy": [
+    [
+      "Préparez le devis",
+      "Choisissez un client, ajustez la quantité et le prix hors taxe. La date de livraison peut rester ouverte.",
+      "Partager le devis"
+    ],
+    [
+      "Le client décide",
+      "Le devis partagé attend une réponse. Acceptez-le du côté acheteur pour créer la commande.",
+      "Accepter le devis"
+    ],
+    [
+      "Commande confirmée",
+      "Choisissez la quantité à livrer maintenant. La commande du client reste distincte de la facture du vendeur.",
+      "Livrer le premier lot"
+    ],
+    [
+      "Première livraison",
+      "Le stock a diminué. Facturez seulement les unités livrées. Le reste de la commande reste ouvert.",
+      "Créer la facture 1"
+    ],
+    [
+      "Facture 1 émise",
+      "La première facture est à encaisser. Expédiez les articles restants sur un second bon de livraison.",
+      "Livrer le solde"
+    ],
+    [
+      "Deuxième livraison",
+      "Toute la commande est livrée. La deuxième livraison attend sa propre facture.",
+      "Créer la facture 2"
+    ],
+    [
+      "Deux factures à suivre",
+      "Enregistrez un versement partiel sur la première facture ou encaissez la totalité.",
+      "Encaisser"
+    ],
+    [
+      "Règlement enregistré",
+      "Passez au tableau de bord ou simulez le retour d’une chaise de la seconde livraison.",
+      "Enregistrer un retour"
+    ],
+    [
+      "Une chaise retournée",
+      "La chaise a réintégré le stock. Le retour physique ne change pas le solde. Émettez séparément l’avoir sur la facture 2.",
+      "Émettre l’avoir"
+    ],
+    [
+      "Avoir déduit",
+      "L’avoir réduit le montant dû sur la deuxième facture. Aucun paiement supplémentaire n’a été enregistré.",
+      "Voir le tableau de bord"
+    ],
+    [
+      "Tableau de bord",
+      "Ouvrez le détail pour comprendre le solde. Cette consultation ne déclenche ni relance ni encaissement.",
+      "Voir les pièces"
+    ],
+    [
+      "Commande soldée",
+      "Les deux factures sont soldées. Retrouvez les règlements et les éventuels avoirs dans le dossier.",
+      "Voir les pièces"
+    ]
+  ],
+  "saleFields": [
+    "Client",
+    "Chaise en bois",
+    "Prix HT · MAD",
+    "À livrer maintenant",
+    "HT",
+    "TVA",
+    "TTC",
+    "À livrer",
+    "Facturé TTC",
+    "Avoir",
+    "En stock",
+    "Reçu",
+    "À encaisser",
+    "Facture",
+    "Retour",
+    "Livré",
+    "Régler le solde",
+    "Modifier le devis",
+    "Fermer le détail",
+    "Lot",
+    "Montant",
+    "Règlement",
+    "Total TTC",
+    "Saisissez un prix entier de 100 à 9 999 MAD."
+  ],
+  "planHeading": "Combien de personnes dans Agent71 ?",
+  "planNote": "Capacité en utilisateurs internes actifs, propriétaire inclus. La capacité d’Apex Dédié est fixée par contrat. HikariTech confirme le périmètre et le tarif sur devis.",
+  "contract": "Sur contrat",
+  "exploreFeatures": "Explorer les {count} fonctions",
+  "featureHeading": "{count} fonctionnalités",
+  "featureAccent": "par métier.",
+  "byRole": "Le quotidien de chaque équipe",
+  "areaLabels": {
+    "pulse": "Pulse",
+    "scan": "Achats",
+    "production": "Production",
+    "analysis": "Finance",
+    "organisation": "Équipe",
+    "room": "Restaurant",
+    "network": "Réseau",
+    "flow": "Validations"
+  },
+  "featureTeaser": {
+    "operations": "Vérifiez le stock avant de lancer la fabrication.",
+    "finance": "Rapprochez les règlements de votre relevé bancaire.",
+    "people": "Organisez les horaires, les congés et la paie.",
+    "commercial": "Suivez un client du premier contact à la facture.",
+    "partners": "Partagez un document en appel avec un partenaire.",
+    "workspace": "Demandez un accord au-delà d’un montant choisi."
+  },
+  "featureNote": "La disponibilité dépend de la version, de l’offre et de vos droits.",
+  "familyCount": {
+    "other": "{count} fonctions"
+  },
+  "viewPlans": "Comparer les offres",
+  "networkExchange": [
+    "Fournisseur",
+    "Client",
+    "Devis envoyé",
+    "Devis accepté",
+    "Exemple de devis envoyé par le fournisseur et accepté par le client."
+  ],
+  "situations": {
+    "crm": "Un hôtel demande un devis pour 40 chambres. Qui le rappelle demain ?",
+    "quotes": "Le client confirme dix chaises mais n’en veut que six aujourd’hui. Comment suivre les quatre autres ?",
+    "history": "Une boutique recommande les mêmes articles avec un nouveau prix. Faut-il tout ressaisir ?",
+    "subscriptions": "Un contrat de maintenance revient chaque mois. Quand vérifier la prochaine facture ?",
+    "pos": "En terrasse, deux clients veulent partager l’addition entre carte et espèces. Comment encaisser ?",
+    "clients": "Le point de livraison change. Où retrouver les adresses et le contact du client ?",
+    "products": "Le café vend du thé en boîte et à l’unité. Comment garder les bonnes unités sur les devis ?",
+    "invoices": "Une chaise revient après deux livraisons. Comment distinguer le retour de l’avoir ?",
+    "purchasing": "Le fournisseur livre 30 cartons sur 50. Que reste-t-il à réceptionner et à facturer ?",
+    "scanner": "Le PDF indique 18 unités et la lecture propose 13. Où corriger la quantité avant validation ?",
+    "stock": "Le dépôt de Rabat prépare un transfert vers Casa. Où vérifier les quantités par emplacement ?",
+    "manufacturing": "Une série de tables est prévue lundi. Quels matériaux manquent avant de lancer l’atelier ?",
+    "delivery": "Sur une tournée de trois arrêts, un client refuse deux colis. Comment garder la trace de l’incident ?",
+    "finance": "Le cabinet prépare la clôture. Comment passer des règlements aux pièces à réviser ?",
+    "payments": "Un client règle 2 000 MAD sur 6 000 MAD. Où retrouver les 4 000 MAD encore dus ?",
+    "reports": "Les ventes augmentent mais la marge recule. Quelle activité explique l’écart ?",
+    "bank": "Un virement apparaît sur le relevé. À quel encaissement correspond-il ?",
+    "books": "Avant la clôture, comment vérifier qu’une écriture est équilibrée ?",
+    "assets": "Une machine entre à l’atelier. Où retrouver sa facture et sa valeur nette en fin d’année ?",
+    "tax": "Votre comptable demande les justificatifs de TVA du trimestre. Que lui préparer ?",
+    "hr": "Un salarié prend trois jours de congé. Que vérifier avant de préparer la paie ?",
+    "planning": "Le magasin ouvre plus tôt samedi. Comment communiquer les nouveaux horaires à l’équipe ?",
+    "appointments": "Un prospect propose une visite mardi matin. Où réserver le créneau ?",
+    "exchanges": "Le client demande un autre délai. Peut-il répondre au devis avant de l’accepter ?",
+    "calls": "En réunion, comment présenter une facture autorisée sans en envoyer une copie ?",
+    "mandate": "Le cabinet change en juin. Comment limiter la durée d’accès à vos dossiers ?",
+    "pulse": "À l’ouverture, faut-il traiter un retard de paiement ou un stock faible ?",
+    "activity": "Quelles demandes attendent encore votre accord parmi les événements du jour ?",
+    "personal": "En déplacement, comment garder un rappel privé et choisir les alertes du téléphone ?",
+    "orbite": "Vous avez quitté un guide pour consulter un dossier. Comment retrouver le bon champ ?",
+    "approvals": "Pour un achat de 750 MAD, comment demander un accord si le seuil est fixé à 600 MAD ?",
+    "intelligence": "Une marge baisse ce mois-ci. Comment étudier les raisons possibles dans les données autorisées ?",
+    "documents": "Votre nouveau devis doit afficher une autre référence. Où vérifier le rendu avant export ?",
+    "data": "Votre catalogue est dans un tableur. Comment associer ses colonnes aux bons champs ?",
+    "roles": "Une responsable suit deux sociétés. Comment distinguer ses droits dans chacune ?",
+    "support": "Un problème revient à la saisie. Comment suivre la réponse de l’assistance ?",
+    "referrals": "Un partenaire souhaite découvrir Agent71. Où retrouver votre code et suivre son invitation ?"
+  },
+  "caseLabel": "Cas pratique",
+  "related": "À découvrir aussi",
+  "catalogSearch": "Rechercher une fonctionnalité",
+  "emptySearch": "Aucun résultat. Essayez un autre terme.",
+  "scopeIntro": "Explorez le travail des équipes dans Agent71. Consultez un écran, essayez une vente ou choisissez une fonctionnalité.",
+  "answersByFeature": {
+    "crm": "Attribuez le prospect au commercial qui prépare le devis. Fixez le rappel au lendemain, puis consignez la décision de l’hôtel.",
+    "quotes": "Confirmez la commande de dix chaises. Sur le premier bon, indiquez six unités. La commande garde les quatre restantes à livrer.",
+    "history": "Choisissez une ligne du dernier devis client et ajustez son prix avant de l’ajouter. Vérifiez la quantité reprise.",
+    "subscriptions": "À l’échéance, ouvrez le brouillon lié au contrat. Relisez la période et le montant avant de décider de l’émission.",
+    "pos": "Ouvrez la table sur le plan de salle. Reprenez son ticket et répartissez le total entre les deux moyens de paiement.",
+    "clients": "Consultez la fiche client avant de préparer le bon. Confirmez l’adresse de livraison avec votre contact.",
+    "products": "Vérifiez le conditionnement sur la fiche article. À la saisie, contrôlez que le prix correspond bien à l’unité choisie.",
+    "invoices": "Enregistrez la réception de la chaise côté stock. Si une correction financière est nécessaire, traitez l’avoir sur la facture concernée.",
+    "purchasing": "Enregistrez la réception de 30 cartons. Les 20 autres restent attendus. Comparez la facture du fournisseur aux quantités reçues.",
+    "scanner": "Gardez le PDF ouvert à côté des lignes proposées. Remplacez 13 par 18, puis comparez les totaux avant de conserver le brouillon.",
+    "stock": "Contrôlez le disponible au départ, puis vérifiez le transfert et l’emplacement de destination dans le dépôt de Casablanca.",
+    "manufacturing": "Partez de la nomenclature de la table. Comparez les besoins de la série au stock disponible avant d’affecter les postes.",
+    "delivery": "Repérez l’arrêt dans la tournée. Indiquez les quantités refusées et conservez la preuve de livraison pour les autres colis.",
+    "finance": "Reprenez un règlement, rapprochez-le de la facture et vérifiez l’écriture correspondante avant la révision du dossier.",
+    "payments": "Affectez les 2 000 MAD à la facture. Consultez le solde ouvert puis vérifiez la prochaine échéance.",
+    "reports": "Comparez les mêmes périodes pour chaque activité. Examinez les achats et les ventes de celle dont la marge a le plus changé.",
+    "bank": "Comparez le montant, la date et la référence du mouvement avec le règlement client avant de les rapprocher.",
+    "books": "Ouvrez le brouillon. Relisez les comptes et comparez les totaux débit et crédit. La validation reste une étape distincte.",
+    "assets": "Dans le registre, reprenez la pièce d’acquisition et les amortissements de la machine pour revoir sa valeur nette.",
+    "tax": "Préparez le Pack TVA pour la période et faites contrôler les justificatifs par le comptable. Cette préparation ne dépose aucune déclaration.",
+    "hr": "Comparez les dates du congé au pointage du mois. Vérifiez les éléments du bulletin avant le règlement du salaire.",
+    "planning": "Ajustez la prise de poste du samedi dans la semaine concernée. Vérifiez les autres créneaux puis publiez le planning.",
+    "appointments": "Vérifiez les créneaux du mardi dans l’agenda CRM. Réservez celui convenu et confirmez l’heure avec le prospect.",
+    "exchanges": "Le destinataire demande une correction dans son espace. Après révision du délai, il peut examiner le devis et décider de l’accepter.",
+    "calls": "Pendant l’appel, choisissez la pièce autorisée à présenter. Notez les décisions et partagez une copie séparément si nécessaire.",
+    "mandate": "Précisez les dossiers et la durée du mandat. À la fin de la mission, vérifiez les accès et révoquez le mandat si nécessaire.",
+    "pulse": "Ouvrez les priorités du jour. Vérifiez la date d’échéance et le stock disponible pour décider de la première action.",
+    "activity": "Commencez par les éléments à traiter. Ouvrez la demande concernée et relisez la pièce avant de prendre une décision.",
+    "personal": "Créez une tâche privée. Sur un téléphone compatible, sélectionnez les alertes souhaitées et vérifiez les autorisations du navigateur.",
+    "orbite": "Reprenez la leçon et demandez à Orbite de montrer le champ. Vous gardez la main sur la saisie et la validation.",
+    "approvals": "Dans cet exemple, la condition sur le montant oriente l’achat vers la direction. Elle peut approuver ou demander une correction.",
+    "intelligence": "Comparez les périodes puis vérifiez les pièces qui expliquent la proposition. Contrôlez les droits et les confirmations avant toute action.",
+    "documents": "Sélectionnez le modèle du devis. Ajustez le champ variable et vérifiez son emplacement dans l’aperçu PDF.",
+    "data": "Associez la référence, le libellé et le prix aux colonnes correspondantes. Vérifiez les unités et les valeurs avant l’import.",
+    "roles": "Choisissez la société active, puis vérifiez l’équipe et les droits associés au profil dans cette société.",
+    "support": "Précisez l’étape concernée dans un ticket. Consultez les réponses dans ce dossier et vérifiez toute demande d’accès temporaire.",
+    "referrals": "Retrouvez le code dans votre espace de parrainage. Après l’invitation, consultez son état dans le suivi."
   }
 }

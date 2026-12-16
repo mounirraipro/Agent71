@@ -1,0 +1,55 @@
+.directory,.questions,.highlights { padding-block:clamp(36px,5vw,78px) 78px }
+.directory>p:not(.kicker) { max-width:740px }
+.feature-search { display:flex; align-items:center; gap:12px; border:1px solid #c6cad2; padding:0 18px; border-radius:12px; max-width:630px; margin-bottom:54px; color:#515661 }
+.feature-search:focus-within { outline:2px solid var(--purple); outline-offset:3px }
+.feature-search input { width:100%; padding-block:16px; outline:none; border:0; background:transparent; color:var(--ink); min-width:0 }
+.index-group { padding-block:30px 40px; display:grid; grid-template-columns:30% 1fr; gap:5%; border-top:1px solid var(--line) }
+.index-group h2 { font-size:clamp(22px,2vw,30px); letter-spacing:-.035em }
+.index-group h2 a { display:flex; align-items:center; gap:10px }
+.index-group h2 svg { width:22px; color:var(--purple) }
+.route-links,.highlights>div { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px }
+.index-group .route-links { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.route-links a { display:grid; grid-template-columns:1fr auto; align-items:start; align-content:start; gap:7px; background:#f5f6f8; border-radius:12px; padding:22px }
+.route-links strong { font-size:18px; letter-spacing:-.025em }
+.route-links svg { width:18px; height:20px }
+.route-links span { grid-column:1/-1; line-height:1.55; color:var(--muted); font-size:14px }
+.route-links a:hover { background:#eee9fc; transform:translateY(-2px) }
+.crumbs { display:flex; gap:12px; flex-wrap:wrap; color:var(--muted); font-size:14px; font-weight:580; padding-top:34px }
+.crumbs a:hover,.highlights a:hover h3,.index-group h2 a:hover { color:var(--purple) }
+.topic-spread { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.06fr); gap:6%; align-items:center; padding-block:clamp(32px,5vw,76px) }
+.topic-spread h1,.questions h1,.sale-preview h1 { font-size:clamp(38px,4.5vw,68px); overflow-wrap:anywhere }
+.topic-spread>img { width:100%; max-width:420px; max-height:430px; object-fit:contain; margin:auto; border-radius:16px; animation:appear .48s ease }
+.topic-spread ul { margin:0 0 28px; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px }
+.topic-spread li { border:1px solid var(--line); padding:8px 12px; font-size:14px; border-radius:9px }
+.case { background:#f2ecff; border-radius:18px; padding:clamp(24px,4vw,60px); display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:4px 7% }
+.case h2 { font-size:clamp(26px,2.5vw,38px); letter-spacing:-.045em }
+.case .kicker { grid-column:1/-1; margin-bottom:12px }
+.case p:not(.kicker) { color:#363246 }
+.topic .screen-story { width:100% }
+.more-features { padding-block:66px; border-top:1px solid var(--line) }
+.more-features h2,.highlights h2 { font-size:clamp(30px,3vw,44px); margin-bottom:28px }
+.more-features>p { margin-top:18px; font-size:14px }
+.questions { max-width:820px }
+.questions h1 { margin-bottom:32px }
+.highlights>div { gap:36px 24px }
+.highlights a>div { background:#f3f4f6; border:1px solid var(--line); border-radius:14px; padding:16px; overflow:hidden }
+.highlights img { width:100%; aspect-ratio:1.6; object-fit:contain; transition:transform .4s }
+.highlights a:hover img { transform:scale(1.05) }
+.highlights h3 { display:flex; align-items:center; justify-content:space-between; font-size:23px; margin:18px 0 10px }
+.highlights p { font-size:15px }
+@media(max-width:920px){
+ .index-group,.topic-spread,.case { grid-template-columns:minmax(0,1fr); gap:22px }
+ .case .kicker { margin:0 }
+ .route-links,.highlights>div { grid-template-columns:repeat(2,minmax(0,1fr)) }
+ .topic-spread>img { max-width:320px }
+ .topic-spread .studio-stage { min-height:0 }
+}
+@media(max-width:580px){
+ .route-links,.index-group .route-links,.highlights>div { grid-template-columns:minmax(0,1fr) }
+ .directory h1 { font-size:clamp(32px,9vw,44px); overflow-wrap:anywhere }
+ .route-links a { padding:16px }
+ .feature-search { margin-bottom:22px }
+ .topic-spread h1,.questions h1,.sale-preview h1 { font-size:clamp(32px,9vw,41px) }
+ .crumbs { gap:7px; font-size:13px }
+ .inline-actions { row-gap:16px }
+}

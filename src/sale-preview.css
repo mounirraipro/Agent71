@@ -1,0 +1,111 @@
+.sale-preview { padding-block:clamp(36px,5vw,78px); scroll-margin-top:calc(-26px - clamp(36px,5vw,78px) + 18px) }
+.sale-preview>header { text-align:center; margin-bottom:26px }
+.sale-preview>header p { margin-top:15px; font-size:15px }
+.sample-app { --mint:#097959; max-width:1040px; margin:auto; padding:clamp(18px,3vw,46px); border-radius:20px; background:#f5f5f7; box-shadow:0 22px 64px #43256e10; border:1px solid #eee7ff }
+.sample-bar,.sample-bar button,.sale-progress,.sale-document>div,.quantity,.sale-controls,.sale-metrics>div { display:flex; align-items:center }
+.sample-bar,.sale-document>div { justify-content:space-between }
+.sample-bar .agent71-lockup { font-size:22px }
+.sample-bar button { gap:8px; font-size:14px; font-weight:550; color:var(--muted); min-height:40px }
+.sample-bar button:hover { color:var(--purple) }
+.sale-progress { list-style:none; margin:28px 0 38px; padding:0; justify-content:space-between }
+.sale-progress li { position:relative; width:16.66%; display:grid; justify-items:center; font-size:14px; font-weight:570; gap:9px; color:#696578 }
+.sale-progress li:not(:last-child):after { content:""; position:absolute; top:24px; inset-inline-start:50%; height:2px; width:100%; background:#e6e2ee }
+.sale-progress li.complete:after { background:#95d4bb }
+.sale-progress span { display:grid; place-items:center; width:48px; height:48px; background:white; border:1px solid var(--line); border-radius:50%; z-index:1; transition:background .25s }
+.sale-progress svg { width:21px }
+.sale-progress [aria-current] { color:var(--purple) }
+.sale-progress [aria-current] span { color:white; background:var(--purple); box-shadow:0 0 0 5px #693af218 }
+.sale-progress .complete { color:var(--mint) }
+.sale-progress .complete span { color:white; background:var(--mint); box-shadow:none }
+.sale-workspace { display:grid; align-items:center; grid-template-columns:1fr 1fr; gap:6% }
+.sale-document { border-radius:14px; padding:24px; background:white; border:1px solid #ebe7ee; box-shadow:0 6px 22px #45286709 }
+.sale-document>div { font-size:15px; font-weight:540; gap:14px }
+.sample-app small { display:block; font-size:13px; font-weight:480; color:var(--muted); margin-top:3px }
+.sale-total { padding-top:18px; margin-top:18px; border-top:1px dashed #ded9e4 }
+.sale-total strong { font-size:23px; letter-spacing:-.035em }
+.quantity button { display:grid; place-items:center; width:36px; height:36px; border-radius:10px; color:#262330; background:#f3f2f5 }
+.quantity button:not(:disabled):hover { background:#e9e2ff }
+.quantity svg { width:16px }
+.quantity output { min-width:36px; text-align:center; font-weight:650 }
+.sale-task>div:first-child,.sale-metrics strong { animation:appear .35s ease }
+.sale-task h3 { font-size:clamp(26px,2.5vw,38px) }
+.sale-task p { margin:14px 0 24px; font-size:17px }
+.sale-controls { gap:16px; flex-wrap:wrap }
+.sale-controls .action-link { min-height:48px; padding-inline:18px }
+.sale-metrics { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:32px; border-top:1px solid var(--line); padding-top:26px }
+.sale-metrics>div { gap:15px; justify-content:center }
+.sale-metrics svg { color:var(--purple) }
+.sale-metrics>div:last-child svg { color:var(--mint) }
+.sale-metrics strong { display:block; font-size:clamp(18px,1.65vw,25px); letter-spacing:-.04em; font-weight:650; margin-top:6px }
+@media(min-width:781px) and (max-height:860px){
+  .sample-app { padding:18px 28px }
+  .sale-preview>header { margin-bottom:16px }
+  .sale-preview>header h2 { font-size:36px }
+  .sale-preview>header p { margin-top:8px }
+  .sale-progress { margin:10px 0 20px }
+  .sale-document { padding:18px }
+  .sale-metrics { margin-top:18px; padding-top:12px }
+}
+@media(max-width:780px){
+  .sale-workspace { grid-template-columns:100%; gap:22px }
+  .sale-task p { margin:10px 0 15px; font-size:15px }
+  .sale-metrics svg { display:none }
+  .sale-controls .action-link { font-size:14px }
+}
+@media(max-width:550px){
+  .sale-preview>header { margin-bottom:14px }
+  .sale-preview>header p { font-size:13px; margin-top:8px }
+  .sale-preview>header h2 { font-size:28px }
+  .sale-workspace { gap:15px }
+  .sale-task h3 { font-size:22px }
+  .sale-task p { font-size:14px; margin:6px 0 12px }
+  .sample-app { padding:14px; border-radius:20px }
+  .sample-bar .agent71-lockup { font-size:17px }
+  .sample-bar button { font-size:12px }
+  .sale-progress { margin:12px -8px 20px }
+  .sale-progress li { font-size:clamp(8px,2.4vw,12px); letter-spacing:-.03em }
+  .sale-progress span { width:34px; height:34px }
+  .sale-progress svg { width:16px }
+  .sale-progress li:not(:last-child):after { top:16px }
+  .sale-document { padding:15px; border-radius:15px }
+  .sale-total { padding-top:12px; margin-top:12px }
+  .sale-document>div { font-size:14px; gap:9px }
+  .sale-total strong { font-size:19px }
+  .sale-metrics { margin-top:16px; padding:12px 0 8px; gap:4px; text-align:center; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .sale-metrics small { font-size:11px }
+  .sale-metrics strong { font-size:clamp(12px,3.4vw,16px) }
+}
+.sale-progress [aria-current] span { background:#282631; box-shadow:0 0 0 4px #e3e1ea }
+.sale-progress [aria-current] { color:#282631 }
+.sale-metrics svg { color:#62616f }
+.sale-metrics>div:last-child svg { color:#a96817 }
+.sale-document select,.sale-document input { background:#f7f7f9; border:1px solid #d6d5dd; border-radius:9px; padding:8px; font-size:16px; font-weight:650; max-width:70% }
+.sale-document input { width:96px; text-align:end }
+.sale-document label { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:10px; font-size:14px }
+.sale-document .chairs { display:grid; grid-template-columns:repeat(10,1fr); gap:4px; padding:14px 0; color:#c6c5cf }
+.chairs svg { width:100%; max-width:35px; transition:color .3s }
+.chairs .ready { color:#746397 }
+.chairs .sent { color:#15785a }
+.chairs .back { color:#cb8437 }
+.sale-document .ledger-row { font-size:14px; border-top:1px solid #e4e3e9; margin-top:12px; padding-top:12px; flex-wrap:wrap; gap:5px }
+.sale-document .record-details { display:grid; justify-content:stretch; margin-top:18px; font-size:14px }
+.record-details>div { display:flex; flex-wrap:wrap; gap:4px 12px; border-top:1px solid #e4e3e9; padding-top:10px; justify-content:space-between }
+.sale-controls .action-link { gap:6px; flex-wrap:wrap; font-size:14px }
+.sale-controls .text-link { min-height:42px }
+@media(max-width:650px){
+ .sale-progress li { font-size:10px }
+ .sale-progress { margin-inline:-9px }
+ .sale-metrics { grid-template-columns:1fr 1fr; gap:10px }
+ .sale-metrics strong { margin-top:1px; font-size:16px }
+ .sale-document .ledger-row { font-size:12px }
+ .sale-total { margin-top:10px; padding-top:10px }
+ .sale-task h3 { font-size:21px }
+ .sale-controls { gap:4px 12px }
+}
+@media(max-width:420px){
+ .sale-progress li { font-size:9px }
+ .sale-progress li { align-self:start }
+}
+@media(max-width:365px){
+  .sale-progress li:not([aria-current]) { font-size:0 }
+}

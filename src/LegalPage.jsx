@@ -1,6 +1,7 @@
 import { ArrowRight, FileText, LockKeyhole } from 'lucide-react'
-import { contactAddress, InfoFooter, InfoHeader } from './InfoPageChrome'
+import { legalAddress as contactAddress, InfoFooter, InfoHeader } from './InfoPageChrome'
 import { useI18n } from './i18n'
+import './pages.css'
 
 export default function LegalPage({ type }) {
   const { t } = useI18n()
@@ -10,8 +11,8 @@ export default function LegalPage({ type }) {
   return <div className="info-page legal-page">
     <InfoHeader />
     <main id="main" tabIndex="-1">
-      <section className="legal-hero">
-        <img src="/art/legal-trust-archive.webp" alt="" width="1880" height="868" />
+      <section className="legal-hero measure">
+        <img src={privacy?"/art/screen.webp":"/art/pen.webp"} alt="" width="623" height="623" />
         <div><span className="legal-hero-icon"><Icon aria-hidden="true" /></span>
           <h1>{privacy ? t.privacyTitle : t.termsTitle}</h1>
           <p>{privacy ? t.privacyDesc : t.termsDesc}</p><small>{t.effective}</small>

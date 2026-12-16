@@ -1,0 +1,44 @@
+.capabilities { margin-block-start:clamp(74px,8vw,130px); color:#121316 }
+.capabilities h2 { margin-bottom:clamp(26px,3vw,44px); font-weight:700; letter-spacing:-.06em }
+.capabilities h2 em { color:#575960 }
+.activity-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,1.3vw,20px) }
+.activity { container-type:inline-size; --text:#121316; --sub:#393e49; --mark:url(/art/fold-mark.webp) }
+.activity.operations { --piece:url(/art/fold-blue.webp); --paper:#e9f0ff; --width:85%; --left:13%; --top:0%; --fit:26.7%; --x:36.7%; --y:51.5% }
+.activity.finance { --piece:url(/art/fold-sand.webp); --paper:#fdf0db; --width:64%; --left:26%; --top:0%; --fit:34.5%; --x:65.2%; --y:38.5% }
+.activity.commercial { --piece:url(/art/fold-green.webp); --paper:#eaf5ef; --width:146%; --left:-18%; --top:20%; --fit:42.2%; --x:0%; --y:65% }
+.activity.workspace { --piece:url(/art/fold-violet.webp); --paper:#f2ecff; --width:95%; --left:12%; --top:4%; --fit:71.6%; --x:6%; --y:0% }
+.activity.people { --piece:var(--mark); --paper:#f1f2f4; --width:74%; --left:13%; --top:6% }
+.activity.partners { --piece:var(--mark); --paper:#101114; --text:white; --sub:#e3e4e9; --width:85%; --left:28%; --top:0% }
+.activity>a { position:relative; display:flex; flex-direction:column; align-items:stretch; overflow:hidden; text-align:start; background:var(--paper); color:var(--text); width:100%; height:100%; padding:6.5% 7% 0; border-radius:12px }
+.activity-count { display:flex; align-items:center; justify-content:space-between; font-size:13px; font-weight:590; font-variant-numeric:tabular-nums; letter-spacing:-.015em }
+.activity-count svg { width:30px; height:30px; padding:4px; border:1px solid color-mix(in srgb,currentColor 26%,transparent); border-radius:50%; transition:color .28s,background .28s }
+.activity>a strong { font-size:clamp(23px,10.2cqw,40px); font-weight:700; letter-spacing:-.061em; line-height:1.01; text-wrap:balance; margin-block:6% 3.5%; max-width:11.5ch; min-height:2lh }
+.activity-example { color:var(--sub); font-size:clamp(14px,4.2cqw,16px); letter-spacing:-.018em; line-height:1.38; padding-bottom:7%; max-width:32ch; text-wrap:pretty }
+.activity-art { position:relative; display:block; margin:auto -8.14% 0; height:44cqw; overflow:hidden }
+.activity-art>span { position:absolute; left:0; top:0; width:100%; height:100%; direction:ltr; transition:width .56s,left .56s,top .56s,height .56s; transition-timing-function:cubic-bezier(.25,.75,.18,1) }
+.activity-art>span:before,.activity-art>span:after { content:""; position:absolute; display:block; background-size:100% auto; background-repeat:no-repeat; transition:width .58s,left .58s,top .58s,opacity .2s,filter .3s; transition-timing-function:cubic-bezier(.25,.75,.18,1) }
+.activity-art>span:before { background-image:var(--piece); width:var(--width); left:var(--left); top:var(--top); height:350% }
+.activity-art>span:after { inset:0; background-image:var(--mark); opacity:0 }
+.people .activity-art>span:before { filter:grayscale(1) contrast(1.1) }
+.people .activity-art:before { position:absolute; content:""; inset:0; background:linear-gradient(#13204436 1px,transparent 1px),linear-gradient(90deg,#13204436 1px,transparent 1px),repeating-linear-gradient(120deg,transparent 0 calc(12cqw - 1px),#13204444 12cqw); background-size:10cqw 10cqw,10cqw 10cqw,auto; mask-image:linear-gradient(transparent,#000 40%); transition:opacity .4s }
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  /* Bring each oversize fold home to its actual position inside the A. */
+  .activity>a:is(:hover,:focus-visible) .activity-art>span { left:25%; top:1%; width:50%; height:35.5cqw }
+  .activity>a:is(:hover,:focus-visible) .activity-art>span:before { left:var(--x,0%); top:var(--y,0%); width:var(--fit,100%); opacity:0; transition-delay:0s,0s,0s,.45s,0s }
+  .activity>a:is(:hover,:focus-visible) .activity-art>span:after { opacity:1; transition-delay:0s,0s,0s,.36s,0s }
+  .activity>a:is(:hover,:focus-visible) .activity-art:before { opacity:0 }
+  .activity>a:is(:hover,:focus-visible) .activity-count svg { background:var(--text); color:var(--paper) }
+}
+@media(max-width:850px) {
+  .activity-grid { grid-template-columns:repeat(2,1fr) }
+}
+@media(max-width:620px) {
+  .activity-grid { gap:10px }
+  .activity>a { padding:8% 7% 0; border-radius:9px }
+  .activity-count { font-size:clamp(10px,6.6cqw,13px) }
+  .activity-count svg { width:23px; height:23px; padding:3px }
+  .activity>a strong { font-size:clamp(14px,10.6cqw,27px); max-width:none; margin-block:10% 13%; overflow-wrap:anywhere; line-height:1.07 }
+  .activity-example { display:none }
+}
+
+:root[dir=rtl] .activity>a strong { letter-spacing:normal; line-height:1.36 }

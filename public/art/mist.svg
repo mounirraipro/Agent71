@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="220" viewBox="0 0 1440 220" preserveAspectRatio="none">
+  <defs>
+    <filter id="mist" color-interpolation-filters="sRGB" x="-10%" width="120%" y="-60%" height="220%">
+      <feTurbulence type="fractalNoise" baseFrequency=".005 .021" numOctaves="5" seed="17" result="wisps"/>
+      <feDisplacementMap in="SourceGraphic" in2="wisps" scale="105" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <linearGradient id="vapor" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="22" y2="192">
+      <stop stop-color="white"/>
+      <stop offset=".33" stop-color="#faf8ff" stop-opacity=".97"/>
+      <stop offset=".65" stop-color="#e6e2ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#c3bcff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop stop-color="white"/>
+      <stop offset=".45" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#vapor)" filter="url(#mist)" d="M-80 -60H1520V300H-80Z"/>
+  <path fill="url(#fade)" d="M0 0H1440V220H0Z"/>
+</svg>

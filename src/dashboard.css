@@ -1,0 +1,57 @@
+.preview { width:var(--width); margin:auto }
+.glass-frame { padding:8px; border-radius:24px; background:#edf0f3; box-shadow:0 18px 60px #11152112,inset 0 0 0 1px #dce0e4 }
+.studio-desk { display:grid; grid-template-columns:20% 1fr; background:#f1f3f6; overflow:hidden; position:relative; color:#282631; border-radius:17px; border:1px solid #e4e3e9; min-height:clamp(440px,40vw,590px) }
+.studio-desk aside { background:#f7f7f9 url(/studio/waves.webp) center bottom/100% auto no-repeat; border-inline-end:1px solid #dfdfe4; padding:21px 12px 88px }
+.studio-desk .agent71-lockup { font-size:clamp(18px,1.6vw,24px); margin:0 10px 24px }
+.studio-desk aside button { display:flex; align-items:center; gap:10px; padding:12px 9px; width:100%; text-align:start; font-size:clamp(12px,1vw,15px); font-weight:580; border-radius:9px; margin-block:3px }
+.studio-desk button svg { stroke-width:1.7 }
+.studio-desk aside button:hover { background:#e9e9ee }
+.studio-desk aside button[aria-pressed=true] { background:#e0e9f4; font-weight:700 }
+.studio-desk aside button[aria-pressed=true] svg { color:#0863c9 }
+.studio-desk aside button[aria-pressed=true]:after { content:''; width:6px; height:6px; background:#116bcc; border-radius:50%; margin-inline-start:auto }
+.desk-content { min-width:0; display:flex; flex-direction:column }
+.desk-title { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:20px 3% 8px }
+.desk-title h2 { font-size:clamp(19px,1.8vw,28px) }
+.desk-title a { display:flex; align-items:center; gap:8px; background:#282631; color:white; padding:7px 15px; font-size:14px; font-weight:650; border-radius:10px }
+.desk-title a:hover { background:#484456 }
+.desk-content .studio-shot { padding-inline:1%; flex:1; display:flex; flex-direction:column }
+.desk-content .studio-shot>button { flex:1 }
+.desk-content .studio-shot img { max-height:clamp(325px,38vw,516px) }
+.preview>p { margin:26px auto 0; text-align:center; max-width:660px; font-size:16px; text-wrap:balance }
+@media(prefers-reduced-motion:no-preference) and (forced-colors:none) {
+  /* The high-resolution alpha cuts through graphite only, never the controls. */
+  .aperture,.aperture>div { position:absolute; inset:0; pointer-events:none }
+  .aperture { animation:clear-cover 1.06s forwards }
+  .aperture:after { content:''; position:absolute; inset:0; background:url(/studio/portal.webp) center/24% auto no-repeat; animation:clear-fold .42s ease-in forwards }
+  .aperture>div { background:#101317 url(/product/graphite.webp) center/cover;
+    mask-image:linear-gradient(black,black),url(/studio/portal.webp); mask-size:100% 100%,24% auto; mask-repeat:no-repeat; mask-position:center; mask-composite:exclude;
+    animation:unfold 1.06s cubic-bezier(.6,.05,.4,1) forwards }
+  .studio-desk:is(:focus-within,:hover) .aperture { display:none }
+}
+@keyframes clear-fold { 0%,45% { opacity:1 } 100% { opacity:0 } }
+@keyframes clear-cover { to { visibility:hidden } }
+@keyframes unfold {
+  0%,35% { mask-size:100% 100%,24% auto }
+  60% { opacity:1 }
+  100% { mask-size:100% 100%,1600% auto; mask-position:center,50% 32%; opacity:0; visibility:hidden }
+}
+@media(max-width:1100px){ .preview { width:86% } }
+@media(max-width:930px){
+  .preview { width:90% }
+  .studio-desk { display:block; min-height:0 }
+  .studio-desk aside { padding:12px; background:#fff; border:0; border-bottom:1px solid var(--line) }
+  .studio-desk aside>span,.studio-desk aside button[aria-pressed=true]:after { display:none }
+  .studio-desk aside>div { display:grid; grid-template-columns:repeat(3,1fr); gap:4px }
+  .studio-desk aside button { margin:0; padding:10px 6px; justify-content:center }
+}
+@media(max-width:680px){
+  .glass-frame { padding:5px; border-radius:22px }
+  .studio-desk { border-radius:18px }
+  .studio-desk aside { padding:7px }
+  .studio-desk aside button { display:grid; justify-items:center; text-align:center; font-size:11px; gap:5px; padding:7px 1px }
+  .desk-title { padding:14px 5% 8px }
+  .desk-title a { padding:10px; font-size:12px }
+  .desk-content .studio-shot img { max-height:400px }
+  .preview>p { font-size:14px }
+  .desk-title a svg { display:none }
+}

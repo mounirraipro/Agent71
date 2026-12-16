@@ -1,3 +1,4 @@
+import { pages, pageMeta } from './routes'
 import { createContext, useContext, useLayoutEffect, useState } from 'react'
 import { useInitialFragment } from './useInitialFragment'
 import fr from './fr.json'
@@ -18,9 +19,12 @@ function preferredLanguage() {
 }
 
 const metadata = {
+  'contact.html': ['contactMeta', 'contactDesc'],
+  'solutions.html': ['solutionsMeta', 'solutionsDesc'],
+  'network.html': ['networkMeta', 'networkDesc'],
   'index.html': ['homeMeta', 'homeIntro'],
   'pricing.html': ['pricingMeta', 'pricingDesc'],
-  'start.html': ['scopeMeta', 'scopeDesc'],
+  'start.html': ['scopeMeta', 'scopeIntro'],
   'einvoicing.html': ['eiMeta', 'eiDesc'],
   'terms.html': ['termsMeta', 'termsDesc'],
   'privacy.html': ['privacyMeta', 'privacyDesc'],
@@ -34,8 +38,9 @@ export function I18nProvider({ children }) {
     document.documentElement.lang = language
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
     const [title, description] = metadata[location.pathname.split('/').pop()] || metadata['index.html']
-    document.title = t[title]
-    document.querySelector('meta[name="description"]').content = t[description]
+    const meta = pageMeta(pages[location.pathname],t)
+    document.title = meta ? meta[0]+' | Agent71' : t[title]
+    document.querySelector('meta[name="description"]').content = meta?.[1] ?? t[description]
     try { localStorage.setItem(storageKey, language) } catch { /* Optional preference. */ }
   }, [language, t])
 
