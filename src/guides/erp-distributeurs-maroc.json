@@ -1,0 +1,96 @@
+{
+  "title": "ERP Maroc pour distributeurs et grossistes | Agent71",
+  "description": "Pour les distributeurs dont les devis sont d'un côté et les paiements de l'autre : commandes, livraisons, factures et règlements suivis dans Agent71.",
+  "heading": "ERP pour distributeurs : du devis accepté au règlement, sur une seule commande",
+  "intro": "« Notre chauffeur et le bureau ne sont pas d'accord. » Quand les devis sont rangés d'un côté et les paiements de l'autre, chaque question d'un client devient une enquête. Agent71 est un ERP en ligne pour les entreprises marocaines. Il relie les ventes, les opérations, la facturation et la comptabilité, pour que la personne suivante voie ce qui s'est passé et ce qu'il reste à faire.",
+  "sections": [
+    [
+      "Les signaux qui montrent qu'il est temps de changer",
+      [
+        "- Une livraison manquée récemment, et un client qui demande où est le reste.\n- Une demande client perdue entre deux personnes qui partagent un carnet de commandes.\n- Un paiement en retard découvert trop tard.\n- Un stock « disponible » qui ne correspond pas à ce que l'entrepôt trouve.",
+        "Deux personnes qui partagent un carnet de commandes peuvent avoir davantage besoin d'accès séparés et d'un suivi des livraisons partielles qu'une grande structure bien organisée. La taille de l'entreprise dit peu de chose sur le besoin."
+      ]
+    ],
+    [
+      "Douze chaises pour un mariage",
+      [
+        "Un lieu de réception accepte un devis de douze chaises à 450 MAD TTC, soit 5 400 MAD. Huit chaises partent aujourd'hui, quatre restent à livrer. Après la livraison des quatre dernières et un règlement de 3 000 MAD, il reste 2 400 MAD à encaisser. Quatre chaises encore dues et 2 400 MAD encore dus décrivent deux moments différents.",
+        "C'est la question que nous proposons de tester en démo : si l'on s'arrête après la première livraison, pouvez-vous dire ce que le client attend encore ? Et s'il appelle maintenant, où cherchez-vous ce qu'il doit ?"
+      ]
+    ],
+    [
+      "Ce qu'Agent71 relie pour un distributeur",
+      [
+        "**Ventes et devis.** Devis avec lignes de catalogue ou libres, options en annexe, prix selon la quantité et prix plancher, référence d'achat du client. Essentiel ({EssentielUsers} utilisateur) couvre les clients, les articles, les devis, les commandes et les factures clients. Avec Agent71 Network, disponible en bêta fermée, un devis peut être partagé avec une entreprise partenaire, qui peut demander une modification ou l'accepter.",
+        "**Commandes et livraisons partielles (à partir de Pro).** Quantités commandées, livrées et restantes suivies séparément ; facturation sur les quantités livrées éligibles.",
+        "**Stock.** Distinction entre stock physique, stock disponible et stock attendu ; emplacements, transferts, préparation et inventaires tournants.",
+        "**Achats et fournisseurs (à partir de Pro).** Fiches fournisseurs, commandes, et rapprochement entre commande, réception et facture fournisseur.",
+        "**Transport (Business).** Tournées, chauffeur et véhicule, quantités acceptées et refusées, preuve de livraison.",
+        "**Encaissements et comptabilité.** Règlements affectés aux factures, soldes restants et comptabilité conçue pour le Maroc, avec le plan comptable marocain (à partir de Pro). Relances et rapprochement avec le relevé bancaire importé (Business). Cet import est disponible en bêta fermée, sans connexion bancaire en direct.",
+        "Nombre d'utilisateurs internes, propriétaire inclus : Essentiel {EssentielUsers}, Pro {ProUsers}, Business {BusinessUsers}, Apex {ApexUsers}. Chaque fonction dépend aussi des modules activés et des droits de l'utilisateur. Nous vérifions avec vous ce qui correspond à votre organisation."
+      ]
+    ],
+    [
+      "Des accès séparés, sans mot de passe partagé",
+      [
+        "Quand plusieurs personnes travaillent sur les mêmes commandes, chacune devrait avoir son propre accès. Un mot de passe partagé masque qui a fait quoi. Les rôles d'Agent71 permettent de limiter ce qu'une personne peut consulter, créer, approuver ou exporter. Un commercial peut par exemple voir la disponibilité sans avoir accès aux coûts d'achat."
+      ]
+    ],
+    [
+      "Vous travaillez déjà avec Excel, Sage ou Odoo ?",
+      [
+        "Le passage à un nouvel outil est d'abord une question de continuité. Agent71 Import analyse les exports tabulaires de vos outils actuels (Excel, CSV, exports Sage ou Odoo). L'analyse du fichier est séparée de l'enregistrement des données, et les soldes d'ouverture sont vérifiés séparément des mouvements suivants. Une sauvegarde propriétaire ou une base de données brute ne constitue pas un import standard. Le périmètre et les responsabilités de la reprise se définissent par écrit."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Agent71 convient-il à un distributeur avec une petite équipe ?",
+      "Oui, le besoin dépend surtout de la façon dont l'équipe travaille. Deux personnes qui partagent un carnet de commandes peuvent avoir besoin d'accès séparés et d'un suivi des livraisons partielles. Nous regardons ensemble le nombre d'utilisateurs et les fonctions indispensables."
+    ],
+    [
+      "Peut-on suivre une commande livrée en plusieurs fois ?",
+      "Oui. Les quantités commandées, livrées et restantes sont affichées séparément, et la facturation s'appuie sur les quantités livrées éligibles. Voir [Livraison partielle : suivre le reste à livrer](/livraison-partielle-reste-a-livrer)."
+    ],
+    [
+      "Peut-on reprendre nos données depuis Sage ou Odoo ?",
+      "Agent71 Import part d'un export tabulaire de votre édition actuelle. Nous demandons un exemple anonymisé pour vérifier ce qui peut être repris."
+    ],
+    [
+      "Combien coûte Agent71 ?",
+      "@prices"
+    ]
+  ],
+  "related": [
+    "[Livraison partielle : suivre le reste à livrer](/livraison-partielle-reste-a-livrer)",
+    "[Suivi des encaissements clients](/suivi-encaissements-clients)",
+    "[Du devis à la facture, sans ressaisie](/devis-vers-facture)"
+  ],
+  "cta": "Apportez une commande difficile de votre quotidien : nous la rejouons ensemble, du devis au solde restant dû.",
+  "example": {
+    "heading": "Commande du distributeur",
+    "steps": [
+      [
+        "Livraison",
+        "Valeur expédiée",
+        "3 600 MAD",
+        "Le premier lot de huit chaises est parti. Quatre restent à livrer.",
+        66.667
+      ],
+      [
+        "Factures",
+        "Total facturé TTC",
+        "5 400 MAD",
+        "Les douze chaises sont livrées et facturées. Aucun paiement n’a encore été affecté.",
+        100
+      ],
+      [
+        "Solde",
+        "Reste à encaisser",
+        "2 400 MAD",
+        "Après le règlement de 3 000 MAD, le client ne doit plus que le solde.",
+        44.444
+      ]
+    ]
+  }
+}

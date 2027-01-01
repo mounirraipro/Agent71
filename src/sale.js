@@ -11,7 +11,7 @@ export function saleSummary({ quantity, first, price, stage, withCredit }) {
   const credit = withCredit && reached('credit') ? gross : 0
   const invoices = [reached('firstInvoice') ? gross * first : 0, reached('secondInvoice') ? gross * second : 0]
   const billed = invoices[0] + invoices[1]
-  const deposit = Math.min(200000, Math.floor(gross * first * .6))
+  const deposit = Math.min(300000, Math.floor(gross * first * 5/6))
   const received = stage==='settled' ? billed-credit : reached('receipt') ? deposit : 0
   return {
     shipped, back, credit, invoices, billed, deposit, received, net, gross,

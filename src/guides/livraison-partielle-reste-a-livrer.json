@@ -1,0 +1,93 @@
+{
+  "title": "Livraison partielle : suivez le reste à livrer | Agent71",
+  "description": "Votre client a commandé douze articles, vous en avez livré huit. Suivez le reste à livrer, la facturation et le solde dû dans Agent71. Démo sur demande.",
+  "heading": "Votre client a commandé douze. Votre équipe en a livré huit. Où sont les quatre autres ?",
+  "intro": "Suivez la commande depuis le devis accepté jusqu'à chaque livraison, chaque facture et chaque règlement dans Agent71, un ERP en ligne pour les entreprises marocaines. Voyez ce que votre équipe a expédié et ce que votre client vous doit encore.",
+  "sections": [
+    [
+      "Le client appelle. Qui doit-on interroger avant de lui répondre ?",
+      [
+        "« Je ne sais jamais ce qui est vraiment parti. » C'est souvent la phrase d'un dirigeant de distribution quand une commande est livrée en plusieurs fois. Le commercial a noté douze unités sur le devis. L'entrepôt en a préparé huit, parce que le reste n'était pas disponible. La facturation a peut-être déjà émis une facture. Et quand le client demande où sont les quatre autres, il faut appeler deux ou trois personnes pour reconstituer l'histoire.",
+        "Le problème n'est pas le manque de bonne volonté. C'est que la commande, la livraison et la facture vivent souvent dans des fichiers différents, tenus par des personnes différentes."
+      ]
+    ],
+    [
+      "Douze chaises pour un mariage",
+      [
+        "Prenons un exemple fictif, utilisé dans nos démonstrations. Un lieu de réception accepte un devis de douze chaises à 450 MAD TTC l'unité, soit 5 400 MAD.",
+        "1. **La vente est conclue.** Le devis accepté devient la commande, avec la référence du client. Avant de confirmer, on demande à l'entrepôt de vérifier la disponibilité.\n2. **Huit chaises partent aujourd'hui.** Quatre restent à livrer. Les huit premières représentent 3 600 MAD, les quatre autres 1 800 MAD. Ces deux quantités restent visibles séparément.\n3. **Les quatre dernières sont livrées.** On peut alors émettre la ou les factures correspondant aux quantités livrées, ou regrouper les livraisons éligibles sur une même facture.\n4. **Le client règle 3 000 MAD** sur les 5 400 MAD facturés. Il reste 2 400 MAD à encaisser.",
+        "La leçon tient en une phrase : **quatre chaises encore dues et 2 400 MAD encore dus décrivent deux moments différents.** Une commande peut être livrée mais pas encore payée, ou payée en partie alors qu'il reste des articles à livrer. Agent71 garde ces étapes distinctes pour que chacun retrouve la pièce qui prouve sa réponse."
+      ]
+    ],
+    [
+      "Ce que chaque équipe voit sur la même commande",
+      [
+        "- **Le commercial** retrouve le devis accepté, les lignes convenues et la référence d'achat du client.\n- **L'entrepôt** confirme ce qui est réellement sorti. Une commande de vente seule ne prouve pas que la marchandise est partie.\n- **La facturation** s'appuie sur les quantités livrées éligibles, et peut regrouper plusieurs livraisons quand c'est possible.\n- **La finance** enregistre les règlements et suit le solde restant dû.",
+        "Quand le client appelle, l'équipe peut vérifier le devis, ce qui est sorti de l'entrepôt, ce qui a été facturé et ce que le client doit encore."
+      ]
+    ],
+    [
+      "Et si la livraison ne se passe pas comme prévu ?",
+      [
+        "Une livraison partielle n'est pas la seule exception. Le client peut aussi recevoir moins que prévu, ou refuser un colis.",
+        "- **Refus à la livraison.** Dans le module Transport (offre Business), le livreur peut enregistrer les quantités acceptées et refusées et joindre une preuve. Le bureau peut ainsi connaître un refus avant de facturer le client.\n- **Retour, avoir, remboursement.** Si un article revient abîmé, le retour physique, la décision d'avoir et le remboursement éventuel sont trois étapes distinctes, chacune avec sa propre validation. Un avoir ne prouve pas à lui seul qu'un remboursement a été effectué.\n- **Quantité supplémentaire demandée.** Si le client demande une unité de plus que ce qui reste, ce nouvel engagement passe par une modification autorisée, pas par une correction silencieuse."
+      ]
+    ],
+    [
+      "Stock physique et stock disponible",
+      [
+        "Pour savoir ce que l'on peut promettre à un client, il faut distinguer le stock présent en rayon, le stock disponible pour la préparation et le stock attendu sur une commande fournisseur. Agent71 distingue les quantités physiques et disponibles, et permet de retrouver le mouvement (réception, transfert, préparation, livraison ou ajustement) qui explique un écart."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Comment savoir ce qu'il reste à livrer sur une commande ?",
+      "Après une livraison partielle, Agent71 affiche séparément la quantité commandée, la quantité livrée et la quantité encore à livrer. Dans l'exemple des douze chaises, après le premier départ de huit chaises, il en reste quatre à livrer."
+    ],
+    [
+      "Peut-on facturer seulement ce qui a été livré ?",
+      "La facturation s'appuie sur les quantités livrées éligibles. Selon votre organisation, vous pouvez facturer les livraisons séparément ou regrouper des livraisons éligibles. La livraison partielle est disponible à partir de l'offre Pro (jusqu'à {ProUsers} utilisateurs, propriétaire inclus)."
+    ],
+    [
+      "Que se passe-t-il si le client refuse une partie de la livraison ?",
+      "Les quantités acceptées et refusées peuvent être enregistrées avec une preuve de livraison. La quantité restante est vérifiée avant la facturation, et la décision sur le stock ou l'avoir revient à la personne habilitée."
+    ],
+    [
+      "Peut-on reprendre nos données depuis Excel, Sage ou Odoo ?",
+      "Agent71 Import analyse les exports tabulaires (Excel, CSV, exports Sage ou Odoo) avant toute reprise. L'analyse du fichier est séparée de l'enregistrement des données, et le périmètre de la reprise se définit par écrit."
+    ]
+  ],
+  "related": [
+    "[ERP pour distributeurs au Maroc](/erp-distributeurs-maroc)",
+    "[Suivi des encaissements clients : qui vous doit encore de l'argent ?](/suivi-encaissements-clients)",
+    "[Du devis à la facture, sans ressaisie](/devis-vers-facture)"
+  ],
+  "cta": "Indiquez votre nom, un moyen de vous joindre, votre langue préférée et le problème que vous voulez tester. Nous suivrons ensemble une commande livrée en plusieurs fois, du devis au solde restant dû.",
+  "example": {
+    "heading": "Commande de 12 chaises",
+    "steps": [
+      [
+        "Commande",
+        "Reste à livrer",
+        "12 chaises",
+        "Le devis de 5 400 MAD TTC est accepté. Aucune chaise n’a encore quitté le stock.",
+        0
+      ],
+      [
+        "1er envoi",
+        "Reste à livrer",
+        "4 chaises",
+        "Les huit premières chaises ont été livrées. Elles représentent 3 600 MAD TTC.",
+        8
+      ],
+      [
+        "2e envoi",
+        "Reste à livrer",
+        "0 chaise",
+        "Les quatre dernières chaises sont livrées. La commande est complète, le règlement reste à suivre.",
+        12
+      ]
+    ]
+  }
+}

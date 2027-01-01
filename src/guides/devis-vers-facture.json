@@ -1,0 +1,64 @@
+{
+  "title": "Logiciel de facturation Maroc : devis et facture | Agent71",
+  "description": "Transformez un devis accepté en commande puis en facture, en gardant lignes convenues, options et suivi du règlement dans Agent71. Demandez une démo.",
+  "heading": "Votre devis est accepté. Et ensuite ?",
+  "intro": "Un devis accepté n'est que le début. Il faut préparer la commande, livrer, facturer ce qui a été livré, puis suivre le règlement. Agent71, un ERP en ligne pour les entreprises marocaines, relie ces étapes pour que les lignes convenues sur le devis restent la référence jusqu'à la facture.",
+  "sections": [
+    [
+      "Le devis est accepté, puis tout est ressaisi",
+      [
+        "« Je reconstruis sans cesse le devis d'hier. » Beaucoup de prestataires et de petites entreprises refont le même document plusieurs fois : une fois pour le devis, une fois pour la commande, une fois pour la facture. À chaque ressaisie, un prix, une quantité ou une remise peut changer sans que personne ne s'en aperçoive. Et quand le client demande une modification, on ne sait plus quelle version il a acceptée."
+      ]
+    ],
+    [
+      "Préparer un devis clair",
+      [
+        "- **Des lignes de catalogue ou libres.** Vous pouvez ajouter des articles du catalogue ou des lignes descriptives, organiser le devis en sections avec sous-totaux, puis vérifier remises, taxes et montant final.\n- **Le bon prix.** Le prix normal, une remise selon la quantité et un prix plancher répondent à des questions différentes. Le prix appliqué peut être vérifié avant d'enregistrer, et un prix précédent peut être consulté séparément.\n- **Des options séparées.** Une ligne optionnelle peut figurer en annexe du PDF sans augmenter le total du devis ni toucher au stock. Dans l'exemple des douze chaises, les chaises sont fermes et les housses décoratives sont optionnelles. Si le client accepte une option, elle devient une ligne ordinaire sur une offre révisée."
+      ]
+    ],
+    [
+      "Laisser le client répondre",
+      [
+        "Le client n'a pas toujours besoin d'un compte complet. Avec un accès destinataire, il peut consulter le devis qui lui a été envoyé, demander une modification, commenter une option ou renvoyer un exemplaire cacheté, lorsque ces fonctions sont disponibles. La réponse est examinée par rapport à la version exacte envoyée. L'accès au portail devis et facture est disponible à partir de l'offre Pro.",
+        "Avec Agent71 Network, disponible en bêta fermée, un devis peut aussi être partagé avec une entreprise partenaire. Le partenaire peut demander une modification du devis partagé ou l'accepter."
+      ]
+    ],
+    [
+      "Du devis accepté à la commande, puis à la facture",
+      [
+        "1. **Le devis accepté devient la commande.** On reprend les lignes choisies, la référence d'achat du client et les dates. Une offre acceptée demande encore l'action de commande suivante.\n2. **La livraison est suivie.** Si tout ne peut pas partir en même temps, les quantités livrées et restantes sont suivies séparément.\n3. **La facture reprend les quantités éligibles.** Après livraison, on émet la ou les factures correspondant à ce qui a été livré.\n4. **Le règlement est suivi.** La facture montre le montant d'origine, les règlements reçus et le solde restant.",
+        "Dans l'exemple des douze chaises pour un mariage, le devis de 5 400 MAD TTC est accepté, huit chaises partent puis les quatre autres, la facture est émise, et après un règlement de 3 000 MAD, il reste 2 400 MAD à encaisser."
+      ]
+    ],
+    [
+      "Si quelque chose doit être corrigé",
+      [
+        "Une erreur ne doit pas effacer l'histoire de la vente. Un retour, un avoir et un remboursement sont trois décisions distinctes. L'avoir réduit un montant ; il ne prouve pas qu'un remboursement a été versé. L'historique permet aussi de consulter les modifications apportées aux lignes ou aux conditions."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on transformer un devis en facture dans Agent71 ?",
+      "Un devis accepté sert de base à la commande, et la facture s'appuie ensuite sur les quantités livrées éligibles. Les lignes convenues restent liées d'un document à l'autre."
+    ],
+    [
+      "Comment gérer une option dans un devis ?",
+      "Une ligne optionnelle peut apparaître en annexe du PDF sans être comptée dans le total. Si elle est acceptée, elle est reprise comme ligne ordinaire sur une offre révisée."
+    ],
+    [
+      "Le client peut-il accepter ou commenter un devis en ligne ?",
+      "Oui. Avec l'accès destinataire (à partir de l'offre Pro), le client peut demander une modification, commenter une option ou renvoyer un exemplaire cacheté. Une entreprise partenaire peut aussi demander une modification d'un devis partagé via Agent71 Network dans la bêta fermée, ou l'accepter. Votre équipe examine la réponse par rapport à la version envoyée."
+    ],
+    [
+      "Les factures peuvent-elles être émises en arabe ou en anglais ?",
+      "L'interface d'Agent71 peut être affichée en français, en anglais ou en arabe. Les documents commerciaux suivent les usages français ; nous ne promettons pas de facture traduite."
+    ]
+  ],
+  "related": [
+    "[Livraison partielle : suivre le reste à livrer](/livraison-partielle-reste-a-livrer)",
+    "[Suivi des encaissements clients](/suivi-encaissements-clients)",
+    "[ERP pour prestataires de services](/erp-prestataires-services)"
+  ],
+  "cta": "Nous partons d'un devis, nous suivons son acceptation, la commande, la facture et le règlement, et nous regardons où votre équipe perd du temps aujourd'hui."
+}

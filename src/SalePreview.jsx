@@ -8,7 +8,7 @@ import './sale-preview.css'
 
 const steps = [FileText, ShoppingBag, Truck, Receipt, Wallet, ChartColumn]
 const progress = [0,0,1,2,3,3,4,4,4,4,5,5]
-const initial = { stage:'quote', customer:'Riad Atlas', quantity:10, price:'500', first:6, withCredit:false }
+const initial = { stage:'quote', customer:'Riad Atlas', quantity:12, price:'375', first:8, withCredit:false }
 
 function Counter({value,set,min,max}) {
   const {t}=useI18n()
@@ -69,7 +69,7 @@ export default function SalePreview() {
           </select> : <strong dir="ltr">{customer}</strong>}<small dir="ltr">#AT-071</small></div>
           {!dashboard && <Chairs {...{quantity,first,shipped:s.shipped,back:s.back}}/>}
           {step<=2 && <>
-            <div>{f[1]} {stage==='quote'? <Counter min={2} max={24} value={quantity} set={n=>update({quantity:n,first:Math.round(n*.6)})}/>: <strong>× {quantity}</strong>}</div>
+            <div>{f[1]} {stage==='quote'? <Counter min={2} max={24} value={quantity} set={n=>update({quantity:n,first:Math.round(n*2/3)})}/>: <strong>× {quantity}</strong>}</div>
             {stage==='quote' && <label>{f[2]}<input type="number" min="100" max="9999" value={price} aria-invalid={!valid} onChange={e=>update({price:e.target.value})}/></label>}
             {!valid && <small role="alert">{f[23]}</small>}
             {stage==='ordered' && <div>{f[3]}<Counter value={first} set={n=>update({first:n})} min={1} max={quantity-1}/></div>}

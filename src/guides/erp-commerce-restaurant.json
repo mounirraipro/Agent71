@@ -1,0 +1,71 @@
+{
+  "title": "Logiciel de caisse pour commerces et restaurants | Agent71",
+  "description": "Vous recomptez la caisse chaque soir ? Agent71 relie point de vente, stock, paiements et comptabilité pour commerces et restaurants. Demandez une démo.",
+  "heading": "Commerces et restaurants : de la vente au comptoir à la clôture du soir",
+  "intro": "« On doit tout recompter chaque soir. » Au comptoir, la journée va vite : une file qui s'allonge, un client qui hésite, un paiement partagé entre espèces et carte. Le soir, il faut comprendre ce qui a été vendu, encaissé et ce qui reste en stock. Agent71 est un ERP en ligne pour les entreprises marocaines. Il relie les ventes, les opérations, la facturation et la comptabilité, y compris le point de vente.",
+  "sections": [
+    [
+      "Au comptoir, au rythme de la boutique",
+      [
+        "Le point de vente est disponible à partir de l'offre Pro.",
+        "- **Ouvrir la caisse.** On sélectionne la bonne caisse, on enregistre le fond de caisse et on démarre une session. Les articles se cherchent par nom ou référence, ou avec une douchette. Selon les réglages, la vente peut être faite pour un client de passage ou un client nommé.\n- **Préparer le ticket.** On modifie les quantités, on ajoute des notes et on vérifie les totaux. Un changement de prix demande une autorisation. Un ticket peut être mis en attente, puis repris.\n- **Encaisser.** Espèces, paiement par terminal carte approuvé ou paiement mixte. Agent71 enregistre le résultat du terminal ; le terminal, distinct, traite le paiement par carte. Le ticket peut être imprimé et la facture liée ouverte si l'utilisateur y est autorisé."
+      ]
+    ],
+    [
+      "En salle, suivre une table pendant le service",
+      [
+        "Le mode restaurant (offre Business) ajoute un plan de salle et un circuit cuisine. On ouvre un ticket sur la bonne table, on revient à la vue de la salle, on ajoute des notes et on suit le ticket cuisine. On passe d'une vente à un ticket en attente ou à une table, puis on revient au même ticket pour l'encaissement final.",
+        "Avant de choisir un matériel, testez les appareils et l'imprimante réels : nous ne promettons pas de compatibilité sans essai."
+      ]
+    ],
+    [
+      "Le soir, expliquer la caisse",
+      [
+        "À la clôture, on consulte l'historique des transactions et les tickets de l'opérateur, puis on compare l'argent compté au montant attendu de la session. Si un écart apparaît, il peut être enregistré après revue, avec sa raison visible pour la finance. Voir [Écart de caisse : expliquer la différence du soir](/ecart-de-caisse).",
+        "Le contrôle des écarts de caisse est disponible en bêta fermée."
+      ]
+    ],
+    [
+      "Le stock derrière la caisse",
+      [
+        "Chaque vente touche au stock. Agent71 distingue le stock physique et le stock disponible, et permet de retrouver le mouvement qui explique une quantité inattendue. Les inventaires tournants permettent de comparer les quantités observées et de remonter d'un ajustement à sa justification."
+      ]
+    ],
+    [
+      "Et la comptabilité ?",
+      [
+        "Les ventes, les règlements et la caisse alimentent le suivi financier. La comptabilité s'appuie sur le plan comptable marocain. Si vous travaillez avec un cabinet comptable, il peut être mandaté pour accéder à votre dossier selon le périmètre et la durée que vous fixez."
+      ]
+    ],
+    [
+      "À savoir sur la connexion",
+      [
+        "Un panier local peut survivre à une coupure de connexion, mais l'encaissement et la coordination des tickets partagés demandent une connexion au serveur. Prévoyez une procédure en cas de panne."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Agent71 gère-t-il les paiements mixtes, en espèces et par carte ?",
+      "Oui. Un paiement mixte est enregistré avec chacune de ses composantes, par exemple 200 MAD en espèces et 280 MAD par carte pour un article à 480 MAD."
+    ],
+    [
+      "Peut-on gérer un plan de salle pour un restaurant ?",
+      "Oui, le mode restaurant permet d'organiser des salles et des tables, d'ouvrir un ticket sur une table et de suivre le ticket cuisine. Il fait partie de l'offre Business."
+    ],
+    [
+      "Comment vérifier la caisse en fin de journée ?",
+      "On compare l'argent compté au montant attendu de la session avant de clôturer. Un écart peut être enregistré après revue, avec sa raison."
+    ],
+    [
+      "La caisse fonctionne-t-elle en cas de coupure internet ?",
+      "Un panier local peut être conservé pendant une coupure, mais l'encaissement nécessite une connexion au serveur."
+    ]
+  ],
+  "related": [
+    "[Écart de caisse : expliquer la différence du soir](/ecart-de-caisse)",
+    "[Suivi des encaissements clients](/suivi-encaissements-clients)",
+    "[Agent71 pour les cabinets comptables](/erp-cabinets-comptables)"
+  ],
+  "cta": "Nous réalisons une petite vente, puis nous regardons ensemble une clôture sur un comptage fictif. Si vous tenez un restaurant, nous pouvons aussi suivre une table du plan de salle jusqu'à l'encaissement."
+}

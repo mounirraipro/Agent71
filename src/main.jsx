@@ -1,13 +1,17 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import '@fontsource-variable/inter'
-import '@fontsource-variable/noto-sans-arabic'
-import './brand.css'
-import App from './App'
-import { I18nProvider } from './i18n'
+import { createRoot, hydrateRoot } from 'react-dom/client'
+import { site, loadPage } from './Site'
+import { areaPath, featurePath, groups } from './routes'
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <I18nProvider><App /></I18nProvider>
-  </StrictMode>,
-)
+const family = new URLSearchParams(location.search).get('family')
+const legacy = {
+  '#try':'/simulation', '#production':featurePath('manufacturing'), '#pulse':featurePath('pulse'),
+  '#scan':featurePath('scanner'), '#cafe':featurePath('pos'),
+  '#modules':Object.hasOwn(groups,family)?areaPath(family):'/features'
+}
+if (location.pathname==='/start' && legacy[location.hash]) location.replace(legacy[location.hash])
+else {
+  const el = document.getElementById('root')
+  const tree = site(await loadPage(location.pathname))
+  if (el.hasChildNodes()) hydrateRoot(el, tree)
+  else createRoot(el).render(tree)
+}

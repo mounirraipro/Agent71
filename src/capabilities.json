@@ -1,0 +1,261 @@
+{
+  "crm": {
+    "C04": {"fr":"Opportunités et prospects","en":"Leads and opportunities","ar":"العملاء المحتملون والفرص"},
+    "C05": {"fr":"Portefeuilles et relances","en":"Account portfolios and follow-ups","ar":"محافظ العملاء والمتابعة"},
+    "C07": {"fr":"Équipes commerciales","en":"Sales team management","ar":"إدارة فرق المبيعات"},
+    "C09": {"fr":"Commissions sur ventes","en":"Sales commissions","ar":"عمولات المبيعات"}
+  },
+  "quotes": {
+    "V01": {"fr":"Devis modifiables","en":"Editable quotes","ar":"عروض أسعار قابلة للتعديل"},
+    "V03": {"fr":"Commandes et justificatifs","en":"Orders and supporting documents","ar":"الطلبيات والمستندات الداعمة"},
+    "V04": {"fr":"Bons de livraison partielle","en":"Partial delivery notes","ar":"سندات التسليم الجزئي"},
+    "V06": {"fr":"Suivi des commandes","en":"Order tracking","ar":"تتبّع الطلبيات"},
+    "V08": {"fr":"Avances sur commande","en":"Order deposits","ar":"تسبيقات الطلبيات"}
+  },
+  "history": {
+    "C03": {"fr":"Historique des achats par partenaire","en":"Partner purchase history","ar":"سجلّ المشتريات حسب الشريك"},
+    "V02": {"fr":"Suggestions de prix et quantités","en":"Price and quantity suggestions","ar":"اقتراحات الأسعار والكميات"}
+  },
+  "subscriptions": {
+    "V14": {"fr":"Contrats et échéances","en":"Contracts and due dates","ar":"العقود ومواعيد الاستحقاق"},
+    "V15": {"fr":"Relances de renouvellement","en":"Renewal follow-ups","ar":"متابعة التجديدات"}
+  },
+  "pos": {
+    "P01": {"fr":"Paramétrage des caisses","en":"Register settings","ar":"إعدادات الصندوق"},
+    "P02": {"fr":"Ouverture et clôture de caisse","en":"Opening and closing shifts","ar":"فتح الصندوق وإقفاله"},
+    "P03": {"fr":"Tickets en attente","en":"Held tickets","ar":"التذاكر المعلّقة"},
+    "P04": {"fr":"Encaissement et reçus","en":"Checkout and receipts","ar":"التحصيل والإيصالات"},
+    "P05": {"fr":"Vérification après interruption","en":"Interrupted checkout review","ar":"التحقّق بعد انقطاع الاتصال"},
+    "P06": {"fr":"Plan de salle et transfert de table","en":"Floor plans and table transfers","ar":"مخطّط القاعة ونقل الطاولات"},
+    "P07": {"fr":"Suivi du service en salle","en":"Table service tracking","ar":"تتبّع خدمة الطاولات"},
+    "P08": {"fr":"Partage de l’addition","en":"Split bills","ar":"تقسيم الحساب"},
+    "P09": {"fr":"Préparation à la demande","en":"Made-to-order recipes","ar":"التحضير عند الطلب"},
+    "P11": {"fr":"Dépenses de caisse","en":"Cash expenses","ar":"مصاريف الصندوق"},
+    "P12": {"fr":"Affectation des remboursements","en":"Refund allocation","ar":"تخصيص المبالغ المُستردّة"},
+    "P13": {"fr":"Historique et statistiques des tickets","en":"Ticket history and reports","ar":"سجلّ التذاكر وإحصائياتها"}
+  },
+  "clients": {
+    "C01": {"fr":"Fiches clients et fournisseurs","en":"Customer and supplier records","ar":"بطاقات العملاء والمورّدين"},
+    "C02": {"fr":"Suivi de la solvabilité","en":"Customer credit review","ar":"مراجعة قدرة العملاء على السداد"}
+  },
+  "products": {
+    "S01": {"fr":"Catalogue et photos","en":"Item catalogue and photos","ar":"كتالوج الأصناف والصور"},
+    "S02": {"fr":"Classement par usage","en":"Item classification by use","ar":"تصنيف الأصناف حسب الاستخدام"},
+    "S03": {"fr":"Conditionnement et unités","en":"Packaging and units","ar":"التعبئة والوحدات"},
+    "S06": {"fr":"Codes-barres et fiches logistiques","en":"Barcodes and handling details","ar":"الرموز الشريطية وبيانات المناولة"}
+  },
+  "invoices": {
+    "V05": {"fr":"Facturation client","en":"Customer invoicing","ar":"فواتير العملاء"},
+    "V07": {"fr":"Situations de travaux","en":"Progress billing","ar":"فوترة تقدّم الأشغال"},
+    "V16": {"fr":"Retours de marchandises","en":"Goods returns","ar":"إرجاع البضائع"},
+    "V17": {"fr":"Avoirs","en":"Credit notes","ar":"إشعارات دائنة"},
+    "V18": {"fr":"Remboursements clients","en":"Customer refunds","ar":"ردّ المبالغ للعملاء"},
+    "V19": {"fr":"Correction et réouverture de pièces","en":"Document corrections and reopening","ar":"تصحيح المستندات وإعادة فتحها"}
+  },
+  "purchasing": {
+    "V09": {"fr":"Devis fournisseurs","en":"Supplier quotes","ar":"عروض أسعار المورّدين"},
+    "V10": {"fr":"Commandes fournisseurs","en":"Purchase orders","ar":"طلبيات الشراء"},
+    "V11": {"fr":"Bons de réception","en":"Goods receipt notes","ar":"سندات الاستلام"},
+    "V12": {"fr":"Factures fournisseurs","en":"Supplier invoices","ar":"فواتير المورّدين"},
+    "V13": {"fr":"Délais par article","en":"Item lead times","ar":"آجال التوريد لكل صنف"},
+    "S15": {"fr":"Frais d’approche","en":"Landed costs","ar":"تكاليف وصول البضائع"}
+  },
+  "scanner": {
+    "D01": {"fr":"Scan de factures fournisseurs","en":"Supplier invoice scanning","ar":"مسح فواتير المورّدين"},
+    "D02": {"fr":"Vérification et correction OCR","en":"OCR review and corrections","ar":"مراجعة وتصحيح النص المستخرج"},
+    "D03": {"fr":"Contrôle des colonnes et de la TVA","en":"Column and VAT checks","ar":"فحص الأعمدة والضريبة على القيمة المضافة"},
+    "D04": {"fr":"Association des articles au catalogue","en":"Catalogue matching","ar":"مطابقة الأصناف بالكتالوج"},
+    "D05": {"fr":"Rapprochement fournisseur","en":"Supplier matching","ar":"مطابقة المورّد"}
+  },
+  "stock": {
+    "S04": {"fr":"Disponibilités et mouvements","en":"Stock on hand and movements","ar":"المخزون المتاح وحركاته"},
+    "S05": {"fr":"Entrepôts et emplacements","en":"Warehouses and bins","ar":"المستودعات ومواقع التخزين"},
+    "S07": {"fr":"Traçabilité des lots","en":"Lot tracking","ar":"تتبّع الدفعات"},
+    "S08": {"fr":"Contrôle et mise en quarantaine","en":"Inspection and quarantine","ar":"الفحص والعزل"},
+    "S09": {"fr":"Préparations de commandes","en":"Order picking","ar":"تحضير الطلبيات"},
+    "S10": {"fr":"Transferts internes","en":"Internal transfers","ar":"التحويلات الداخلية للمخزون"},
+    "S11": {"fr":"Inventaires tournants","en":"Cycle counts","ar":"الجرد الدوري"},
+    "S12": {"fr":"Régularisations et rebuts","en":"Adjustments and scrap","ar":"التسويات والتالف"},
+    "S13": {"fr":"Réapprovisionnement","en":"Replenishment","ar":"إعادة التزويد"},
+    "S14": {"fr":"Valorisation à date","en":"Stock valuation by date","ar":"تقييم المخزون حسب التاريخ"},
+    "S16": {"fr":"Ancienneté des stocks","en":"Stock ageing","ar":"أعمار المخزون"},
+    "S17": {"fr":"Analyse des écarts d’inventaire","en":"Inventory variance review","ar":"مراجعة فروق الجرد"},
+    "S18": {"fr":"Archives de stock","en":"Historical stock snapshots","ar":"أرشيف المخزون"}
+  },
+  "manufacturing": {
+    "M01": {"fr":"Nomenclatures et gammes","en":"Bills of materials and routings","ar":"قوائم المواد ومسارات التصنيع"},
+    "M02": {"fr":"Besoins en matières","en":"Material requirements","ar":"احتياجات المواد"},
+    "M03": {"fr":"Ordres de fabrication","en":"Manufacturing orders","ar":"أوامر التصنيع"},
+    "M04": {"fr":"Postes et ordonnancement","en":"Workstations and scheduling","ar":"محطات العمل والجدولة"},
+    "M05": {"fr":"Ordres affectés à l’opérateur","en":"Operator work queue","ar":"الأوامر المسندة للعامل"},
+    "M06": {"fr":"Contrôle qualité et reprise","en":"Quality control and rework","ar":"مراقبة الجودة وإعادة المعالجة"},
+    "M07": {"fr":"Réservation et remplacement de lots","en":"Lot reservations and substitutions","ar":"حجز الدفعات واستبدالها"},
+    "M08": {"fr":"Déclarations de production","en":"Production reporting","ar":"تسجيل الإنتاج"},
+    "M09": {"fr":"Sous-traitance","en":"Subcontracting","ar":"المناولة الصناعية"},
+    "M10": {"fr":"Coûts de production et coproduits","en":"Production costs and co-products","ar":"تكاليف الإنتاج والمنتجات المشتركة"},
+    "M11": {"fr":"Annulation et contrepassation d’ordres","en":"Order cancellation and reversal","ar":"إلغاء أوامر التصنيع وعكسها"},
+    "M12": {"fr":"Variations de stocks de production","en":"Production inventory changes","ar":"تغيّرات مخزون الإنتاج"}
+  },
+  "delivery": {
+    "T01": {"fr":"Missions de transport","en":"Transport jobs","ar":"مهام النقل"},
+    "T02": {"fr":"Affectation des tournées","en":"Route assignments","ar":"توزيع جولات التوصيل"},
+    "T03": {"fr":"Manifestes de chargement","en":"Loading manifests","ar":"قوائم الشحن"},
+    "T04": {"fr":"Preuves de livraison et incidents","en":"Delivery proof and incidents","ar":"إثباتات التسليم والحوادث"},
+    "T05": {"fr":"Livraisons partagées","en":"Shared deliveries","ar":"عمليات التسليم المشتركة"},
+    "T06": {"fr":"Facturation du transport","en":"Transport billing","ar":"فوترة النقل"},
+    "T07": {"fr":"Gestion des transporteurs","en":"Carrier management","ar":"إدارة الناقلين"},
+    "T08": {"fr":"Flotte et carnet de route","en":"Fleet and trip logs","ar":"الأسطول وسجلّ الرحلات"},
+    "T09": {"fr":"Carburant et rentabilité","en":"Fuel and route profitability","ar":"الوقود وربحية الرحلات"}
+  },
+  "finance": {
+    "B01": {"fr":"Encaissements et règlements fournisseurs","en":"Receipts and supplier payments","ar":"التحصيل وأداء مستحقات المورّدين"},
+    "B06": {"fr":"Prévisions de trésorerie","en":"Cash flow forecasts","ar":"توقّعات السيولة"}
+  },
+  "payments": {
+    "B02": {"fr":"Affectations et avances","en":"Payment allocation and advances","ar":"تخصيص الدفعات والتسبيقات"},
+    "B04": {"fr":"Balance âgée et échéances","en":"Ageing reports and due dates","ar":"أعمار الديون وآجال الاستحقاق"},
+    "B08": {"fr":"Encaissements partiels et rejets","en":"Partial collections and rejections","ar":"التحصيل الجزئي والرفض"}
+  },
+  "reports": {
+    "C08": {"fr":"Objectifs et historique des résultats","en":"Targets and performance history","ar":"الأهداف وسجلّ النتائج"},
+    "B11": {"fr":"Marges et comparaison de périodes","en":"Margins and period comparisons","ar":"الهوامش ومقارنة الفترات"}
+  },
+  "bank": {
+    "B05": {"fr":"Recouvrement et relances","en":"Collections and reminders","ar":"تحصيل الديون والتذكيرات"},
+    "B07": {"fr":"Chèques et effets de commerce","en":"Cheques and commercial paper","ar":"الشيكات والأوراق التجارية"},
+    "B09": {"fr":"Opérations bancaires","en":"Bank transactions","ar":"العمليات البنكية"},
+    "B10": {"fr":"Rapprochement bancaire","en":"Bank reconciliation","ar":"المطابقة البنكية"}
+  },
+  "books": {
+    "K01": {"fr":"Paramétrage comptable","en":"Accounting settings","ar":"الإعدادات المحاسبية"},
+    "K02": {"fr":"Plan comptable et journaux","en":"Chart of accounts and journals","ar":"مخطّط الحسابات واليوميات"},
+    "K03": {"fr":"Comptes de tiers","en":"Third-party accounts","ar":"حسابات الغير"},
+    "K04": {"fr":"Pièces comptables","en":"Accounting vouchers","ar":"المستندات المحاسبية"},
+    "K05": {"fr":"Écritures et modèles de saisie","en":"Journal entries and templates","ar":"القيود ونماذج الإدخال"},
+    "K06": {"fr":"Vérification et validation des écritures","en":"Entry review and approval","ar":"مراجعة القيود واعتمادها"},
+    "K07": {"fr":"Contrepassation comptable","en":"Reversing entries","ar":"القيود العكسية"},
+    "K08": {"fr":"Lettrage","en":"Account matching","ar":"مطابقة القيود"},
+    "K09": {"fr":"Grand livre et balances","en":"General ledger and trial balances","ar":"دفتر الأستاذ وموازين المراجعة"},
+    "K16": {"fr":"Bilan, CPC et ESG","en":"Balance sheet and income statements","ar":"الميزانية وقوائم النتائج"},
+    "K17": {"fr":"Tableau de financement et ETIC","en":"Financing statement and notes","ar":"جدول التمويل والإيضاحات"},
+    "K19": {"fr":"Clôture de l’exercice","en":"Year-end closing","ar":"إقفال السنة المالية"}
+  },
+  "assets": {
+    "K10": {"fr":"Registre des immobilisations","en":"Fixed asset register","ar":"سجلّ الأصول الثابتة"},
+    "K11": {"fr":"Dotations et sorties","en":"Depreciation and disposals","ar":"الإهلاك وخروج الأصول"}
+  },
+  "tax": {
+    "B03": {"fr":"Retenue à la source de TVA","en":"VAT withholding","ar":"حجز الضريبة على القيمة المضافة في المنبع"},
+    "K12": {"fr":"Régime et taux de TVA","en":"VAT schemes and rates","ar":"أنظمة الضريبة على القيمة المضافة ونسبها"},
+    "K13": {"fr":"Préparation des dossiers de TVA","en":"VAT file preparation","ar":"إعداد ملفات الضريبة على القيمة المضافة"},
+    "K14": {"fr":"Relevé des déductions","en":"VAT deduction schedule","ar":"كشف الخصومات الضريبية"},
+    "K15": {"fr":"Préparation des dossiers d’IS","en":"Corporate tax preparation","ar":"إعداد ملفات الضريبة على الشركات"},
+    "K18": {"fr":"Révision et suivi du dépôt externe","en":"Review and external filing records","ar":"المراجعة وتتبّع الإيداع الخارجي"}
+  },
+  "hr": {
+    "H01": {"fr":"Postes et candidatures","en":"Vacancies and applications","ar":"المناصب والترشيحات"},
+    "H02": {"fr":"Salariés et contrats","en":"Employees and contracts","ar":"الموظفون والعقود"},
+    "H03": {"fr":"Suivi des formations","en":"Training records","ar":"تتبّع التكوينات"},
+    "H05": {"fr":"Pointages et congés","en":"Attendance and leave","ar":"الحضور والإجازات"},
+    "H06": {"fr":"Barèmes et rubriques de paie","en":"Pay scales and components","ar":"سلالم الأجور وعناصرها"},
+    "H07": {"fr":"Bulletins de paie","en":"Payslips","ar":"قسائم الأجر"},
+    "H08": {"fr":"Salaires à régler","en":"Salaries payable","ar":"الأجور المستحقّة"},
+    "H09": {"fr":"Notes de frais","en":"Expense claims","ar":"طلبات استرداد المصاريف"},
+    "H10": {"fr":"Registre du personnel et livre de paie","en":"Staff and payroll registers","ar":"سجلّ الموظفين ودفتر الأجور"}
+  },
+  "planning": {
+    "H04": {"fr":"Publication des plannings","en":"Schedule publishing","ar":"نشر جداول العمل"},
+    "H11": {"fr":"Copie des horaires hebdomadaires","en":"Weekly shift copying","ar":"نسخ الجداول الأسبوعية"}
+  },
+  "appointments": {
+    "C06": {"fr":"Rendez-vous et agenda CRM","en":"CRM appointments and calendar","ar":"مواعيد العملاء والتقويم"},
+    "C10": {"fr":"Suivi des absences et annulations","en":"No-shows and cancellations","ar":"حالات عدم الحضور والإلغاء"},
+    "N14": {"fr":"Réunions avec les partenaires","en":"Partner meetings","ar":"اجتماعات الشركاء"}
+  },
+  "network": {
+    "N03": {"fr":"Profil et annuaire d’entreprises","en":"Business profiles and directory","ar":"ملفات الشركات ودليلها"},
+    "N04": {"fr":"Relations partenaires","en":"Partner connections","ar":"علاقات الشراكة"},
+    "N05": {"fr":"Publication d’opportunités","en":"Opportunity listings","ar":"نشر الفرص"},
+    "N06": {"fr":"Réponses et sélection des offres","en":"Bid responses and selection","ar":"الردود واختيار العروض"},
+    "N07": {"fr":"Retours de camion et conteneurs partagés","en":"Return loads and shared containers","ar":"حمولات العودة والحاويات المشتركة"},
+    "N08": {"fr":"Offres d’emploi et missions","en":"Job and project listings","ar":"عروض العمل والمهام"}
+  },
+  "exchanges": {
+    "N09": {"fr":"Envoi et réception de documents","en":"Document exchange","ar":"تبادل المستندات"},
+    "N10": {"fr":"Accords et commandes liées","en":"Agreements and linked orders","ar":"الاتفاقات والطلبيات المرتبطة"},
+    "N11": {"fr":"Correspondance des articles reçus","en":"Received invoice item matching","ar":"مطابقة أصناف الفواتير الواردة"}
+  },
+  "calls": {
+    "N02": {"fr":"Messages individuels","en":"Direct messages","ar":"الرسائل الفردية"},
+    "N12": {"fr":"Conversations de groupe","en":"Group chats","ar":"المحادثات الجماعية"},
+    "N13": {"fr":"Recherche dans les conversations","en":"Conversation search","ar":"البحث في المحادثات"},
+    "N15": {"fr":"Appels audio et vidéo","en":"Voice and video calls","ar":"المكالمات الصوتية والمرئية"},
+    "N16": {"fr":"Présentation de documents autorisés","en":"Presenting permitted documents","ar":"عرض المستندات المصرّح بها"},
+    "N17": {"fr":"Notes et comptes rendus","en":"Meeting notes and minutes","ar":"ملاحظات ومحاضر الاجتماعات"}
+  },
+  "mandate": {
+    "G01": {"fr":"Fiche du cabinet et visibilité","en":"Practice profile and visibility","ar":"ملفّ المكتب وإعدادات ظهوره"},
+    "G02": {"fr":"Périmètre et durée du mandat","en":"Mandate scope and expiry","ar":"نطاق التفويض ومدّته"},
+    "G03": {"fr":"Affectation des dossiers clients","en":"Client file assignments","ar":"إسناد ملفات العملاء"},
+    "G04": {"fr":"Demandes de pièces et échéances","en":"Document requests and deadlines","ar":"طلبات المستندات والآجال"},
+    "G05": {"fr":"Messagerie sous mandat","en":"Messages within a mandate","ar":"المراسلات ضمن التفويض"}
+  },
+  "pulse": {
+    "A11": {"fr":"Tableau de bord et Pulse","en":"Dashboard and Pulse","ar":"لوحة القيادة وPulse"},
+    "W10": {"fr":"Alertes et synthèses","en":"Alerts and briefings","ar":"التنبيهات والملخّصات"}
+  },
+  "activity": {
+    "A12": {"fr":"Centre d’activité","en":"Activity centre","ar":"مركز النشاط"},
+    "A13": {"fr":"Notifications sur consentement","en":"Opt-in notifications","ar":"إشعارات بموافقتك"}
+  },
+  "personal": {
+    "A02": {"fr":"Profil et sécurité","en":"Profile and security","ar":"الملف الشخصي والأمان"},
+    "A03": {"fr":"Changement d’entreprise","en":"Company switching","ar":"التبديل بين الشركات"},
+    "A10": {"fr":"Tâches de la journée","en":"Daily tasks","ar":"المهام اليومية"},
+    "A14": {"fr":"Recherche et vues enregistrées","en":"Search and saved views","ar":"البحث وطرق العرض المحفوظة"},
+    "A16": {"fr":"Apparence et navigation","en":"Appearance and navigation","ar":"المظهر والتنقّل"}
+  },
+  "orbite": {
+    "A15": {"fr":"Parcours guidés avec Orbite","en":"Orbite guided tours","ar":"جولات إرشادية مع Orbite"}
+  },
+  "approvals": {
+    "W01": {"fr":"Modèles de circuits","en":"Workflow templates","ar":"نماذج سير العمل"},
+    "W02": {"fr":"Test et activation des circuits","en":"Workflow testing and activation","ar":"اختبار المسارات وتفعيلها"},
+    "W03": {"fr":"Tâches et approbations","en":"Approval tasks","ar":"مهام الموافقة"},
+    "W04": {"fr":"Corrections et réaffectation","en":"Corrections and reassignment","ar":"التصحيح وإعادة الإسناد"},
+    "W05": {"fr":"Rappels programmés","en":"Scheduled reminders","ar":"التذكيرات المجدولة"},
+    "W06": {"fr":"Historique des exécutions","en":"Workflow run history","ar":"سجلّ تنفيذ المسارات"}
+  },
+  "intelligence": {
+    "W07": {"fr":"Simulations de trésorerie","en":"Cash flow simulations","ar":"محاكاة السيولة"},
+    "W08": {"fr":"Analyse des anomalies","en":"Anomaly review","ar":"مراجعة الحالات غير العادية"},
+    "W09": {"fr":"Détection des tensions de stock","en":"Stock shortage signals","ar":"مؤشّرات نقص المخزون"},
+    "W11": {"fr":"Connexion d’un assistant autorisé","en":"Authorised assistant connection","ar":"ربط مساعد مُصرّح له"},
+    "W12": {"fr":"Aperçu des actions proposées","en":"Proposed action previews","ar":"معاينة الإجراءات المقترحة"},
+    "W13": {"fr":"Plans d’opération et suivi","en":"Operation plans and tracking","ar":"خطط العمليات وتتبّعها"}
+  },
+  "documents": {
+    "D10": {"fr":"Numérotation des documents","en":"Document numbering","ar":"ترقيم المستندات"},
+    "D11": {"fr":"Éditeur de modèles","en":"Template editor","ar":"محرّر النماذج"},
+    "D12": {"fr":"Aperçu et export PDF","en":"PDF preview and export","ar":"معاينة وتصدير ملفات PDF"}
+  },
+  "data": {
+    "D08": {"fr":"Import et correspondance des colonnes","en":"Imports and column mapping","ar":"الاستيراد ومطابقة الأعمدة"},
+    "D09": {"fr":"Reprise des écritures et règlements","en":"Entry and payment migration","ar":"ترحيل القيود والمدفوعات"},
+    "D13": {"fr":"Export des données","en":"Data export","ar":"تصدير البيانات"},
+    "D14": {"fr":"Archivage et restauration","en":"Archiving and recovery","ar":"الأرشفة والاسترجاع"}
+  },
+  "roles": {
+    "A04": {"fr":"Création d’entreprise","en":"Company creation","ar":"إنشاء شركة"},
+    "A07": {"fr":"Invitations d’équipe","en":"Team invitations","ar":"دعوات الفريق"},
+    "A08": {"fr":"Services, responsables et droits","en":"Departments, managers and permissions","ar":"الأقسام والمسؤولون والصلاحيات"},
+    "A09": {"fr":"Départs et réaffectations","en":"Offboarding and reassignment","ar":"تدبير المغادرة وإعادة الإسناد"}
+  },
+  "support": {
+    "O01": {"fr":"Demandes d’assistance","en":"Support tickets","ar":"طلبات الدعم"},
+    "O02": {"fr":"Accès temporaire sur accord","en":"Temporary access with consent","ar":"الوصول المؤقت بموافقة"}
+  },
+  "referrals": {
+    "O08": {"fr":"Invitations par parrainage","en":"Referral invitations","ar":"دعوات الإحالة"}
+  }
+}

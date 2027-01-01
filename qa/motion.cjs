@@ -1,10 +1,11 @@
 const {chromium}=require('playwright')
 const assert=require('node:assert/strict')
 ;(async()=>{
+ require('node:fs').mkdirSync('qa/evidence',{recursive:true})
  const browser=await chromium.launch({channel:'chrome'})
  try {
    const page=await browser.newPage({viewport:{width:1440,height:960},reducedMotion:'no-preference'})
-   await page.goto('http://127.0.0.1:5174/')
+   await page.goto('http://127.0.0.1:4173/')
    await page.mouse.move(5,5)
    const reveal=page.locator('.aperture')
    await reveal.evaluate(el=>el.getAnimations({subtree:true}).forEach(a=>{a.pause();a.currentTime=115}))

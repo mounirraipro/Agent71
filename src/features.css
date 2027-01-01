@@ -1,5 +1,6 @@
 .capabilities { margin-block-start:clamp(74px,8vw,130px); color:#121316 }
-.capabilities h2 { margin-bottom:clamp(26px,3vw,44px); font-weight:700; letter-spacing:-.06em }
+.capabilities h2 { font-weight:700; letter-spacing:-.06em }
+.feature-scope { margin:12px 0 clamp(24px,2.4vw,36px); font-size:15px; text-wrap:pretty }
 .capabilities h2 em { color:#575960 }
 .activity-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,1.3vw,20px) }
 .activity { container-type:inline-size; --text:#121316; --sub:#393e49; --mark:url(/art/fold-mark.webp) }

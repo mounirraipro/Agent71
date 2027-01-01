@@ -1,5 +1,5 @@
 import { ArrowRight, FileText, LockKeyhole } from 'lucide-react'
-import { legalAddress as contactAddress, InfoFooter, InfoHeader } from './InfoPageChrome'
+import { contactAddress, InfoFooter, InfoHeader } from './InfoPageChrome'
 import { useI18n } from './i18n'
 import './pages.css'
 
@@ -25,7 +25,6 @@ export default function LegalPage({ type }) {
           <section id={'section-' + (i + 1)} key={i} tabIndex="-1">
             <span aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
             <div><h2>{title}</h2><p>{body}</p>
-              {privacy && i === 6 && <a href="https://www.cndp.ma/personnes-concernees/">{t.cndp}<ArrowRight aria-hidden="true" /></a>}
               {i === sections.length - 1 && <p>{privacy ? t.dataNotice : t.serviceTerms}</p>}
             </div>
           </section>)}</article>

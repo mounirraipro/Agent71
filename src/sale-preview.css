@@ -82,7 +82,7 @@
 .sale-document select,.sale-document input { background:#f7f7f9; border:1px solid #d6d5dd; border-radius:9px; padding:8px; font-size:16px; font-weight:650; max-width:70% }
 .sale-document input { width:96px; text-align:end }
 .sale-document label { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:10px; font-size:14px }
-.sale-document .chairs { display:grid; grid-template-columns:repeat(10,1fr); gap:4px; padding:14px 0; color:#c6c5cf }
+.sale-document .chairs { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:4px; padding:14px 0; color:#c6c5cf }
 .chairs svg { width:100%; max-width:35px; transition:color .3s }
 .chairs .ready { color:#746397 }
 .chairs .sent { color:#15785a }

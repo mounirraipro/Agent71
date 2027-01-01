@@ -1,5 +1,6 @@
+import Answers from './Answers'
 import { useState } from 'react'
-import { ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-react'
+import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { InfoHeader, teamIds } from './InfoPageChrome'
 import ProductFooter from './ProductFooter'
 import Dashboard from './Dashboard'
@@ -25,11 +26,11 @@ function Hero() {
       <div className="hero-copy">
         <span className="made-in">
           <svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" rx="3" fill="#c62235"/><path d="M15 3.5 19 16 8.4 8.2H21.6L11 16Z" fill="none" stroke="#006438" strokeWidth="1.45"/></svg>
-          {t.morocco}
+          {t.morocco}<span>{t.betaLabel}</span>
         </span>
-        <h1>{t.homeTitle}<em>{t.homeAccent}</em></h1>
+        <h1>{t.homeTitle} <em>{t.homeAccent}</em> <span>{t.hook}</span></h1>
         <p>{t.homeIntro}</p>
-        <div className="hero-actions"><a className="action-link" href="/features.html">{exploreLabel(t)}<ArrowRight/></a><Tour /></div>
+        <div className="hero-actions"><a className="action-link" href="/features">{exploreLabel(t)}<ArrowRight/></a><Tour /></div>
       </div>
     </div>
     <Dashboard view={view} show={show}/>
@@ -47,10 +48,10 @@ export default function App() {
       <Workflow />
       <section className="teams measure" data-reveal>
         <div><h2>{t.byRole}</h2>
-          <a className="text-link" href="/solutions.html">{t.solutions}<ArrowRight/></a>
+          <a className="text-link" href="/solutions">{t.solutions}<ArrowRight/></a>
         </div>
         <div>{teamIds.map((id,i) =>
-          <a href={'/teams/' + id + '.html'} key={id}>
+          <a href={'/teams/' + id} key={id}>
             <div className="team-photo"><img src={'/art/'+['ceramics','freight','treasury','meeting'][i]+'.webp'} alt="" width="623" height="623" loading="lazy"/></div>
             <strong>{t.teams[i]}</strong><span>{t.scenarios[i]}</span><ArrowUpRight />
           </a>)}
@@ -58,12 +59,10 @@ export default function App() {
       </section>
       <Harbor/>
       <section className="faq measure" id="faq" data-reveal>
-        <div><h2>{t.faq}</h2><a className="text-link" href="/contact.html">{t.questions}<ArrowRight /></a></div>
-        <div>{t.answers.map(([title, body]) =>
-          <details key={title}><summary>{title}<ChevronDown /></summary><p>{body}</p></details>)}
-        </div>
+        <div><h2>{t.faq}</h2><a className="text-link" href="/faq">{t.allQuestions}<ArrowRight /></a></div>
+        <div><Answers home/></div>
       </section>
-      <aside className="guide-band measure"><span>{t.eiHome}</span><a className="text-link" href="/einvoicing.html">{t.eiLink}<ArrowRight /></a></aside>
+      <aside className="guide-band measure"><span>{t.eiHome}</span><a className="text-link" href="/einvoicing">{t.eiLink}<ArrowRight /></a></aside>
     </main>
     <ProductFooter />
   </>

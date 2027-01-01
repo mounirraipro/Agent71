@@ -1,0 +1,88 @@
+{
+  "title": "Écart de caisse : expliquez la différence du soir | Agent71",
+  "description": "La caisse et l'argent compté ne concordent pas ? Comparez montant attendu et montant compté à la clôture, et gardez la raison de l'écart dans Agent71.",
+  "heading": "Pouvez-vous expliquer l'écart de caisse de ce soir ?",
+  "intro": "« La caisse et l'argent ne concordent pas. » Si cette phrase revient chaque soir, le problème n'est pas seulement de compter : c'est de retrouver ce qui aurait dû être dans le tiroir. Agent71, un ERP en ligne pour les entreprises marocaines, relie les ventes de la caisse, les moyens de paiement et le comptage de clôture, pour que l'écart puisse être expliqué.",
+  "sections": [
+    [
+      "Pourquoi la caisse ne tombe pas juste",
+      [
+        "Un écart de caisse peut venir de beaucoup de petites choses : un ticket resté en attente, un paiement partagé entre espèces et carte, un rendu de monnaie mal noté, un prix modifié sans autorisation, ou simplement une vente enregistrée sur la mauvaise caisse. Quand les tickets, les paiements et le comptage sont notés à des endroits différents, retrouver l'origine de l'écart prend du temps, et parfois on renonce."
+      ]
+    ],
+    [
+      "De l'ouverture à la clôture d'une session de caisse",
+      [
+        "Le point de vente est disponible à partir de l'offre Pro.",
+        "**À l'ouverture.** On sélectionne la bonne caisse, on enregistre le fond de caisse et on démarre une session. Les articles se cherchent par nom ou par référence, ou se lisent avec une douchette.",
+        "**Pendant la journée.** On modifie les quantités, on ajoute des notes, on vérifie les totaux. Un changement de prix demande une autorisation. Un ticket peut être mis en attente quand un client a besoin de temps, puis repris après avoir servi quelqu'un d'autre.",
+        "**Au paiement.** Agent71 enregistre les espèces, un paiement par terminal carte approuvé, ou un paiement mixte. Par exemple, un vase à 480 MAD réglé avec 200 MAD en espèces et 280 MAD par carte : les deux parties sont enregistrées séparément. Agent71 enregistre le résultat du terminal ; c'est le terminal, distinct, qui traite le paiement par carte.",
+        "**À la clôture.** On consulte l'historique des transactions et les tickets de l'opérateur, puis on compare l'argent compté au montant attendu de la session avant de clôturer.",
+        "Le contrôle des écarts de caisse est disponible en bêta fermée."
+      ]
+    ],
+    [
+      "Garder la raison de l'écart",
+      [
+        "Côté trésorerie, la caisse comptable peut être comparée à un comptage physique. L'écart est enregistré après la revue appropriée, et sa raison reste visible pour la finance. L'objectif n'est pas de faire disparaître l'écart, mais de pouvoir l'expliquer."
+      ]
+    ],
+    [
+      "En salle comme au comptoir",
+      [
+        "En mode restaurant (offre Business), le plan de salle permet d'ouvrir un ticket sur la bonne table, de le mettre en attente et d'y revenir pour l'encaissement final. La même logique de clôture s'applique : comparer l'argent compté au montant attendu de la session.",
+        "**À savoir sur la connexion :** un panier local peut survivre à une coupure, mais l'encaissement et la coordination des tickets partagés demandent une connexion au serveur. Prévoyez une procédure en cas de panne."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Comment calculer un écart de caisse ?",
+      "L'écart est la différence entre le montant attendu de la session, calculé à partir des ventes et des paiements enregistrés, et le montant réellement compté à la clôture. Agent71 permet de comparer les deux avant de clôturer."
+    ],
+    [
+      "Peut-on enregistrer un paiement en partie en espèces et en partie par carte ?",
+      "Oui. Un paiement mixte est enregistré avec ses deux composantes. La référence du terminal peut être saisie si nécessaire."
+    ],
+    [
+      "Qui peut modifier un prix en caisse ?",
+      "Les changements de prix demandent une autorisation. Les droits dépendent du rôle de chaque utilisateur."
+    ],
+    [
+      "Agent71 fonctionne-t-il sans connexion internet ?",
+      "Un panier local peut être conservé pendant une coupure, mais l'encaissement nécessite une connexion au serveur. Il est conseillé de prévoir une procédure en cas de panne."
+    ]
+  ],
+  "related": [
+    "[ERP pour commerces et restaurants](/erp-commerce-restaurant)",
+    "[Suivi des encaissements clients](/suivi-encaissements-clients)",
+    "[Du devis à la facture, sans ressaisie](/devis-vers-facture)"
+  ],
+  "cta": "Nous réalisons une petite vente, puis nous rejouons ensemble une différence de clôture sur un comptage fictif, pour voir comment l'écart est retrouvé et expliqué.",
+  "example": {
+    "heading": "Un vase à 480 MAD",
+    "steps": [
+      [
+        "Ticket",
+        "Total du ticket",
+        "480 MAD",
+        "Le client souhaite payer une partie en espèces et le reste par carte.",
+        0
+      ],
+      [
+        "Espèces",
+        "Espèces à compter",
+        "200 MAD",
+        "Les 200 MAD entrent dans la caisse. Le client doit encore régler 280 MAD.",
+        41.6667
+      ],
+      [
+        "Carte",
+        "Montant restant",
+        "0 MAD",
+        "Le terminal confirme 280 MAD par carte. À la clôture, seuls les 200 MAD en espèces sont à compter.",
+        100
+      ]
+    ]
+  }
+}

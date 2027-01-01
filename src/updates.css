@@ -1,0 +1,156 @@
+/* A single layout around the Casablanca skyline. */
+main:has(.hero) {padding-top:0}
+.hero .hero-copy h1 {font-size:clamp(45px,4.85vw,79px);max-width:1120px;line-height:1.06}
+.hero-copy h1 span {display:block;font-size:.49em;letter-spacing:-.04em;margin-top:.45em;font-weight:560}
+.made-in span {padding-inline-start:10px;border-inline-start:1px solid #c2d5d8;color:var(--pine)}
+.order-lead {max-width:660px;margin:18px auto 8px;text-wrap:balance}
+.demo-contact p {width:min(40%,440px);margin-bottom:26px}
+.public-footer {gap:6%}
+.public-footer nav {grid-template-columns:.82fr 1.2fr 1.15fr 1fr}
+.public-footer nav a {line-height:1.45;overflow-wrap:anywhere}
+.guide-band small {display:block;font-size:14px;letter-spacing:normal;color:var(--muted);margin-top:6px}
+details p a,.request-panel p a,.guide-body :is(li,p) a,.pricing-brief li a,.role-list a,.prices a {
+ color:var(--purple);font-weight:630;text-decoration:underline;text-underline-offset:3px
+}
+.role-list a,.pricing-brief a {display:inline-block;margin-top:18px}
+.topic-spread .beta-line {font-weight:650;font-size:15px;color:#11634b;margin:20px 0 0}
+.case ul {grid-column:1/-1;padding:0;list-style:none}
+.case li {border-top:1px solid #ded6ee;padding:13px 0;line-height:1.5}
+.onboarding {padding-block:54px}
+.onboarding ol {display:grid;grid-template-columns:repeat(3,1fr);gap:14px 36px;list-style:none;padding:0;margin:36px 0;counter-reset:item}
+.onboarding li {border-top:1px solid #ddd9e4;padding:22px 0;line-height:1.6}
+.onboarding li:before {display:block;counter-increment:item;content:counter(item,decimal-leading-zero);color:var(--purple);font:700 26px 'Manrope Variable';margin-bottom:12px}
+
+/* Reading pages */
+.guide-top {background:linear-gradient(180deg,#fff,#f7f6fa)}
+.guide-top>.measure {display:grid;grid-template-columns:1.04fr 1fr;gap:6%;align-items:center;padding-block:clamp(42px,5vw,84px)}
+.guide-top h1 {font-size:clamp(36px,3.8vw,60px);line-height:1.09;overflow-wrap:anywhere}
+.guide-top h1+p {margin:24px 0;max-width:56ch}
+.guide-top img {border-radius:16px}
+.guide-visual {display:grid;place-items:center;padding:clamp(16px,2vw,36px);border-radius:24px;background:linear-gradient(135deg,#e2d6ff,#f2eaff);animation:rise .65s ease}
+.guide-visual.tone-1 {background:linear-gradient(140deg,#c9ecdf,#e9f8f5)}
+.guide-visual.tone-2 {background:linear-gradient(140deg,#ffe0c5,#fff6df)}
+.guide-visual.tone-3 {background:linear-gradient(140deg,#d5e7ff,#e9f2ff)}
+.guide-visual .studio-shot.narrow {max-width:300px}
+.guide-visual .studio-shot figcaption {color:#4c4758}
+.reading-layout {display:grid;grid-template-columns:minmax(0,250px) minmax(0,700px);gap:9%;padding-block:clamp(48px,6vw,94px);justify-content:center}
+.reading-layout aside nav {display:grid;gap:15px;position:sticky;top:38px;line-height:1.4;font-size:14px}
+.reading-layout aside a {color:var(--muted);border-inline-start:2px solid var(--line);padding-inline-start:15px}
+.reading-layout aside a:hover {color:var(--purple);border-color:currentColor}
+.guide-body>section {margin-bottom:54px}
+.guide-body h2 {font-size:clamp(27px,2.4vw,38px);letter-spacing:-.04em;margin-bottom:20px;line-height:1.15}
+.guide-body :is(p,li) {font-size:clamp(16px,1.27vw,18px);line-height:1.75;color:#363a45}
+.guide-body :is(ul,ol) {padding-inline-start:24px}
+.guide-body :is(p,li)+:is(p,li) {margin-top:16px}
+.guide-body li::marker {color:var(--purple);font-weight:700}
+.guide-table {overflow-x:auto;margin-block:26px}
+.guide-table table,.prices {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.guide-table :is(th,td),.prices :is(th,td) {border-bottom:1px solid var(--line);padding:18px 12px;text-align:start;line-height:1.45}
+.guide-table thead,.prices thead {background:#f5f3fb;font-size:14px}
+.guide-end {display:grid;gap:22px;justify-items:start;background:#f1ecff;padding:32px;border-radius:20px}
+.reading-links>div {position:relative;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:20px 0;font-weight:640;gap:20px}
+.reading-links a:after {content:'';position:absolute;inset:0}
+.reading-links>div:hover {color:var(--purple)}
+
+.prices tbody tr th {border-inline-start:4px solid #20a069}
+.prices tbody tr:nth-child(2) th {border-color:#e4a142}
+.prices tbody tr:nth-child(3) th {border-color:#0466f0}
+.prices tbody tr:nth-child(4) th {border-color:#8645ed}
+.prices tbody tr:last-child th {border-color:#141518}
+.prices tbody tr:hover {background:#faf9fd}
+.prices td {white-space:nowrap;font-size:15px}
+.prices th {max-width:175px}
+.pricing-brief ul {grid-template-columns:repeat(2,1fr)}
+.pricing-brief li:last-child {background:#e9f2ff}
+.contact-layout .request-panel {padding-top:0;min-width:0}
+.request-panel :is(select,input[type=radio]) {accent-color:var(--purple)}
+.request-panel select {width:100%;padding:12px;border:1px solid #dcd9e8;border-radius:10px;background:white;min-width:0}
+.request-panel .trap {position:absolute;inset-inline-start:-9999px;opacity:0;pointer-events:none;max-width:1px}
+.request-panel small {color:var(--muted);font-weight:490;font-size:13px}
+.request-panel details>div {display:grid;gap:20px;padding-bottom:12px}
+.request-panel details summary {font-size:15px;letter-spacing:0}
+.request-panel .sizes {align-items:end}
+.request-panel fieldset input[type=radio] {width:17px;flex-shrink:0;margin:0}
+.request-panel aside {margin:32px 0}
+.request-panel h2 {font-size:22px;margin-bottom:10px}
+.request-panel p[role] {padding:14px 16px;background:#fff2e8;color:#943100;border-radius:12px;font-size:15px}
+.request-panel p.sent {color:#095d39;background:#e9f9ee}
+.request-panel :is(.identity,label,details) {min-width:0}
+:dir(rtl) :is(.hero-copy h1 span,.guide-body h2,.guide-top h1) {letter-spacing:0;line-height:1.55}
+@media(max-width:1100px) {
+ .public-footer {flex-direction:column;gap:34px}
+ .public-footer nav div:last-child {grid-column:auto}
+ .reading-layout {gap:5%}
+ .prices :is(th,td) {padding:12px 7px;font-size:14px}
+}
+@media(max-width:960px) {
+ .guide-top>.measure,.reading-layout {grid-template-columns:minmax(0,1fr);gap:32px;max-width:700px}
+ .guide-top>.measure>img,.guide-visual {max-width:520px;width:100%;margin:auto}
+ .reading-layout aside {display:none}
+ .onboarding ol {grid-template-columns:repeat(2,1fr)}
+ .prices,.prices tbody,.prices th {display:block;max-width:none}
+ .prices thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .prices tbody {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:24px}
+ .prices tr {border:1px solid var(--line);border-radius:12px;padding:14px;display:block}
+ .prices tbody th {font-size:20px;margin-bottom:6px}
+ .prices td {display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:650;border:0;padding:8px 4px;white-space:normal}
+ .prices td bdi {white-space:nowrap}
+ .prices td:before {content:attr(data-label);color:var(--muted);font-weight:480}
+}
+@media(max-width:760px) {
+ .hero .hero-copy h1 {font-size:clamp(32px,7.8vw,52px)}
+ .hero-copy h1 span {font-size:.61em;line-height:1.2}
+ .hero .hero-copy {padding-inline:10px}
+ .made-in {font-size:11px;gap:6px;padding:7px 10px;flex-wrap:wrap;justify-content:center}
+ .made-in span {padding-inline-start:6px}
+ .demo-contact p {width:min(100%,440px)}
+ .public-footer nav {grid-template-columns:1fr 1fr;gap:36px 16px}
+ .public-footer nav a {font-size:13px}
+ .pricing-brief ul,.onboarding ol {grid-template-columns:1fr}
+ .onboarding li {padding:8px 0}
+ .onboarding li:before {font-size:20px}
+ .guide-body>section {margin-bottom:38px}
+ .guide-table :is(th,td) {padding:10px 6px;font-size:13px;overflow-wrap:anywhere}
+ .hero .vista {height:clamp(745px,108vw,835px)}
+ .hero .birds {top:66%;left:12%}
+}
+@media(prefers-reduced-motion:reduce) { .guide-visual {animation:none} }
+.example-ledger {width:100%;background:white;border:1px solid #21213c14;border-radius:18px;padding:clamp(18px,2vw,30px);box-shadow:0 12px 38px #30235512}
+.example-ledger header,.example-stages,.example-stages button,.units {display:flex;align-items:center;gap:8px}
+.example-ledger header {font-size:16px;line-height:1.3;letter-spacing:-.025em}
+.example-ledger header svg {color:var(--purple)}
+.example-ledger small {margin-left:auto;font-size:12px;color:var(--muted);text-align:end}
+.example-stages {margin:26px 0 22px;padding:5px;background:var(--pale);border-radius:12px;gap:4px}
+.example-stages button {justify-content:center;flex:1;gap:6px;min-height:40px;font-size:13px;line-height:1.15;font-weight:620;color:var(--muted);border-radius:8px}
+.example-stages button[aria-pressed=true] {background:white;box-shadow:0 2px 8px #21213c14;color:var(--purple)}
+.sample-step>span {font-size:14px;color:var(--muted)}
+.sample-step>strong {display:block;font:730 clamp(32px,3.1vw,52px)/1.25 'Manrope Variable',sans-serif;letter-spacing:-.05em;animation:appear .3s ease}
+.sample-step p {font-size:15px;min-height:3.2em}
+.units,.fill-track {margin:20px 0}
+.units {gap:4px;justify-content:space-between}
+.units svg {width:7%;height:auto;transition:color .3s;color:#b3adbf}
+.units .shipped {color:#0b805f}
+.fill-track {height:8px;background:var(--pale);overflow:hidden;border-radius:8px}
+.fill-track div {height:100%;background:#0b805f;transition:width .35s}
+.article-ui {margin:0 auto 54px;max-width:630px;text-align:center}
+.article-ui small {display:block;margin-top:8px;color:var(--muted);font-size:13px}
+@media(max-width:540px) {
+  .example-stages button {font-size:12px;gap:3px}
+  .example-stages button svg {display:none}
+  .example-ledger header {font-size:14px}
+  .sample-step p {min-height:4.8em}
+}
+.guide-links {padding:18px 0 68px}
+.guide-links h2 {font-size:clamp(25px,2.5vw,34px);margin-bottom:22px}
+.guide-links>div {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.guide-links a {display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:10px;font-weight:620;border-top:1px solid var(--line)}
+.guide-links a:hover {color:var(--purple)}
+.guide-links svg {width:18px}
+@media(max-width:600px) {
+ .access-table :is(table,tbody,tr,th,td) {display:block}
+ .access-table thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .access-table tbody tr {border:1px solid var(--line);margin-bottom:12px;border-radius:12px;overflow:hidden}
+ .access-table tbody :is(th,td) {font-size:15px;padding:12px 14px;border:none}
+ .access-table tbody th {background:var(--pale)}
+ .access-table td:before {content:attr(data-label);display:block;color:var(--muted);font-size:13px;font-weight:640}
+}

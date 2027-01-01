@@ -1,0 +1,72 @@
+{
+  "title": "Logiciel de comptabilité Maroc pour cabinets comptables",
+  "description": "Vous redemandez deux fois la même pièce à vos clients ? Avec le mandat Agent71 Cabinet, suivez demandes de justificatifs et dossier client sous mandat.",
+  "heading": "Cabinets comptables : arrêtez de réclamer deux fois la même pièce",
+  "intro": "« Je demande deux fois le même dossier à mes clients. » En fin de mois, une bonne partie du temps d'un cabinet part à réclamer des pièces, vérifier ce qui a été reçu et relancer. Agent71 est un ERP en ligne pour les entreprises marocaines. Avec Agent71 Cabinet, un cabinet peut travailler dans le dossier d'un client, avec l'accord de celui-ci, sans que le client perde la main sur son propre espace.",
+  "sections": [
+    [
+      "Ce qui manque dans le dossier de ce mois ?",
+      [
+        "C'est la question de départ que nous proposons aux cabinets. Une pièce manquante, une preuve de virement introuvable, une facture fournisseur sans justificatif : chaque manque retarde la revue. Pour avancer, le cabinet doit pouvoir dire quel client doit agir, ce qui lui a été demandé et qui vérifiera la réponse."
+      ]
+    ],
+    [
+      "Le mandat : le client décide",
+      [
+        "1. **Le cabinet est d'abord approuvé.** Le responsable du cabinet fait une demande avec ses informations professionnelles. Un examinateur indépendant de la plateforme peut demander des pièces ou approuver l'accès. Cette approbation ne donne, à elle seule, aucun droit sur un client.\n2. **Le mandat est convenu.** Le client peut inviter un cabinet approuvé, ou le cabinet peut demander un mandat. Le client décide du périmètre et de la durée. L'accès commence après son acceptation.\n3. **Les collaborateurs sont nommés.** Le cabinet affecte des membres nommément désignés aux dossiers éligibles. Chacun travaille avec son propre compte. Le mandat ne consomme pas de place utilisateur interne chez le client."
+      ]
+    ],
+    [
+      "Des niveaux d'accès adaptés à la tâche",
+      [
+        "| Niveau d'accès | Tâche adaptée | Limite |\n|---|---|---|\n| Consultation seule | Revoir les informations comptables avec le client | Pas d'export des états |\n| Consultation et export | Préparer un dossier de revue externe autorisé | Pas de saisie ni de validation |\n| Tenue comptable | Saisir et valider, rapprocher, traiter les demandes de pièces | Affectations et périmètre d'export à confirmer |\n| Paramétrage et clôture | Configuration, contrepassations et clôture convenues | Réservé à un rôle senior délibérément autorisé |",
+        "Le principe : choisir le mandat le plus étroit qui permet de faire le travail."
+      ]
+    ],
+    [
+      "Suivre les pièces demandées",
+      [
+        "Le cabinet crée une demande de justificatif en choisissant le dossier, la description et l'échéance. Le client voit la demande dans son centre d'activité et répond dans le cadre de la relation comptable. Le cabinet examine la pièce reçue, la valide ou demande un remplacement. Le document reste lié au mandat, et les pièces manquantes comme les échéances des clients peuvent être suivies sur l'ensemble des dossiers affectés.",
+        "Dans la bêta fermée, lorsque la planification Cabinet Pro est activée, un responsable du cabinet fixe les tâches, les dates et les personnes assignées. Les collaborateurs soumettent leur travail pour revue, et le responsable enregistre la fin de la tâche."
+      ]
+    ],
+    [
+      "Du justificatif à l'écriture",
+      [
+        "Dans le dossier du client, le réviseur peut partir de la pièce d'origine, examiner l'écriture proposée et comprendre pourquoi elle a été marquée comme prête. Un contrôle interne, une pièce jointe et une écriture comptabilisée sont trois faits différents. Agent71 est conçu pour la comptabilité marocaine : plan comptable marocain, journaux et comptes auxiliaires.",
+        "Pour la préparation fiscale, Agent71 aide à préparer et à contrôler les dossiers de TVA et de retenues à la source. Dans la bêta fermée, Fiscal Studio relie l'annuaire des clients et fournisseurs à une revue partagée de leurs informations fiscales : identité légale, ICE et identifiant fiscal, profil fiscal du fournisseur et certificats. Une proposition de traitement ne vaut pas authentification d'un certificat. Les dossiers fiscaux approfondis (dossiers de TVA, déductions) relèvent de l'offre Business ; Pro permet d'en vérifier les bases. Le dépôt reste une démarche externe : un fichier téléchargé ne prouve pas son acceptation par un portail, et le produit ne confère aucune certification officielle. L'applicabilité, les taux et les échéances restent l'affaire d'un professionnel qualifié."
+      ]
+    ],
+    [
+      "Un atelier pour commencer : « Trois vérifications avant de clôturer le mois »",
+      [
+        "Nous proposons aux cabinets un atelier court autour de trois situations fictives : un achat, un reçu manquant et une vente partiellement réglée. Le praticien explique les justificatifs qu'il attend ; nous montrons la vue de l'entreprise, puis ce qu'un réviseur dûment mandaté peut voir. L'étape suivante peut être un pilote sur un seul dossier client, avec un responsable et une date de revue."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Le client garde-t-il le contrôle de l'accès du cabinet ?",
+      "Oui. Le client décide du périmètre et de la durée du mandat, et l'accès commence après son acceptation. Le mandat peut être révoqué."
+    ],
+    [
+      "Le mandat prend-il une place utilisateur chez le client ?",
+      "Non. Le mandat ne consomme pas de place utilisateur interne chez le client. Des restrictions propres à l'offre peuvent s'appliquer."
+    ],
+    [
+      "Comment suivre les pièces manquantes de plusieurs clients ?",
+      "Les demandes de justificatifs restent liées à chaque mandat. Le cabinet peut consulter les pièces manquantes et les échéances des clients sur les dossiers qui lui sont affectés."
+    ],
+    [
+      "Agent71 permet-il de déposer les déclarations fiscales à votre place ?",
+      "Agent71 aide à préparer et à contrôler les dossiers. Le dépôt se fait en dehors du produit, et la référence du dépôt est ensuite enregistrée. Un téléchargement ne prouve pas l'acceptation par un portail."
+    ]
+  ],
+  "related": [
+    "[Invitation à la bêta fermée pour les cabinets](/cabinets)",
+    "[Suivi des encaissements clients](/suivi-encaissements-clients)",
+    "[ERP pour prestataires de services](/erp-prestataires-services)",
+    "[Écart de caisse : expliquer la différence du soir](/ecart-de-caisse)"
+  ],
+  "cta": "Choisissez un client volontaire dont le dossier présente des pièces manquantes récurrentes, et voyons ensemble comment une demande de justificatif est suivie jusqu'à sa réponse."
+}

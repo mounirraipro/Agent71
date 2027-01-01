@@ -1,0 +1,70 @@
+{
+  "title": "ERP pour prestataires de services au Maroc | Agent71",
+  "description": "Devis refaits, rendez-vous à caler, clients en retard : suivez clients, devis, factures et encaissements de votre activité de services dans Agent71.",
+  "heading": "ERP pour prestataires de services : du devis au paiement, sans tout reconstruire",
+  "intro": "« Je reconstruis sans cesse le devis d'hier. » Pour un prestataire, une grande partie du temps administratif part dans des documents recopiés, des rendez-vous à organiser et des paiements à relancer. Agent71 est un ERP en ligne pour les entreprises marocaines. Il relie les ventes, les opérations, la facturation et la comptabilité, pour que chaque étape reste liée à la précédente.",
+  "sections": [
+    [
+      "Trois pertes de temps fréquentes chez les prestataires",
+      [
+        "- **Le devis refait plusieurs fois.** Le même contenu est retapé pour le devis, puis pour la facture, avec le risque qu'un prix ou une ligne change en route.\n- **Les rendez-vous et les visites.** Organiser une visite avant de chiffrer, puis savoir ce qui a été décidé après la visite.\n- **Les clients qui doivent encore de l'argent.** Une prestation réalisée et facturée n'est pas une prestation payée."
+      ]
+    ],
+    [
+      "Du premier contact au devis",
+      [
+        "Le CRM et les rendez-vous sont disponibles à partir de l'offre Pro. Le CRM suit une demande depuis le premier échange jusqu'à la décision et la prochaine action, confiée à une personne nommée. Un prospect peut être suivi avant même de devenir un client, puis converti en client pour préparer un devis.",
+        "Les rendez-vous permettent de planifier une réunion ou une prestation avec la bonne personne, et de distinguer un rendez-vous client d'un horaire d'équipe. Après la visite, on enregistre le résultat et on convient de la prochaine action commerciale."
+      ]
+    ],
+    [
+      "Un devis clair, puis une facture qui en découle",
+      [
+        "Un devis peut contenir des lignes de catalogue ou des lignes libres, des sections avec sous-totaux, et des options présentées en annexe sans être comptées dans le total. Une fois le devis accepté, les lignes convenues servent de base à la suite : facture, puis suivi du règlement. Voir [Du devis à la facture, sans ressaisie](/devis-vers-facture)."
+      ]
+    ],
+    [
+      "Les contrats récurrents",
+      [
+        "Pour une entreprise qui facture des prestations régulières, comme l'entretien ou la maintenance, les abonnements clients (offre Business) suivent les périodes de service, la facturation et les cycles sautés. Les listes de renouvellement séparent les contrats qui demandent une décision des factures impayées qui demandent une relance.",
+        "Exemple fictif : une entreprise de maintenance entretient 20 bureaux. Elle doit pouvoir trouver un contrat proche du renouvellement, et un autre client avec une échéance impayée, et confier chaque suivi à une personne nommée."
+      ]
+    ],
+    [
+      "Quel client vous doit encore de l'argent ?",
+      [
+        "Agent71 montre, pour chaque facture, le montant d'origine, les règlements reçus et le solde restant. Avant de relancer, on vérifie les échéances, les acomptes, les avoirs ou une promesse de paiement déjà enregistrée. Voir [Suivi des encaissements clients](/suivi-encaissements-clients)."
+      ]
+    ],
+    [
+      "Votre comptable dans le dossier",
+      [
+        "Si vous travaillez avec un cabinet comptable, celui-ci peut être mandaté pour accéder à votre dossier, selon le périmètre et la durée que vous fixez. Vous pouvez révoquer ce mandat. Voir [Agent71 pour les cabinets comptables](/erp-cabinets-comptables)."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Agent71 est-il adapté à un indépendant ou à un auto-entrepreneur ?",
+      "Pour un dirigeant seul, l'offre Essentiel ({EssentielUsers} utilisateur) couvre les clients, les prestations, les devis et les factures. L'inscription prévoit des profils pour les auto-entrepreneurs, freelances, professions indépendantes et commerçants. Un espace orienté services peut se concentrer sur les clients, les prestations, les devis et les factures. Nous regardons ensemble ce dont vous avez besoin."
+    ],
+    [
+      "Peut-on gérer des prestations facturées chaque mois ?",
+      "Les abonnements clients suivent les périodes de service, préparent la facturation éligible et suivent les renouvellements et les impayés. Cette fonction fait partie de l'offre Business."
+    ],
+    [
+      "L'interface est-elle disponible en arabe ?",
+      "L'interface peut être affichée en français, en anglais ou en arabe, selon le choix de chaque utilisateur. Les documents commerciaux suivent les usages français ; nous ne promettons pas de facture traduite."
+    ],
+    [
+      "Combien coûte Agent71 ?",
+      "@prices"
+    ]
+  ],
+  "related": [
+    "[Du devis à la facture, sans ressaisie](/devis-vers-facture)",
+    "[Suivi des encaissements clients](/suivi-encaissements-clients)",
+    "[Agent71 pour les cabinets comptables](/erp-cabinets-comptables)"
+  ],
+  "cta": "Nous partons d'un devis de prestation, puis nous suivons la facture et le règlement, pour voir où votre temps part aujourd'hui."
+}

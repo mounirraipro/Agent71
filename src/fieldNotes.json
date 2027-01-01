@@ -1,0 +1,631 @@
+{
+  "crm": {
+    "fr": [
+      "Créez une opportunité pour l’hôtel et indiquez le nombre de chambres à équiper.",
+      "Associez un commercial et une date de relance. Gardez la visite dans son agenda.",
+      "Quand le devis part, consignez le retour du décideur pour que l’équipe sache s’il faut réviser l’offre."
+    ],
+    "en": [
+      "Open an opportunity for the hotel and record how many rooms need furniture.",
+      "Assign a salesperson and a follow-up date. Put the site visit in their calendar.",
+      "After sending the quote, record the decision maker’s feedback so the team knows whether to revise it."
+    ],
+    "ar": [
+      "أنشئ فرصة للفندق وسجّل عدد الغرف المطلوب تجهيزها.",
+      "عيّن مسؤولاً تجارياً وحدّد تاريخ المتابعة وأضف الزيارة إلى جدول مواعيده.",
+      "دوّن ردّ صاحب القرار بعد إرسال العرض ليعرف الفريق إن كان يحتاج إلى تعديل."
+    ]
+  },
+  "quotes": {
+    "fr": [
+      "Séparez les douze chaises de la pose facultative. Vérifiez prix, remises et taxes par ligne.",
+      "Confirmez uniquement les lignes retenues et conservez le justificatif de commande.",
+      "À la deuxième livraison, repartez du reliquat de quatre et vérifiez les factures déjà émises."
+    ],
+    "en": [
+      "Separate the twelve chairs from optional installation. Check prices, discounts and tax by line.",
+      "Confirm the selected lines and keep the customer’s order evidence.",
+      "For the second delivery, start with the four outstanding chairs and check what you already invoiced."
+    ],
+    "ar": [
+      "افصل الكراسي الاثني عشر عن خدمة التركيب الاختيارية. راجع السعر والخصم والضريبة لكل سطر.",
+      "أكّد البنود المختارة واحتفظ بمستند الطلبية.",
+      "عند التسليم الثاني ابدأ بالكراسي الأربعة المتبقّية وتحقّق مما سبق فوترته."
+    ]
+  },
+  "history": {
+    "fr": [
+      "Retrouvez la dernière opération du partenaire et vérifiez sa date.",
+      "Reprenez la ligne utile. Comparez l’unité et le conditionnement avec la demande du jour.",
+      "Mettez à jour le prix négocié et relisez le total. Une ancienne remise peut avoir expiré."
+    ],
+    "en": [
+      "Find the partner’s previous transaction and check its date.",
+      "Reuse the relevant line. Compare the unit and pack size with today’s request.",
+      "Enter the newly agreed price and review the total. An earlier discount may have expired."
+    ],
+    "ar": [
+      "ابحث عن آخر معاملة للشريك وراجع تاريخها.",
+      "استعمل السطر المناسب وقارن الوحدة وحجم العبوة بالطلب الحالي.",
+      "أدخل السعر المتّفق عليه وراجع المجموع فقد يكون الخصم السابق منتهي الصلاحية."
+    ]
+  },
+  "subscriptions": {
+    "fr": [
+      "Définissez la prestation, le montant, la périodicité et la fin du contrat client.",
+      "À l’échéance, rapprochez la période proposée de la dernière facture émise.",
+      "Vérifiez une modification de tarif ou une interruption avant de facturer. Suivez ensuite le renouvellement."
+    ],
+    "en": [
+      "Set the service, amount, billing interval and end date of the customer contract.",
+      "At the next due date, compare the proposed period with the last invoice.",
+      "Review price changes and pauses in service before issuing the bill. Then follow up on renewal."
+    ],
+    "ar": [
+      "حدّد الخدمة والمبلغ ودورية الفوترة وتاريخ نهاية عقد العميل.",
+      "قارن الفترة المقترحة عند الاستحقاق بآخر فاتورة صادرة.",
+      "راجع تغيّر السعر أو توقّف الخدمة قبل الفوترة ثم تابع التجديد."
+    ]
+  },
+  "pos": {
+    "fr": [
+      "Ouvrez le ticket de la terrasse depuis le plan de salle. Ajoutez les articles à préparer.",
+      "Suivez les plats prêts et servis. En cas de changement de table, retrouvez le ticket associé.",
+      "Comparez le total des deux règlements au ticket. À la clôture, rapprochez uniquement les espèces du contenu du tiroir."
+    ],
+    "en": [
+      "Open the terrace table from the floor plan and enter the items to prepare.",
+      "Follow what is ready and served. If the guests move, locate the ticket at the new table.",
+      "Check both payments against the ticket total. At closing, compare only cash payments with the drawer."
+    ],
+    "ar": [
+      "افتح طاولة الشرفة من مخطّط القاعة وأضف الأصناف المطلوب تحضيرها.",
+      "تابع الأطباق الجاهزة والمقدّمة. إذا انتقل الضيوف ابحث عن التذكرة على الطاولة الجديدة.",
+      "طابق مجموع الدفعتين مع التذكرة. عند الإقفال قارن المبالغ النقدية فقط بمحتوى الصندوق."
+    ]
+  },
+  "clients": {
+    "fr": [
+      "Recherchez le nom et l’identifiant du client pour éviter de créer une seconde fiche.",
+      "Distinguez le siège de facturation du chantier de livraison et identifiez le contact sur place.",
+      "Vérifiez l’adresse sur le nouveau bon avant le départ du camion, surtout après un déménagement."
+    ],
+    "en": [
+      "Search by customer name and identifier to avoid a duplicate record.",
+      "Distinguish the billing office from the delivery site and find the contact at that location.",
+      "Check the address on the new delivery note before the truck leaves, especially after a move."
+    ],
+    "ar": [
+      "ابحث بالاسم والمعرّف لتفادي تكرار بطاقة العميل.",
+      "ميّز عنوان الفوترة عن موقع التسليم وحدّد جهة الاتصال في الموقع.",
+      "راجع عنوان سند التسليم الجديد قبل مغادرة الشاحنة خصوصاً إذا تغيّر الموقع."
+    ]
+  },
+  "products": {
+    "fr": [
+      "Créez une référence pour le thé. Choisissez l’unité de stock et le conditionnement de vente.",
+      "Pour une boîte de 20 sachets, testez une commande de deux boîtes et contrôlez l’équivalent de 40 sachets.",
+      "Comparez le prix unitaire et le prix de boîte avant de proposer une remise sur volume."
+    ],
+    "en": [
+      "Create a tea item with a stock unit and a sales pack size.",
+      "For a box of 20 tea bags, test an order for two boxes and check the equivalent of 40 bags.",
+      "Compare the single-unit and box prices before offering a volume discount."
+    ],
+    "ar": [
+      "أنشئ مرجع الشاي وحدّد وحدة المخزون وعبوة البيع.",
+      "إذا احتوت العلبة على 20 كيساً، جرّب طلب علبتين وتحقّق من أن الكمية تعادل 40 كيساً.",
+      "قارن ثمن الكيس بثمن العلبة قبل اقتراح خصم الكمية."
+    ]
+  },
+  "invoices": {
+    "fr": [
+      "Rattachez la chaise à la livraison concernée et notez son état au retour.",
+      "Vérifiez la facture d’origine. Un avoir de 450 DH réduit le solde si ce montant est retenu.",
+      "Si la facture était déjà réglée, traitez le remboursement ou l’affectation du crédit séparément."
+    ],
+    "en": [
+      "Trace the chair to the relevant delivery and record its condition on return.",
+      "Check the original invoice. An agreed MAD 450 credit reduces the balance by that amount.",
+      "If the invoice was already paid, handle the refund or credit allocation separately."
+    ],
+    "ar": [
+      "حدّد عملية التسليم وسجّل حالة الكرسي عند إرجاعه.",
+      "راجع الفاتورة الأصلية. إذا اعتُمد إشعار دائن بقيمة 450 درهماً ينخفض الرصيد بهذا المبلغ.",
+      "إذا سبق أداء الفاتورة عالج ردّ المبلغ أو تخصيص الرصيد الدائن بشكل مستقل."
+    ]
+  },
+  "purchasing": {
+    "fr": [
+      "Comparez le prix et le délai par article avant de confirmer les 50 cartons.",
+      "Conservez le bon pour les 30 cartons arrivés. Signalez les manquants ou les articles endommagés.",
+      "Si la facture porte sur 50, recherchez une autre réception ou demandez une correction avant de valider."
+    ],
+    "en": [
+      "Check the price and lead time per item before confirming all 50 boxes.",
+      "Keep the receipt for the 30 boxes that arrived. Flag shortages or damage.",
+      "If the bill covers 50, look for another receipt or request a correction before approval."
+    ],
+    "ar": [
+      "قارن السعر والأجل لكل صنف قبل تأكيد طلب 50 صندوقاً.",
+      "احتفظ بسند استلام 30 صندوقاً وسجّل النقص أو التلف.",
+      "إذا شملت الفاتورة 50 صندوقاً ابحث عن سند آخر أو اطلب تصحيحها قبل الاعتماد."
+    ]
+  },
+  "scanner": {
+    "fr": [
+      "Ouvrez le document original à côté de la lecture proposée. Contrôlez le fournisseur et la référence.",
+      "Corrigez la quantité dans la bonne colonne. Vérifiez l’unité, le prix et les taxes sur la ligne.",
+      "Comparez le total recalculé au PDF. Gardez le brouillon en attente si un chiffre reste illisible."
+    ],
+    "en": [
+      "Open the source document beside the proposed reading. Check the supplier and reference.",
+      "Correct the quantity in the right column. Review the unit, price and tax on that line.",
+      "Compare the recalculated total with the PDF. Keep the draft pending if a figure is unreadable."
+    ],
+    "ar": [
+      "افتح الأصل بجانب القراءة المقترحة وراجع المورّد والمرجع.",
+      "صحّح الكمية في العمود المناسب وراجع الوحدة والسعر والضريبة في السطر.",
+      "قارن المجموع بعد التصحيح بالملف الأصلي. اترك المسودة معلّقة إذا تعذّر قراءة رقم."
+    ]
+  },
+  "stock": {
+    "fr": [
+      "À Rabat, distinguez le stock physique des unités réservées ou en quarantaine.",
+      "Choisissez les lots disponibles et la destination exacte à Casablanca. Enregistrez le mouvement interne.",
+      "À l’arrivée, comparez les quantités par emplacement. Recherchez le mouvement avant de saisir un ajustement."
+    ],
+    "en": [
+      "In Rabat, separate stock on the shelf from units reserved or in quarantine.",
+      "Choose available lots and the exact destination in Casablanca. Record the internal transfer.",
+      "On arrival, compare quantities by location. Find the movement before making an adjustment."
+    ],
+    "ar": [
+      "في الرباط ميّز المخزون الفعلي عن الوحدات المحجوزة أو المعزولة.",
+      "اختر الدفعات المتاحة والموقع المحدّد في الدار البيضاء وسجّل التحويل الداخلي.",
+      "قارن الكميات حسب الموقع عند الوصول. راجع حركة المخزون قبل إجراء أي تسوية."
+    ]
+  },
+  "manufacturing": {
+    "fr": [
+      "Pour dix tables à quatre pieds, vérifiez les 40 pieds requis. Avec 36 disponibles, il en manque quatre.",
+      "Comparez les besoins à la date prévue et choisissez le poste selon la gamme avant de lancer l’ordre.",
+      "Déclarez la quantité produite. Séparez les pièces à reprendre de celles que le contrôle qualité libère."
+    ],
+    "en": [
+      "For ten four-legged tables, check for 40 legs. With 36 available, the workshop is four short.",
+      "Review requirements for the planned date and choose a workstation from the routing before release.",
+      "Report the output. Separate items needing rework from those cleared by quality control."
+    ],
+    "ar": [
+      "تحتاج عشر طاولات إلى 40 رجلاً. إذا توفّرت 36 ينقص الورشة أربع أرجل.",
+      "راجع الاحتياجات في الموعد المخطّط وحدّد محطة العمل حسب مسار التصنيع قبل الإطلاق.",
+      "سجّل الإنتاج وافصل القطع التي تحتاج إلى إعادة المعالجة عن القطع المقبولة بعد فحص الجودة."
+    ]
+  },
+  "delivery": {
+    "fr": [
+      "Vérifiez le chargement, le véhicule et les trois arrêts de la tournée.",
+      "À chaque arrêt, conservez la preuve et notez précisément les colis refusés et le motif.",
+      "Avant de clôturer la mission, rapprochez le chargement, les remises et ce que le chauffeur rapporte au dépôt."
+    ],
+    "en": [
+      "Check the load, vehicle and three stops before departure.",
+      "At each stop, keep delivery evidence and note the exact packages refused and the reason.",
+      "Before closing the job, compare the load with completed deliveries and what the driver brought back."
+    ],
+    "ar": [
+      "راجع الحمولة والمركبة والمحطات الثلاث قبل الانطلاق.",
+      "احتفظ بالإثبات في كل محطة وسجّل الطرود المرفوضة وسبب الرفض.",
+      "قبل إقفال المهمة طابق الحمولة مع ما تمّ تسليمه وما أعاده السائق إلى المخزن."
+    ]
+  },
+  "finance": {
+    "fr": [
+      "Repartez du solde d’ouverture. Pointez les encaissements effectifs et les décaissements engagés.",
+      "Repérez les factures dont la date de paiement a changé. Isolez les rentrées encore incertaines.",
+      "Pour expliquer le solde au comptable, ouvrez le règlement et son justificatif. Une prévision reste une hypothèse."
+    ],
+    "en": [
+      "Start with the opening balance. Identify actual receipts and committed outflows.",
+      "Find invoices with changed payment dates and isolate receipts that are still uncertain.",
+      "To explain the balance to the accountant, open the payment and its evidence. A forecast remains an assumption."
+    ],
+    "ar": [
+      "ابدأ بالرصيد الافتتاحي وحدّد المقبوضات الفعلية والمصاريف الملتزم بها.",
+      "ابحث عن الفواتير التي تغيّر موعد أدائها واعزل المبالغ غير المؤكّدة.",
+      "لتوضيح الرصيد للمحاسب افتح عملية الأداء وإثباتها. تظلّ التوقّعات فرضيات."
+    ]
+  },
+  "payments": {
+    "fr": [
+      "Identifiez la facture de 5 400 DH par le client, la référence et l’échéance.",
+      "Enregistrez le premier virement de 3 000 DH et vérifiez son affectation à la bonne pièce.",
+      "À réception des 2 400 DH restants, reprenez la même facture et contrôlez le solde avant de suspendre la relance."
+    ],
+    "en": [
+      "Find the MAD 5,400 invoice by customer, reference and due date.",
+      "Record the first MAD 3,000 transfer and check its allocation to the right invoice.",
+      "When the remaining MAD 2,400 arrives, open the same invoice and check the balance before stopping reminders."
+    ],
+    "ar": [
+      "حدّد فاتورة 5,400 درهم بالعميل والمرجع وتاريخ الاستحقاق.",
+      "سجّل التحويل الأوّل بقيمة 3,000 درهم وراجع تخصيصه للفاتورة الصحيحة.",
+      "عند تسلّم 2,400 درهم المتبقّية افتح الفاتورة نفسها وراجع الرصيد قبل إيقاف التذكير."
+    ]
+  },
+  "reports": {
+    "fr": [
+      "Comparez deux périodes de même durée en conservant les mêmes filtres.",
+      "Isolez une famille d’articles. Recherchez les remises et les variations de coût derrière le chiffre d’affaires.",
+      "Ouvrez une ligne de vente et sa pièce pour vérifier si la baisse vient du prix, du volume ou du coût."
+    ],
+    "en": [
+      "Compare equal periods using the same filters.",
+      "Isolate one item family. Look for discounts and cost changes behind the sales total.",
+      "Open a sales line and its source document to check whether price, volume or costs explain the decline."
+    ],
+    "ar": [
+      "قارن فترتين متساويتين باستعمال المرشّحات نفسها.",
+      "اعزل فئة من الأصناف وراجع الخصومات وتغيّرات التكلفة وراء رقم المعاملات.",
+      "افتح سطر بيع ومستنده لمعرفة أثر السعر أو الكمية أو التكلفة في الانخفاض."
+    ]
+  },
+  "bank": {
+    "fr": [
+      "Choisissez le compte et la période du relevé à contrôler.",
+      "Si deux clients ont versé le même montant, comparez les références et les dates avant de rapprocher.",
+      "Gardez les lignes sans preuve en attente. Vérifiez le solde du relevé après les rapprochements confirmés."
+    ],
+    "en": [
+      "Select the bank account and statement period.",
+      "If two customers paid the same amount, check references and dates before matching.",
+      "Keep unsupported lines open. Check the statement balance after confirming the matches."
+    ],
+    "ar": [
+      "اختر الحساب البنكي وفترة الكشف.",
+      "إذا دفع عميلان المبلغ نفسه قارن المراجع والتواريخ قبل المطابقة.",
+      "اترك السطور من دون إثبات معلّقة وراجع رصيد الكشف بعد تأكيد المطابقات."
+    ]
+  },
+  "books": {
+    "fr": [
+      "Partez du journal et de la période concernés. Ouvrez la pièce attachée à l’écriture.",
+      "Vérifiez les comptes, les montants au débit et au crédit, puis soumettez le brouillon à la personne habilitée.",
+      "Après validation, retrouvez le mouvement dans le grand livre et comparez le solde à la balance."
+    ],
+    "en": [
+      "Start with the correct journal and period. Open the evidence attached to the entry.",
+      "Check the accounts, debits and credits. Pass the draft to an authorised reviewer.",
+      "After posting, find the movement in the general ledger and compare the balance with the trial balance."
+    ],
+    "ar": [
+      "حدّد اليومية والفترة وافتح المستند المرتبط بالقيد.",
+      "راجع الحسابات والمبالغ المدينة والدائنة واعرض المسودة على المراجع المخوّل.",
+      "بعد الترحيل ابحث عن الحركة في دفتر الأستاذ وقارن الرصيد بميزان المراجعة."
+    ]
+  },
+  "assets": {
+    "fr": [
+      "Associez la machine à la pièce d’acquisition comptabilisée et vérifiez sa date de mise en service.",
+      "Avec le comptable, relisez le plan d’amortissement et la dotation proposée pour la période.",
+      "À la clôture, comparez la valeur d’origine, les amortissements cumulés et la valeur nette du registre."
+    ],
+    "en": [
+      "Link the machine to the posted purchase record and check when it entered service.",
+      "Review the depreciation schedule and proposed period charge with the accountant.",
+      "At year-end, compare original cost, accumulated depreciation and the register’s net value."
+    ],
+    "ar": [
+      "اربط الآلة بمستند الشراء المرحّل وراجع تاريخ بدء الاستعمال.",
+      "راجع جدول الإهلاك وقسط الفترة المقترح مع المحاسب.",
+      "عند الإقفال قارن تكلفة الاقتناء والإهلاك المتراكم والقيمة الصافية في السجل."
+    ]
+  },
+  "tax": {
+    "fr": [
+      "Sélectionnez la période avec votre comptable et réunissez factures, règlements et justificatifs.",
+      "Contrôlez les anomalies et les montants proposés ligne par ligne, notamment les règlements partiels.",
+      "Conservez séparément la version revue et le récépissé du dépôt effectué sur le canal officiel."
+    ],
+    "en": [
+      "Choose the period with your accountant and gather invoices, payments and supporting documents.",
+      "Check exceptions and proposed amounts line by line, including any partial payments.",
+      "Keep the reviewed version and the receipt from the external filing channel as separate records."
+    ],
+    "ar": [
+      "حدّد الفترة مع المحاسب واجمع الفواتير والدفعات والإثباتات.",
+      "راجع الفروق والمبالغ المقترحة سطراً بسطر بما فيها الدفعات الجزئية.",
+      "احتفظ بالنسخة المراجعة ووصل الإيداع عبر القناة الرسمية كلا على حدة."
+    ]
+  },
+  "hr": {
+    "fr": [
+      "Rapprochez les trois jours demandés du planning et de la décision sur le congé.",
+      "Vérifiez les pointages, les éléments de paie et les frais avec la personne chargée de la paie.",
+      "Contrôlez le bulletin puis suivez le salaire à régler. Un bulletin établi ne prouve pas le virement."
+    ],
+    "en": [
+      "Check the three requested days against the schedule and leave decision.",
+      "Review time records, pay components and expenses with the payroll lead.",
+      "Check the payslip and track the amount to pay. A prepared payslip does not prove a transfer."
+    ],
+    "ar": [
+      "طابق الأيام الثلاثة المطلوبة مع الجدول وقرار الإجازة.",
+      "راجع الحضور وعناصر الأجر والمصاريف مع مسؤول الأجور.",
+      "راجع قسيمة الأجر وتابع المبلغ المستحقّ. إعداد القسيمة لا يثبت التحويل."
+    ]
+  },
+  "planning": {
+    "fr": [
+      "Reprenez la semaine précédente comme base et ajustez l’ouverture du samedi.",
+      "Vérifiez les congés validés et l’heure d’arrivée du responsable des clés.",
+      "Publiez la semaine révisée. Contrôlez avec un membre de l’équipe les horaires effectivement visibles."
+    ],
+    "en": [
+      "Start with last week’s shifts and adjust Saturday opening.",
+      "Check approved leave and the arrival time of the person holding the keys.",
+      "Publish the new week. Check the visible schedule with a team member."
+    ],
+    "ar": [
+      "ابدأ بمناوبات الأسبوع السابق وعدّل موعد فتح المتجر يوم السبت.",
+      "راجع الإجازات المعتمدة ووقت حضور الشخص الذي يحمل المفاتيح.",
+      "انشر الأسبوع المعدّل وتأكّد مع أحد أعضاء الفريق من المواعيد الظاهرة له."
+    ]
+  },
+  "appointments": {
+    "fr": [
+      "Associez la visite au bon prospect et au commercial chargé du dossier.",
+      "Réservez le créneau du mardi en tenant compte de la durée de la prestation et du lieu.",
+      "Après la visite, indiquez si elle a eu lieu et programmez la relance ou un nouveau rendez-vous."
+    ],
+    "en": [
+      "Link the visit to the prospect and the salesperson handling the opportunity.",
+      "Reserve the Tuesday slot, allowing for the service duration and location.",
+      "Record whether the visit took place. Schedule a follow-up or a replacement appointment."
+    ],
+    "ar": [
+      "اربط الزيارة بالعميل المحتمل والمسؤول التجاري عن الملف.",
+      "احجز موعد الثلاثاء مع مراعاة مدة الخدمة وموقعها.",
+      "سجّل ما إذا تمّت الزيارة وحدّد متابعة أو موعداً بديلاً."
+    ]
+  },
+  "exchanges": {
+    "fr": [
+      "Vérifiez la relation et ouvrez la copie du devis transmise au partenaire.",
+      "Gardez la demande de date dans le fil concerné. Envoyez une nouvelle version après accord sur le délai.",
+      "Vérifiez quelle version a été acceptée avant de préparer une commande, selon les autorisations des deux entreprises."
+    ],
+    "en": [
+      "Check the partner connection and open the copy sent to the recipient.",
+      "Keep the date request in the relevant thread. Send a revision once the new timing is agreed.",
+      "Check the accepted version before preparing an order under both companies’ permissions."
+    ],
+    "ar": [
+      "تحقّق من الربط وافتح نسخة العرض التي تلقّاها الشريك.",
+      "احتفظ بطلب التاريخ في المحادثة المناسبة وأرسل نسخة جديدة بعد الاتفاق على الأجل.",
+      "تحقّق من النسخة المقبولة قبل إعداد الطلبية حسب صلاحيات الشركتين."
+    ]
+  },
+  "calls": {
+    "fr": [
+      "Choisissez une conversation autorisée et vérifiez les participants avant l’appel.",
+      "Prévisualisez les pages à montrer. Si une autre personne rejoint l’appel, revérifiez les destinataires.",
+      "Arrêtez la présentation et relisez vos notes avant de partager un compte rendu ou une tâche."
+    ],
+    "en": [
+      "Choose an authorised thread and check participants before calling.",
+      "Preview the pages you intend to show. Check the audience again when someone joins.",
+      "End the presentation and review your notes before sharing a summary or task."
+    ],
+    "ar": [
+      "اختر محادثة مأذوناً بها وراجع المشاركين قبل الاتصال.",
+      "عاين الصفحات المراد عرضها وأعد التحقّق من الحضور عند انضمام شخص آخر.",
+      "أوقف العرض وراجع ملاحظاتك قبل مشاركة ملخّص أو مهمة."
+    ]
+  },
+  "mandate": {
+    "fr": [
+      "Définissez avec le nouveau cabinet les dossiers, les droits et la date de début.",
+      "Vérifiez les personnes affectées et les demandes de pièces encore ouvertes chez l’ancien cabinet.",
+      "À la transition, retirez les accès arrivés à terme et confirmez le périmètre actif avec le nouveau cabinet."
+    ],
+    "en": [
+      "Agree on files, permissions and a start date with the new practice.",
+      "Check assigned staff and outstanding document requests at the previous practice.",
+      "At handover, remove expired access and check the active scope with the new accountant."
+    ],
+    "ar": [
+      "اتفق مع المكتب الجديد على الملفات والصلاحيات وتاريخ البدء.",
+      "راجع الأشخاص المكلّفين وطلبات المستندات العالقة لدى المكتب السابق.",
+      "عند الانتقال اسحب الصلاحيات المنتهية وأكّد نطاق التفويض مع المكتب الجديد."
+    ]
+  },
+  "pulse": {
+    "fr": [
+      "Ouvrez les priorités du jour et sélectionnez une échéance dépassée.",
+      "Vérifiez le solde sur la facture puis comparez le stock bas aux commandes à livrer aujourd’hui.",
+      "Décidez qui relance le client et qui prépare le réassort. Vérifiez les données avant de vous appuyer sur la synthèse reçue."
+    ],
+    "en": [
+      "Open today’s priorities and select an overdue item.",
+      "Check the invoice balance, then compare low stock with orders due for dispatch today.",
+      "Assign the collection call and stock review to the right colleagues. Check the underlying records against the digest."
+    ],
+    "ar": [
+      "افتح أولويات اليوم واختر استحقاقاً متأخّراً.",
+      "راجع رصيد الفاتورة ثم قارن انخفاض المخزون بطلبيات اليوم.",
+      "حدّد من سيتابع التحصيل ومن سيراجع التزويد وقارن البيانات الأصلية بالملخّص."
+    ]
+  },
+  "activity": {
+    "fr": [
+      "Distinguez les informations reçues des tâches qui attendent une décision.",
+      "Ouvrez le document lié et vérifiez que la bonne version vous est soumise.",
+      "Approuvez ou demandez une correction selon vos droits. Lire la notification ne suffit pas à traiter la demande."
+    ],
+    "en": [
+      "Separate incoming updates from tasks awaiting a decision.",
+      "Open the source document and check the version submitted for review.",
+      "Approve or request a correction where permitted. Reading the notification leaves the decision outstanding."
+    ],
+    "ar": [
+      "ميّز الإشعارات الواردة عن المهام التي تنتظر قراراً.",
+      "افتح المستند المرتبط وتحقّق من النسخة المعروضة للمراجعة.",
+      "وافق أو اطلب تصحيحاً حسب صلاحياتك. قراءة الإشعار وحدها لا تحسم القرار."
+    ]
+  },
+  "personal": {
+    "fr": [
+      "Ajoutez une tâche personnelle dans Ma journée avec sa date de rappel.",
+      "Activez les catégories voulues et autorisez les notifications dans le navigateur compatible.",
+      "Contrôlez la tâche dans Agent71 si aucune alerte n’arrive. La réception dépend aussi de l’appareil et du système."
+    ],
+    "en": [
+      "Add a personal task to My Day and choose a reminder date.",
+      "Opt in to the categories you want and allow notifications in a supported browser.",
+      "Check the task inside Agent71 if no alert arrives. Delivery also depends on device and system settings."
+    ],
+    "ar": [
+      "أضف مهمة شخصية إلى «يومي» وحدّد موعد التذكير.",
+      "فعّل الفئات المناسبة واسمح بالإشعارات في متصفّح متوافق.",
+      "راجع المهمة داخل Agent71 إذا لم يصلك تنبيه. يتأثّر وصوله بإعدادات الجهاز والنظام."
+    ]
+  },
+  "orbite": {
+    "fr": [
+      "Choisissez un parcours proposé dans l’espace actif, par exemple la préparation d’un devis.",
+      "Suivez le repère jusqu’au champ concerné puis revenez à la pièce pour vérifier la donnée.",
+      "Confirmez vous-même l’action. Les parcours proposés en aperçu dépendent de l’écran et des droits actifs."
+    ],
+    "en": [
+      "Choose a guide available in the active workspace, such as preparing a quote.",
+      "Follow the prompt to the field, then return to the record to verify its value.",
+      "Confirm the action yourself. Preview routes depend on the screen and your current permissions."
+    ],
+    "ar": [
+      "اختر مساراً متاحاً في مساحة العمل مثل إعداد عرض سعر.",
+      "اتبع الإشارة إلى الحقل ثم ارجع إلى المستند لمراجعة القيمة.",
+      "أكّد الإجراء بنفسك. تتوقّف مسارات المعاينة على الشاشة والصلاحيات المفعّلة."
+    ]
+  },
+  "approvals": {
+    "fr": [
+      "Sur un dossier Apex éligible, précisez le type de pièce, la base du montant et le responsable.",
+      "Testez 599 puis 600 DH TTC avant d’activer le circuit. Ici, l’accord de la direction est requis dès 600 DH.",
+      "Pour 750 DH, vérifiez la tâche reçue et l’historique de la décision. Après correction, contrôlez la version soumise."
+    ],
+    "en": [
+      "In an eligible Apex workspace, define the document type, amount basis and reviewer.",
+      "Test MAD 599 and MAD 600 including VAT before activating the rule. In this example, management approval starts at MAD 600.",
+      "For MAD 750, check the task and decision history. After a correction, verify which version was resubmitted."
+    ],
+    "ar": [
+      "في مساحة Apex مؤهّلة حدّد نوع المستند وأساس المبلغ والمسؤول.",
+      "جرّب 599 ثم 600 درهم مع الضريبة قبل التفعيل. في هذا المثال تلزم موافقة الإدارة ابتداءً من 600 درهم.",
+      "عند 750 درهماً راجع المهمة وسجلّ القرار وتحقّق من النسخة المعاد تقديمها بعد التصحيح."
+    ]
+  },
+  "intelligence": {
+    "fr": [
+      "Fixez la période et les articles concernés. Vérifiez quelles sources votre profil peut consulter.",
+      "Comparez une ligne de vente à son coût et testez une remise dans une simulation disponible.",
+      "Relisez les pièces avant toute action. Un assistant externe nécessite une connexion autorisée et des droits adaptés."
+    ],
+    "en": [
+      "Set the period and item scope. Check which sources your profile can access.",
+      "Compare a sales line with its cost and try a discount in an available simulation.",
+      "Review the records before taking action. An external assistant requires an authorised connection and suitable permissions."
+    ],
+    "ar": [
+      "حدّد الفترة والأصناف وراجع المصادر المتاحة لحسابك.",
+      "قارن سطر البيع بتكلفته وجرّب خصماً ضمن محاكاة متاحة.",
+      "راجع المستندات قبل اتّخاذ إجراء. يتطلّب المساعد الخارجي ربطاً مأذوناً به وصلاحيات مناسبة."
+    ]
+  },
+  "documents": {
+    "fr": [
+      "Choisissez le modèle du devis et positionnez la référence à côté des coordonnées de l’entreprise.",
+      "Essayez une pièce d’une page puis une autre avec assez de lignes pour changer de page.",
+      "Vérifiez les en-têtes, les totaux et le pied de page dans le PDF avant de le remettre au client."
+    ],
+    "en": [
+      "Select the quote template and place the reference beside the company details.",
+      "Preview a one-page quote and then one long enough to cross a page break.",
+      "Inspect headings, totals and footer in the PDF before sharing it with the customer."
+    ],
+    "ar": [
+      "اختر نموذج العرض وضع المرجع بجانب بيانات الشركة.",
+      "عاين عرضاً من صفحة واحدة وآخر يمتدّ إلى عدّة صفحات.",
+      "راجع العناوين والمجاميع والتذييل في ملف PDF قبل تسليمه للعميل."
+    ]
+  },
+  "data": {
+    "fr": [
+      "Travaillez sur une copie et choisissez une date de reprise. Repérez doublons et références manquantes.",
+      "Testez quelques lignes, contrôlez les unités et les prix puis corrigez les correspondances proposées.",
+      "Comparez le nombre d’articles et les soldes au fichier source. Vérifiez les possibilités de restauration avant l’import complet."
+    ],
+    "en": [
+      "Use a copy and choose a cutover date. Identify duplicates and missing references.",
+      "Test a few rows, check units and prices and correct the suggested mappings.",
+      "Compare item counts and balances with the source. Check recovery options before the full import."
+    ],
+    "ar": [
+      "استعمل نسخة وحدّد تاريخ الانتقال وابحث عن التكرار والمراجع الناقصة.",
+      "جرّب بضعة أسطر وراجع الوحدات والأسعار وصحّح المطابقات المقترحة.",
+      "قارن عدد الأصناف والأرصدة بالمصدر وتحقّق من خيارات الاستعادة قبل الاستيراد الكامل."
+    ]
+  },
+  "roles": {
+    "fr": [
+      "Sélectionnez la société et le service avant d’inviter un collègue.",
+      "Vérifiez séparément qui reçoit les demandes et qui peut les valider. Contrôlez les exceptions individuelles.",
+      "Lors d’un départ, réaffectez les tâches en cours puis révisez les accès dans chacune des entreprises."
+    ],
+    "en": [
+      "Select the company and department before inviting a colleague.",
+      "Check who receives requests and who can approve them. Inspect individual exceptions.",
+      "When someone leaves, reassign open tasks and review access in each company."
+    ],
+    "ar": [
+      "اختر الشركة والقسم قبل دعوة زميل.",
+      "تحقّق ممن يتلقّى الطلبات ومن يحقّ له اعتمادها وراجع الاستثناءات الفردية.",
+      "عند مغادرة موظف أعد إسناد المهام المفتوحة وراجع الصلاحيات في كل شركة."
+    ]
+  },
+  "support": {
+    "fr": [
+      "Précisez l’écran, l’étape et le résultat attendu. Masquez toute donnée confidentielle sur la capture.",
+      "Suivez les questions dans le même ticket. Vérifiez la portée et la durée de tout accès temporaire proposé.",
+      "Reproduisez l’opération après la réponse et indiquez si le problème persiste. Gardez la référence du ticket."
+    ],
+    "en": [
+      "Describe the screen, the step and the expected result. Hide confidential details in screenshots.",
+      "Follow replies on the same ticket. Check the scope and duration of any proposed temporary access.",
+      "Try the operation again after the reply and report any remaining issue. Keep the ticket reference."
+    ],
+    "ar": [
+      "اذكر الشاشة والخطوة والنتيجة المنتظرة وأخفِ المعلومات السرّية في الصورة.",
+      "تابع الردود في الطلب نفسه وراجع نطاق أي وصول مؤقّت ومدّته.",
+      "أعد تجربة العملية بعد الرد وأبلغ عن أي مشكلة متبقّية واحتفظ بمرجع الطلب."
+    ]
+  },
+  "referrals": {
+    "fr": [
+      "Avant l’inscription, récupérez votre lien personnel ou le code QR et partagez-le avec le contact intéressé.",
+      "Vérifiez l’attribution dans Parrainage. Une invitation à la bêta seule ne garantit pas cette attribution.",
+      "Suivez le statut du dossier. Une éventuelle commission dépend des conditions du programme et de la vérification du paiement éligible."
+    ],
+    "en": [
+      "Before registration, find your personal link or QR code and share it with the interested contact.",
+      "Check attribution in Referrals. A beta invitation alone does not guarantee attribution.",
+      "Follow the status in your account. Any commission depends on programme terms and verification of an eligible payment."
+    ],
+    "ar": [
+      "قبل التسجيل استخرج رابطك أو رمز الاستجابة السريعة وشاركه مع الشخص المهتم.",
+      "راجع إسناد الإحالة في حسابك. الدعوة إلى التجربة وحدها لا تضمن الإسناد.",
+      "تابع حالة الملف. تخضع أي عمولة لشروط البرنامج والتحقّق من الدفعة المؤهّلة."
+    ]
+  }
+}

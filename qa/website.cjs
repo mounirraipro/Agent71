@@ -1,7 +1,7 @@
 const { chromium } = require('playwright')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
-const url = 'http://127.0.0.1:5174'
+const url = 'http://127.0.0.1:4173'
 const phase = process.argv[2] === 'before' ? 'before' : 'after'
 const dir = 'qa/evidence'
 fs.mkdirSync(dir, { recursive:true })
@@ -22,6 +22,7 @@ async function run() {
     const goto = async path => {
       await page.goto(url+path)
       await page.locator('h1').waitFor()
+      await page.waitForFunction(()=>document.documentElement.lang===(localStorage.getItem('agent71-language')||'fr'))
       await page.evaluate(()=>document.fonts.ready)
     }
     const shot = async label => page.screenshot({path:dir+'/'+phase+'-'+label+'.jpg', quality:92, animations:'disabled'})
@@ -30,7 +31,7 @@ async function run() {
       await page.setViewportSize(size)
       await goto('/')
       await shot(name)
-      await goto('/simulation.html')
+      await goto('/simulation')
       await shot('sale-'+name)
     }
     if (phase==='after') await require('./flows.cjs')({goto,shot,page,sizes,assert,dir,url})

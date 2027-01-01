@@ -7,27 +7,38 @@ export const groups = {
   workspace: ['pulse','activity','personal','orbite','approvals','intelligence','documents','data','roles','support','referrals'],
 }
 export const teamIds = ['commercial','operations','finance','people']
-export const teamPath = key => '/teams/'+key+'.html'
-export const featurePath = key => key==='network' ? '/network.html' : '/features/'+key+'.html'
-export const areaPath = key => '/areas/'+key+'.html'
+export const teamPath = key => '/teams/'+key
+export const featurePath = key => key==='network' ? '/network' : '/features/'+key
+export const areaPath = key => '/areas/'+key
+export const guidePaths = [
+  "/livraison-partielle-reste-a-livrer",
+  "/suivi-encaissements-clients",
+  "/ecart-de-caisse",
+  "/devis-vers-facture",
+  "/erp-distributeurs-maroc",
+  "/erp-prestataires-services",
+  "/erp-cabinets-comptables",
+  "/erp-commerce-restaurant"
+]
 export const pages = {
-  '/features.html':{kind:'catalog'},
-  '/simulation.html':{kind:'simulation'},
-  '/faq.html':{kind:'faq'},
+  '/':{kind:'home'},
+  '/contact':{kind:'contact'},
+  '/network':{kind:'network'},
+  '/solutions':{kind:'solutions'},
+  '/terms':{kind:'terms'},
+  '/privacy':{kind:'privacy'},
+  '/pricing':{kind:'pricing'},
+  '/einvoicing':{kind:'einvoicing'},
+  '/start':{kind:'overview'},
+  '/features':{kind:'catalog'},
+  '/simulation':{kind:'simulation'},
+  '/faq':{kind:'faq'},
+  '/cabinets':{kind:'cabinets'},
+  '/migration':{kind:'migration'},
 }
+guidePaths.forEach((path,index)=>{ pages[path]={kind:'guide',index} })
 for (const [area,items] of Object.entries(groups)) {
   pages[areaPath(area)]={kind:'area',area}
   for(const id of items) if(id!=='network') pages[featurePath(id)]={kind:'feature',area,id}
 }
 teamIds.forEach((id,index)=>{ pages[teamPath(id)]={kind:'team',id,index} })
-
-export function pageMeta(route,t) {
-  switch(route?.kind) {
-    case 'team':return [t.teams[route.index],t.scenarios[route.index]]
-    case 'feature':return t.catalog[route.id].slice(0,2)
-    case 'area':return [t.families[route.area],t.featureTeaser[route.area]]
-    case 'catalog':return [t.catalogLink,t.catalogNote]
-    case 'simulation':return [t.tryTitle+' '+t.tryAccent,t.scopeDesc]
-    case 'faq':return [t.faq,t.answers[0][1]]
-  }
-}

@@ -25,7 +25,7 @@ export default function Dashboard({view,show}) {
         </aside>
         <div className="desk-content">
           <div className="desk-title"><h2>{t.shots[view][0]}</h2>
-            <a href="/features.html"><LayoutGrid size={15}/>{t.modules}</a>
+            <a href="/features"><LayoutGrid size={15}/>{t.modules}</a>
           </div>
           <ProductCapture view={view} priority/>
         </div>

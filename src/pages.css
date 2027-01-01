@@ -29,7 +29,6 @@ h1+p { margin-block:22px 28px; max-width:580px; text-wrap:pretty }
 :is(.triptych,.guide-prep,.pricing-brief) h3 { margin:36px 0 12px; font-size:24px }
 .triptych svg,.guide-prep svg { width:34px; height:34px; stroke-width:1.6 }
 .pricing-brief li:before { counter-increment:step; content:counter(step,decimal-leading-zero); font-size:36px; font-weight:620; letter-spacing:-.055em }
-.pricing-mail-note { display:block; width:fit-content; margin:24px 0; font-size:15px; font-weight:600 }
 .catalog-section { padding-block:76px }
 .chapter-head { display:flex; align-items:center; justify-content:space-between; gap:24px }
 .chapter-head p { max-width:610px; font-size:15px }
@@ -54,15 +53,7 @@ h1+p { margin-block:22px 28px; max-width:580px; text-wrap:pretty }
 .identity[hidden] { display:none }
 .quote-builder { display:flex; align-items:center; gap:38px; justify-content:space-between; padding:clamp(28px,4vw,56px); background:var(--pale); border-radius:15px; margin-top:60px }
 .quote-builder h2 { font-size:clamp(28px,3vw,42px) }
-.plan-capacity { padding-top:68px }
-.plan-capacity p { max-width:740px; margin:18px 0 32px }
-.plan-capacity dl { display:grid; grid-template-columns:repeat(5,1fr); border-block:1px solid #e4e3e9 }
-.plan-capacity dl>div { display:grid; gap:10px; padding:24px 10px }
-.plan-capacity dt { font-size:15px; font-weight:580; color:#62616f }
-.plan-capacity dd { margin:0; font-weight:640; font-size:clamp(20px,2vw,28px); letter-spacing:-.035em }
 @media(max-width:720px){
- .plan-capacity dl { grid-template-columns:100% }
- .plan-capacity dl>div { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #e4e3e9; padding:14px 0 }
 }
 .quote-builder p { margin-top:16px; max-width:440px; font-size:16px }
 .quote-builder form { display:grid; grid-template-columns:1fr 1fr; gap:18px; flex:1 0 38%; max-width:460px }
@@ -130,23 +121,17 @@ h1+p { margin-block:22px 28px; max-width:580px; text-wrap:pretty }
   .catalog-content summary span { max-width:60% }
 }
 /* Dedicated artwork for each page, aligned to the reading measure. */
-:is(.pricing-cover,.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead) {
+:is(.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead) {
   display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,1fr); align-items:center; gap:6%; padding-block:clamp(38px,5vw,80px); border-bottom:1px solid var(--line)
 }
-:is(.pricing-cover,.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead) h1 { font-size:clamp(42px,5vw,74px); overflow-wrap:anywhere }
-:is(.pricing-cover,.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead)>img,.solution-detail .scene { display:block; width:100%; animation:page-art .8s cubic-bezier(.25,.75,.2,1) }
+:is(.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead) h1 { font-size:clamp(42px,5vw,74px); overflow-wrap:anywhere }
+:is(.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead)>img,.solution-detail .scene { display:block; width:100%; animation:page-art .8s cubic-bezier(.25,.75,.2,1) }
 .catalog-cover>img,.legal-hero>img { border-radius:16px; aspect-ratio:1.15; object-fit:cover }
 .legal-hero>img { order:1; aspect-ratio:1.35 }
 .legal-hero-icon { display:inline-block; margin-bottom:20px; color:var(--purple) }
 .legal-hero small { font-weight:600 }
 .contact-art { width:min(74%,340px); margin-top:30px; animation:page-art .8s ease }
 @keyframes page-art { from { opacity:0; transform:translateY(18px) scale(.97) } }
-.plan-capacity dd { font-variant-numeric:tabular-nums }
-.plan-capacity dl>div { border-top:3px solid #20a069 }
-.plan-capacity dl>div:nth-child(2) { border-color:#e4a142 }
-.plan-capacity dl>div:nth-child(3) { border-color:#0466f0 }
-.plan-capacity dl>div:nth-child(4) { border-color:#8645ed }
-.plan-capacity dl>div:last-child { border-color:#141518 }
 .guide-prep { display:grid; grid-template-columns:1.14fr 1fr; gap:32px 7%; align-items:center; padding-bottom:14px }
 .guide-prep header { grid-column:1/-1 }
 .guide-prep>div { display:grid; grid-template-columns:100%; margin:0; gap:10px }
@@ -158,8 +143,8 @@ h1+p { margin-block:22px 28px; max-width:580px; text-wrap:pretty }
 .einvoice-agent img { width:100%; aspect-ratio:1.2; object-fit:cover; border-radius:14px }
 .partner-story { border-top:0 }
 @media(max-width:920px) {
-  :is(.pricing-cover,.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead),.guide-prep,.einvoice-agent { grid-template-columns:100%; gap:30px }
-  :is(.pricing-cover,.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead)>img,.solution-detail .scene { width:min(88%,410px); margin:auto }
+  :is(.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead),.guide-prep,.einvoice-agent { grid-template-columns:100%; gap:30px }
+  :is(.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead)>img,.solution-detail .scene { width:min(88%,410px); margin:auto }
   .catalog-cover>img,.legal-hero>img { width:100%; max-width:560px; aspect-ratio:1.7 }
   .contact-layout>div { position:relative; isolation:isolate }
   .contact-art { position:absolute; inset-inline-end:0; top:0; width:clamp(76px,20vw,156px); margin:0; z-index:-1 }
@@ -168,7 +153,7 @@ h1+p { margin-block:22px 28px; max-width:580px; text-wrap:pretty }
   .einvoice-agent img { aspect-ratio:1.9 }
 }
 @media(max-width:560px) {
-  :is(.pricing-cover,.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead) h1 { font-size:clamp(32px,9.5vw,48px) }
+  :is(.catalog-cover,.legal-hero,.einvoice-page-hero,.partner-lead) h1 { font-size:clamp(32px,9.5vw,48px) }
   .quote-actions { gap:18px }
   .export-sample { padding:20px }
   .guide-prep article { gap:6px 10px; padding:18px }

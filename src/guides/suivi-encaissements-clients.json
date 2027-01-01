@@ -1,0 +1,99 @@
+{
+  "title": "Suivi des encaissements clients : qui vous doit ? | Agent71",
+  "description": "Quel client vous doit encore de l'argent ? Suivez factures, règlements partiels, échéances et soldes restants dans Agent71, ERP en ligne pour le Maroc.",
+  "heading": "Quel client vous doit encore de l'argent ?",
+  "intro": "Une facture émise n'est pas une facture payée. Agent71, un ERP en ligne pour les entreprises marocaines, relie chaque facture aux règlements reçus, aux avoirs et au solde restant dû, pour que vous sachiez qui relancer et sur quelle base.",
+  "sections": [
+    [
+      "« Qui me doit de l'argent ? », une question simple, une réponse dispersée",
+      [
+        "Dans beaucoup d'entreprises, la réponse se trouve à plusieurs endroits : un fichier de factures, un relevé bancaire, des chèques dans un tiroir, et la mémoire de la personne qui a parlé au client la semaine dernière. Un virement arrive sans numéro de facture. Un client paie en deux fois. Un autre a reçu un avoir. À la fin du mois, on ne sait plus très bien qui doit quoi.",
+        "Le total facturé, la dette restante et l'argent réellement reçu racontent trois histoires différentes. Les confondre, c'est relancer un client qui a déjà payé, ou oublier celui qui ne l'a pas fait."
+      ]
+    ],
+    [
+      "Une facture, deux virements",
+      [
+        "Prenons un exemple fictif. Un hôtel commande 240 croissants à 8 MAD l'unité, TVA comprise dans cet exemple. La boulangerie facture 1 920 MAD. L'hôtel paie en deux virements égaux.",
+        "| Étape | Montant | Solde restant |\n|---|---|---|\n| Facture émise | 1 920 MAD | 1 920 MAD |\n| Premier virement affecté | 960 MAD | 960 MAD |\n| Second virement affecté | 960 MAD | 0 MAD |",
+        "Après le premier virement, l'hôtel doit encore 960 MAD. Le second règlement est affecté au solde restant. Un même paiement peut aussi couvrir plusieurs factures éligibles, et un montant non affecté reste visible pour être traité."
+      ]
+    ],
+    [
+      "Revenir à l'exemple des douze chaises",
+      [
+        "Un lieu de réception commande douze chaises pour 5 400 MAD TTC. Après les deux livraisons, la facture est émise, puis le client règle 3 000 MAD. Le solde restant est de 2 400 MAD. Les quatre chaises qui restaient à livrer et les 2 400 MAD encore dus décrivent deux moments différents : la livraison peut être terminée alors que le paiement ne l'est pas."
+      ]
+    ],
+    [
+      "Choisir le prochain appel de relance",
+      [
+        "Un solde en retard doit mener à une conversation utile. Avant d'appeler un client, il vaut mieux vérifier :",
+        "- les montants échus et en retard, et la personne chargée du suivi ;\n- les affectations, acomptes, avoirs ou promesses de paiement déjà enregistrés ;\n- la facture elle-même, pour parler d'une référence précise.",
+        "Une relance enregistrée et un règlement réellement reçu sont deux événements différents. Et si le client a déposé une preuve de paiement, celle-ci demande une vérification séparée."
+      ]
+    ],
+    [
+      "Chèques, effets et relevé bancaire",
+      [
+        "- **Chèques et effets.** Ils peuvent être remis, encaissés en partie ou retournés. Agent71 distingue les montants détenus, les montants présentés et l'argent réellement encaissé.\n- **Rapprochement bancaire.** L’import de relevés en MAD est disponible en bêta fermée. Les mouvements enregistrés peuvent être comparés à l'activité bancaire importée depuis un relevé (offre Business). Une facture à solde nul et un relevé rapproché sont deux contrôles différents. L'import d'un relevé ne signifie pas une connexion bancaire directe en temps réel.\n- **Balance âgée.** En comptabilité, la balance âgée répartit les montants selon leur ancienneté, pour voir ce qui attend depuis longtemps."
+      ]
+    ],
+    [
+      "Ventes facturées et argent encaissé",
+      [
+        "Quand vous demandez « combien avons-nous vendu ce mois-ci ? », parlez-vous du facturé, du livré ou de l'encaissé ? Les rapports de gestion d'Agent71 distinguent les ventes nettes et l'argent reçu et payé sur une période. Un écart entre les deux est souvent une question d'encaissement, pas une perte."
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Comment savoir ce qu'un client me doit encore ?",
+      "Ouvrez la fiche du client ou la facture : Agent71 montre le montant d'origine, les règlements et avoirs enregistrés, et le solde restant. Une facture émise peut rester impayée tant que le règlement n'a pas été vérifié et affecté."
+    ],
+    [
+      "Un client peut-il régler une facture en plusieurs fois ?",
+      "Oui. Chaque règlement est affecté à la facture, et le solde restant est recalculé. Un paiement peut aussi être réparti sur plusieurs factures éligibles."
+    ],
+    [
+      "Et si un virement arrive sans numéro de facture ?",
+      "Le règlement peut être examiné avant d'être affecté, puis rattaché à la ou aux factures concernées. Le montant restant à affecter reste visible."
+    ],
+    [
+      "Mon comptable peut-il suivre ces soldes ?",
+      "Un cabinet comptable mandaté par votre entreprise peut accéder au dossier selon le périmètre et la durée que vous fixez. Voir la page [Agent71 pour les cabinets comptables](/erp-cabinets-comptables)."
+    ]
+  ],
+  "related": [
+    "[Livraison partielle : suivre le reste à livrer](/livraison-partielle-reste-a-livrer)",
+    "[Du devis à la facture, sans ressaisie](/devis-vers-facture)",
+    "[ERP pour prestataires de services](/erp-prestataires-services)"
+  ],
+  "cta": "Nous ouvrons ensemble une facture après un règlement et nous vérifions le solde restant, sur un exemple fictif ou sur votre propre cas si vous le souhaitez.",
+  "example": {
+    "heading": "Facture de la boulangerie",
+    "steps": [
+      [
+        "Facture",
+        "Solde à encaisser",
+        "1 920 MAD",
+        "L’hôtel a commandé 240 croissants à 8 MAD TTC. Aucun règlement reçu.",
+        0
+      ],
+      [
+        "1er virement",
+        "Solde à encaisser",
+        "960 MAD",
+        "Le premier virement couvre la moitié de la facture. Le solde reste ouvert.",
+        50
+      ],
+      [
+        "2e virement",
+        "Solde à encaisser",
+        "0 MAD",
+        "Les deux virements de 960 MAD sont affectés. La facture est soldée.",
+        100
+      ]
+    ]
+  }
+}

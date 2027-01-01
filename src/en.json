@@ -1,17 +1,17 @@
 {
-  "homeTitle": "Every team.",
-  "homeAccent": "One ERP.",
+  "homeTitle": "Run your entire business",
+  "homeAccent": "with one ERP,",
   "homeIntro": "Agent71 brings purchasing, production, inventory, sales, accounting and HR together for Moroccan businesses.",
   "homeMeta": "Agent71 | ERP for Moroccan businesses",
   "scopeMeta": "Agent71 | Explore the ERP",
   "scopeDesc": "Prepare a quote, split the delivery and track the balance after a payment or credit note.",
-  "eiMeta": "E-invoicing in Morocco | Agent 71",
-  "eiDesc": "Understand invoice data, preparing a structured export and what to check with the DGI.",
-  "termsMeta": "Website terms of use | Agent 71",
-  "privacyMeta": "Website privacy | Agent 71",
+  "eiMeta": "E-invoicing in Morocco | Agent71",
+  "eiDesc": "Where e-invoicing stands in Morocco and what Agent71 offers today.",
+  "termsMeta": "Website terms of use | Agent71",
+  "privacyMeta": "Website privacy | Agent71",
   "nav": "Main navigation",
   "footNav": "Footer links",
-  "home": "Agent 71 home",
+  "home": "Agent71 home",
   "skip": "Skip to content",
   "open": "Open menu",
   "close": "Close menu",
@@ -24,18 +24,17 @@
   "privacy": "Privacy",
   "demo": "Request a demo",
   "demoIntro": "Which team should the demo focus on?",
-  "demoText": "Tell HikariTech which teams and modules you’d like to see. The link opens your email app.",
   "mailAction": "Email HikariTech",
   "company": "About HikariTech",
   "sample": "Fictional example · Illustrative documents",
   "scopeTitle": "One ERP.",
   "scopeAccent": "Your entire team.",
   "scopeLink": "Explore features",
-  "eiHead": "Prepare the invoice",
-  "eiAccent": "for e-invoicing.",
-  "eiHome": "From invoice to structured export",
-  "eiCopy": "A structured file lets another system read the fields of an invoice. Exchange with the DGI, acknowledgement and tax filing are separate steps.",
-  "eiLink": "Read the guide",
+  "eiHead": "E-invoicing",
+  "eiAccent": "in Morocco.",
+  "eiHome": "Where does e-invoicing stand in Morocco?",
+  "eiCopy": "Agent71 does not currently offer DGI e-invoicing. Agent71 is currently in closed beta.",
+  "eiLink": "Learn more",
   "invoice": "Draft invoice",
   "invoiceFields": "Reference, currency and amount to review",
   "noExchange": "Illustrative only. Saving, internal approval, issuing and external transmission are separate steps. Nothing is sent to the DGI.",
@@ -48,27 +47,26 @@
   "trail": "Keep the references",
   "trailText": "Keep the links between the quote, order, invoice and corrections so you can explain a discrepancy.",
   "framework": "Check the applicable framework",
-  "frameworkText": "The DGI has published the 2026 General Tax Code. Law 43-20 concerns trust services for electronic transactions. Check the dates, formats and channels that apply to your business with the DGI and your adviser.",
+  "frameworkText": "The 2027 Finance Law provides for voluntary e-invoicing for eligible taxpayers. Regulations govern its phased application. Check what applies to your business with the DGI and your adviser. We are following the reform.",
   "cgi": "Publication of the 2026 tax code · Maroc.ma",
   "trust": "Law 43-20 · DGSSI",
   "serviceTerms": "When evaluating the service, ask HikariTech for the commercial and support terms that apply to your business.",
-  "dataNotice": "This site saves your language choice in your browser. The demo contact link opens your email app. For data you would entrust to the product, ask HikariTech for the service’s data-handling notice.",
+  "dataNotice": "This site saves your language in your browser. The form stores and sends your name, company, email, optional phone or WhatsApp, priorities, other details and message, along with the time, source page and language to HikariTech (contact@agent71.ma) to prepare your demo or quote and contact you.",
   "termsTitle": "Terms and conditions.",
-  "termsDesc": "Plain-language rules for using the Agent 71 website while the product is still in development.",
+  "termsDesc": "Plain-language rules for using the Agent71 website while the product is in closed beta.",
   "privacyTitle": "Privacy policy.",
-  "privacyDesc": "How HikariTech handles personal information connected with the public Agent 71 website.",
+  "privacyDesc": "How HikariTech handles personal information connected with the public Agent71 website.",
   "effective": "Effective 1 September 2026",
   "contents": "On this page",
   "questions": "Still have a question?",
-  "cndp": "Learn about your CNDP rights",
   "termsSections": [
     [
       "Using this website",
-      "You may use this website to learn about Agent 71 and contact HikariTech. You must not misuse the website, attempt unauthorized access, interfere with its operation, introduce malicious code, or use its content unlawfully."
+      "You may use this website to learn about Agent71 and contact HikariTech. You must not misuse the website, attempt unauthorized access, interfere with its operation, introduce malicious code, or use its content unlawfully."
     ],
     [
       "Product status",
-      "Agent 71 is in development. Descriptions, screens, modules, availability, timing, pricing, and integrations are illustrative product direction and may change. Nothing on this website guarantees that a feature will be released on a particular date or in a particular form."
+      "Agent71 is currently in closed beta. Descriptions, screens, modules, availability, timing, pricing, and integrations are illustrative product direction and may change. Nothing on this website guarantees that a feature will be released on a particular date or in a particular form."
     ],
     [
       "No professional advice",
@@ -76,7 +74,7 @@
     ],
     [
       "Intellectual property",
-      "The Agent 71 name, logo, interface, illustrations, copy, and other website materials belong to HikariTech or its licensors and are protected by applicable law. You may view them for ordinary business evaluation but may not reproduce or exploit them without permission."
+      "The Agent71 name, logo, interface, illustrations, copy, and other website materials belong to HikariTech or its licensors and are protected by applicable law. You may view them for ordinary business evaluation but may not reproduce or exploit them without permission."
     ],
     [
       "Third-party services and links",
@@ -88,17 +86,17 @@
     ],
     [
       "Changes and governing law",
-      "We may update these terms as the website and Agent 71 evolve. The version shown here applies from its effective date. These terms are governed by the laws of Morocco, subject to any mandatory rights that apply to you."
+      "We may update these terms as the website and Agent71 evolve. The version shown here applies from its effective date. These terms are governed by the laws of Morocco, subject to any mandatory rights that apply to you."
     ],
     [
       "Contact",
-      "Questions about these terms can be sent to contact@hikaritech.ma. Commercial terms for the Agent 71 service will be provided separately before a customer subscribes or enters into a service agreement."
+      "Questions about these terms can be sent to contact@agent71.ma. Commercial terms for the Agent71 service will be provided separately before a customer subscribes or enters into a service agreement."
     ]
   ],
   "privacySections": [
     [
       "Who is responsible",
-      "HikariTech is responsible for personal data described in this website notice. You can contact us at contact@hikaritech.ma. This notice covers the public Agent 71 website; a separate service privacy notice or data-processing agreement may apply when the product becomes available."
+      "HikariTech is responsible for the personal data described here. Contact us at contact@agent71.ma. This notice covers the public Agent71 website. A separate service notice or data processing agreement may apply to product data."
     ],
     [
       "Data we may receive",
@@ -106,7 +104,7 @@
     ],
     [
       "Why we use it",
-      "We use data to answer enquiries, understand product interest, improve the website and Agent 71, protect the website, maintain business records, and send updates where you have asked to receive them. We use only data that is relevant to these purposes."
+      "We use data to answer enquiries, understand product interest, improve the website and Agent71, protect the website, maintain business records, and send updates where you have asked to receive them. We use only data that is relevant to these purposes."
     ],
     [
       "How data is shared",
@@ -114,7 +112,7 @@
     ],
     [
       "International processing",
-      "Some service providers may process data outside Morocco. Where this occurs, HikariTech will assess and use the safeguards and formalities required by applicable Moroccan data-protection law, including CNDP requirements where relevant."
+      "Some service providers may process data outside Morocco."
     ],
     [
       "Retention and security",
@@ -122,7 +120,7 @@
     ],
     [
       "Your rights",
-      "Under Morocco’s Law 09-08, you may have rights to information, access, rectification, and opposition in the conditions provided by law. Send a request to contact@hikaritech.ma. You may also contact or submit a complaint to the CNDP."
+      "Under Morocco’s Law 09-08, you may have rights to information, access, rectification and opposition under the conditions set out in law. Write to contact@agent71.ma."
     ],
     [
       "Cookies and updates",
@@ -131,14 +129,12 @@
   ],
   "invoiceAmount": "Invoice amount",
   "pricing": "Pricing",
-  "pricingMeta": "Request a pricing quote | Agent 71",
-  "pricingDesc": "Prepare an Agent71 quote request with the number of users and locations in your business.",
-  "pricingTitle": "A quote for",
-  "pricingAccent": "your business.",
-  "pricingIntro": "Agent71 pricing is by quote. Tell us how many people will use the ERP and where they work to prepare your request.",
+  "pricingMeta": "Monthly and annual pricing | Agent71",
+  "pricingDesc": "Compare monthly and annual Agent71 pricing in MAD, included users and VAT. Essentiel is free for one user.",
+  "pricingTitle": "A plan for",
+  "pricingAccent": "your team.",
+  "pricingIntro": "Start solo with Essentiel or compare plans by team size. Confirm features and closed beta terms in a demo.",
   "priceRequest": "Request a quote",
-  "pricingMailNote": "The link opens your email app. You can add details before sending your request.",
-  "pricingMailBody": "Hello,\n\nI’d like a quote for Agent 71.\n\nWorkflows or modules of interest:\nTeams and sites involved:\nQuestions for the demo:\n",
   "pricingPrep": "What to cover in the demo",
   "pricingItems": [
     [
@@ -150,12 +146,16 @@
       "Who prepares the order, confirms delivery and approves the payment in Agent71?"
     ],
     [
-      "What the quote covers",
+      "What the proposal covers",
       "Confirm available features, onboarding support and billing terms."
+    ],
+    [
+      "Your current tools",
+      "Using Excel, Sage, Odoo or custom software? Tell us so we can plan your migration."
     ]
   ],
   "pricingLink": "Explore pricing",
-  "captureSource": "Local preview · French interface · Sample data",
+  "captureSource": "French interface · Sample data",
   "enlarge": "Enlarge screenshot",
   "captures": {
     "activity": [
@@ -188,7 +188,7 @@
     [
       "Sales",
       "Prepare a quote",
-      "When the buyer accepts, each workspace shows its linked order. A supplier recording the order can confirm they hold the supporting document or attach it."
+      "After acceptance, check the lines and supporting document before confirming the order. Acceptance alone does not confirm an order, sign it or pay it."
     ],
     [
       "Inventory",
@@ -217,7 +217,7 @@
     ],
     [
       "Your accountant",
-      "Specify records and the mandate duration, then revoke access when needed."
+      "Invite an approved accounting firm in Agent71 Cabinet or respond to its request. Set access, files and duration, and revoke access when needed. Find requests for missing documents in your Activity Centre."
     ],
     [
       "Your partner",
@@ -225,7 +225,7 @@
     ]
   ],
   "networkNav": "Network",
-  "catalogNote": "Explore Agent71 by activity. The ERP is in development. Confirm available features and team permissions during your demo.",
+  "catalogNote": "Explore Agent71 by team. During the closed beta, access depends on your plan, enabled features and permissions.",
   "familiesLabel": "Activities in Agent71",
   "families": {
     "commercial": "Customers and sales",
@@ -357,7 +357,7 @@
     ],
     "bank": [
       "Banking and collections",
-      "Track partial receipts, balances and due dates. Match payments to bank movements.",
+      "Track partial receipts, balances and due dates. Import a bank statement in MAD and reconcile each payment with its transaction. Agent71 has no live bank connection.",
       [
         "Follow-ups",
         "Cheques and bills",
@@ -420,7 +420,7 @@
     ],
     "exchanges": [
       "Shared documents",
-      "Only explicitly shared documents cross workspaces. The recipient can request a change. Sending a quote and accepting it are separate actions.",
+      "Only documents you choose to share move between workspaces. The recipient can request a change or accept the quote. Sending and accepting are separate actions.",
       [
         "Quotes",
         "Invoices",
@@ -429,7 +429,7 @@
     ],
     "mandate": [
       "Accountant mandate",
-      "Give an accountant or firm scoped, revocable access. A professional can switch between authorized client files.",
+      "Invite an approved firm in Agent71 Cabinet or respond to a mandate request. You set the level, scope and duration. Access starts after acceptance and can be revoked. Each accountant uses a separate account without taking an internal seat and can switch between authorised files.",
       [
         "Scope",
         "Time limit",
@@ -473,7 +473,7 @@
     ],
     "support": [
       "Support",
-      "Open a ticket and follow the replies in one place.",
+      "Open a support ticket and follow replies there. Describe what you tried, the document stage and what happened. Attach a redacted screenshot or small PDF if helpful. Never send payroll files, customer lists or authentication codes.",
       [
         "Requests",
         "Replies",
@@ -524,8 +524,8 @@
       ]
     ],
     "pulse": [
-      "Dashboard and Pulse",
-      "See role-specific priorities, recent documents and indicators. Analyze customer and supplier billing over 3, 6 or 12 months.",
+      "Overview and Pulse by email",
+      "In Overview, see today’s priorities, recent documents and indicators for your role. Compare customer and supplier billing over 3, 6 or 12 months. Opt in to Pulse for an email summary of low stock and unpaid invoices due today or overdue, subject to permissions. Quiet days may bring no email. Pulse does not contact customers.",
       [
         "Overdue items",
         "Due dates",
@@ -569,7 +569,7 @@
     ],
     "data": [
       "Data and recovery",
-      "Map table columns during import. Export permitted data and restore available items from the trash according to your permissions.",
+      "Use Agent71 Import for customer and product lists from Excel or Google Sheets (XLSX, XLS, CSV, TSV) and tabular Sage or Odoo exports. Map columns, resolve duplicates and check quantities and totals. Export permitted data or restore available items from the bin. Only the owner can request the full company archive. Keep this unencrypted ZIP in a protected location.",
       [
         "Mapping",
         "Export",
@@ -621,36 +621,73 @@
   "prev": "Previous",
   "play": "Play",
   "pause": "Pause",
-  "networkMore": "Explore Network in Agent71",
+  "networkMore": "Explore Agent71 Network",
   "allSolutions": "All solutions",
-  "seeDemo": "Explore Agent71 with your team.",
+  "seeDemo": "Explore the Agent71 closed beta with your team.",
   "faq": "Frequently asked questions",
   "answers": [
+    [
+      "What is the closed beta?",
+      "Agent71 is currently in closed beta by invitation. Request a short demo to check which features are available for your business and discuss access.",
+      "/contact"
+    ],
     [
       "What does Agent71 bring together?",
       "Agent71 is one ERP for customer relationships, sales, purchasing, inventory, finance and HR. Teams work in the same workspace and use its Network feature to exchange quotes with partners."
     ],
     [
       "Can we start with just one team?",
-      "Yes. Pick a task such as turning a quote into an invoice. HikariTech can show you the steps in Agent71 and which permissions to give colleagues."
+      "Yes. Start with one team and one process, such as quote to invoice to payment. Set up customers, products and invoices, then activate other modules as you need them. HikariTech shows you the steps and permissions.",
+      "/start"
     ],
     [
       "How do I move away from spreadsheets?",
-      "Identify files that multiple people update. Bring an anonymized example to check with HikariTech which data can be transferred and how."
+      "Agent71 Import takes Excel and Google Sheets files (XLSX, XLS, CSV or TSV) and tabular Sage or Odoo exports. Agree on a cutover date with HikariTech, bring over opening balances and open documents, and keep older history in your current system. Send an anonymised sample to check columns. Proprietary backups, raw databases and PDF folders are outside standard imports. Keep the old system as your reference during the beta.",
+      "/migration"
     ],
     [
       "Can my accountant access my records?",
-      "An accounting mandate lets you specify which records they can access and for how long. You can also revoke access."
+      "Yes. Invite a firm approved on Agent71 Cabinet or respond to its mandate request. Choose view only, view and export, bookkeeping or setup and closing, and specify scope and duration. Access begins only when you accept. You can revoke it. Staff use their own accounts without taking your internal seats.",
+      "/cabinets"
     ],
     [
       "How much does Agent71 cost?",
-      "HikariTech prepares a quote for your business. Share your user count, locations and workflows. Agent71 is in development. Confirm feature availability during the demo."
+      "@prices"
+    ],
+    [
+      "Does Agent71 do DGI e-invoicing?",
+      "No. Agent71 does not currently offer DGI e-invoicing. Prepare ordinary invoices and track their payment. Check what applies to your business with the DGI and your adviser. We are following the reform.",
+      "/einvoicing"
+    ],
+    [
+      "How can I get help during the beta?",
+      "Open a Support ticket with the steps you took, the document stage and what you saw. Follow replies there. Only attach anonymised screenshots or small PDFs. Never share payroll, client lists or login codes.",
+      "/features/support"
+    ],
+    [
+      "Does Agent71 connect to my bank?",
+      "No live bank connection. Import MAD statements in the closed beta. Check opening and closing balances and transaction signs before matching movements to payments.",
+      "/features/bank"
+    ],
+    [
+      "Can I take my data with me?",
+      "The active owner can request a complete ZIP in company settings after multifactor authentication. It includes an inventory, readable tables, structured records and retained originals. This ZIP is unencrypted. Store it securely with restricted access. It is a one-time export, without automatic or continuous backups.",
+      "/features/data"
+    ],
+    [
+      "Can my colleagues work in Arabic or English?",
+      "Each person chooses French, English or Arabic in their profile. Sign-in and business documents such as quotes and invoices follow French workflows."
+    ],
+    [
+      "Does Agent71 submit tax returns?",
+      "No. Agent71 prepares VAT data for review on receipts or debits, tracks withholding both ways and, depending on plan, helps prepare corporate tax and track payment terms. Fiscal Studio is available in closed beta. You or your accountant file separately via SIMPL or DAMANCOM. Agent71 provides no official certification.",
+      "/features/tax"
     ]
   ],
   "solutionsMeta": "Agent71 by team | Sales, logistics, finance and HR",
   "solutionsTitle": "One workspace,",
   "solutionsAccent": "every team.",
-  "solutionsDesc": "See what each team works on in Agent71 and what the next team can pick up.",
+  "solutionsDesc": "Try a partial delivery, a supplier discrepancy or a payment in Agent71. Explore six business examples and choose what to see in a demo.",
   "teams": [
     "Sales",
     "Logistics",
@@ -666,14 +703,14 @@
   "networkMeta": "Business connections | Agent71 Network",
   "networkHead": "From one partner",
   "networkAccent": "to another.",
-  "networkDesc": "Share a quote, discuss changes and find the order in your own workspace.",
+  "networkDesc": "Try Agent71 Network with a Moroccan workshop and a riad. Revise a quote, compare versions and see what each partner can access.",
   "networkSteps": [
     "Find a partner",
     "Share a quote",
     "Follow the order"
   ],
-  "contactMeta": "Request a demo or quote | Agent71",
-  "contactDesc": "Tell HikariTech about a task you handle every day so they can show you how to do it in Agent71.",
+  "contactMeta": "Request a demo or beta access | Agent71",
+  "contactDesc": "Agent71 is in closed beta. Share an everyday example to prepare a short demo and request beta access.",
   "contactTitle": "Let’s talk about",
   "contactAccent": "your needs.",
   "contactFields": [
@@ -684,13 +721,13 @@
     "Company",
     "Your priorities",
     "Your message",
-    "Open email app",
+    "Send my request",
     "Copy request",
     "Request copied",
     "Select the text to copy it."
   ],
-  "contactHint": "Include teams, locations or a task to see in the demo…",
-  "contactNote": "Review and send the request in your email app. You can also copy it and send it to",
+  "contactHint": "Describe an order or recent task you’d like to see in Agent71.",
+  "contactNote": "HikariTech receives your request to follow up with you.",
   "contact": "Contact",
   "pricingTag": "Custom quote",
   "orderStory": [
@@ -701,19 +738,19 @@
     "One quote,",
     "two businesses."
   ],
-  "harborCopy": "Send your partner a quote. They can request a change or accept it from their own workspace.",
+  "harborCopy": "The workshop sends a quote for 24 vases. The riad can accept it or ask for a change from its own workspace.",
   "orderCaptions": [
     [
       "Quote accepted",
-      "The customer accepts a quote for ten chairs. The order carries over the agreed items."
+      "The customer accepts a quote for twelve chairs at MAD 450 each including VAT. You prepare the order."
     ],
     [
       "Two shipments",
-      "Six chairs leave today. The remaining four will be delivered and invoiced separately."
+      "Eight chairs ship today. The remaining four will ship and be invoiced separately."
     ],
     [
       "Balance due",
-      "Of 6,000 MAD invoiced including VAT, a payment of 2,000 leaves 4,000 to collect before any credit."
+      "Of MAD 5,400 invoiced including VAT, MAD 3,000 has been paid. MAD 2,400 remains due before any credit."
     ]
   ],
   "seeScreen": "View in Agent71",
@@ -721,7 +758,7 @@
   "tryNow": "Try a sample sale",
   "tryTitle": "From quote",
   "tryAccent": "to payment.",
-  "tryNote": "No sign-up · Example with 20% VAT",
+  "tryNote": "No sign-up · Illustrative 20% VAT · Demo example. Labels may differ in your beta workspace.",
   "trySteps": [
     "Quote",
     "Order",
@@ -767,17 +804,17 @@
   "actualCopy": "Open Agent71 to see what you billed, what you collected and what is outstanding. From there, find the customer records and invoices that need attention.",
   "teamWalkthrough": [
     [
-      "A riad needs ten chairs. Save the decision-maker’s contact on the lead and schedule a follow-up.",
+      "A riad needs twelve chairs. Save the decision maker’s details and schedule a follow-up.",
       "Share the quote with Riad Atlas. Use the version they accept to prepare the order.",
       "After delivery, find the items sold and check the balance due without opening another spreadsheet."
     ],
     [
       "Match the items ordered with the parcels received and the supplier invoice.",
-      "Ship six of the 24 chairs today. That leaves 18 in stock and four still to dispatch for this order.",
+      "There are 24 chairs in stock and 12 on order. Ship eight today and you have 16 in stock, with four still to deliver.",
       "Assign the delivery. If a customer calls, find the delivery receipt or incident report."
     ],
     [
-      "The riad pays 2,000 MAD of the 6,000 MAD total. A 600 MAD credit note brings the amount due to 3,400 MAD.",
+      "The riad pays MAD 3,000 of MAD 5,400 including VAT. A MAD 450 credit leaves MAD 1,950 due.",
       "Follow a cheque until it clears and match the payment to the line on your bank statement.",
       "Open the original document from a ledger entry to explain a discrepancy to your accountant."
     ],
@@ -792,9 +829,9 @@
     "View invoice"
   ],
   "groupTitle": "Your quote request",
-  "quoteHelp": "These numbers carry over to your request. HikariTech will confirm pricing with you.",
+  "quoteHelp": "Your user and site counts will carry over to your request. We prepare your proposal after the demo.",
   "closeView": "Close",
-  "sourceNote": "These development captures use different records from the simulation. Features may vary by version, plan and permissions.",
+  "sourceNote": "These screenshots use different test records from the simulation. Features may vary by version, plan and permissions.",
   "fullSize": "Open full-size detail",
   "viewModes": [
     "Desktop",
@@ -803,8 +840,8 @@
   "seeInAction": "Guided tour",
   "shots": {
     "pulse": [
-      "Dashboard",
-      "Pulse brings together today’s payments, overdue balances and low stock. Shortcuts reflect your role."
+      "Overview",
+      "Overview brings together today’s deadlines, overdue items and low stock. Shortcuts depend on your role."
     ],
     "quote": [
       "Quote",
@@ -877,6 +914,14 @@
     "organisation": [
       "Org chart",
       "See how departments are organized, who reports to whom and what each team member can access."
+    ],
+    "partnerActions": [
+      "Match the partner to your records",
+      "Link the partner to a customer, a supplier or both in your own workspace. From the partner list, open shared documents or an authorised conversation."
+    ],
+    "partnerChat": [
+      "Choose who sees the question",
+      "Discuss the quantity in the partner thread. Keep questions about your margin in the internal group. A chat reply does not formally accept a quote."
     ]
   },
   "stories": [
@@ -903,13 +948,13 @@
     ],
     [
       "The buyer decides",
-      "The shared quote is awaiting a reply. Accept it as the buyer to place the order.",
+      "The buyer can request changes or accept. Your team then confirms the order.",
       "Accept quote"
     ],
     [
-      "Order confirmed",
-      "Choose how many to deliver now. The customer order and the seller’s invoice remain separate records.",
-      "Deliver first batch"
+      "Quote accepted",
+      "Choose how many to ship now. Confirm the order before releasing the first batch.",
+      "Confirm and ship"
     ],
     [
       "First delivery",
@@ -984,14 +1029,14 @@
     "Enter a whole number from 100 to 9,999 MAD."
   ],
   "planHeading": "How many people will use Agent71?",
-  "planNote": "Limits count active internal users, including the owner. Apex Dédié capacity is contractual. HikariTech confirms scope and pricing in your quote.",
+  "planNote": "Active internal users, owner included. Apex Dédié capacity is set by contract.",
   "contract": "By contract",
   "exploreFeatures": "Explore {count} features",
   "featureHeading": "{count} features",
-  "featureAccent": "across your business.",
+  "featureAccent": "in one ERP.",
   "byRole": "A day with each team",
   "areaLabels": {
-    "pulse": "Pulse",
+    "pulse": "Overview",
     "scan": "Purchasing",
     "production": "Production",
     "analysis": "Finance",
@@ -1010,6 +1055,7 @@
   },
   "featureNote": "Availability depends on your version, plan and permissions.",
   "familyCount": {
+    "one": "{count} feature",
     "other": "{count} features"
   },
   "viewPlans": "Compare plans",
@@ -1018,11 +1064,11 @@
     "Customer",
     "Quote sent",
     "Quote accepted",
-    "Example of a supplier sending a quote and the customer accepting it."
+    "Example quote exchange between Atelier Anfa and Riad Atlas."
   ],
   "situations": {
     "crm": "A hotel asks for a quote for 40 rooms. Who follows up tomorrow?",
-    "quotes": "The customer orders ten chairs but needs only six today. How do you track the remaining four?",
+    "quotes": "A customer orders twelve chairs and wants eight today. How do you track the other four?",
     "history": "A shop reorders the same items at a new price. Do you need to retype every line?",
     "subscriptions": "A maintenance contract renews monthly. When do you review the next invoice?",
     "pos": "Two guests on the terrace want to split the bill between card and cash. How do you take payment?",
@@ -1035,7 +1081,7 @@
     "manufacturing": "A batch of tables is due to start Monday. Which materials are missing?",
     "delivery": "A customer refuses two packages on a three-stop route. How do you record what happened?",
     "finance": "The accountant is preparing closing entries. How do you trace payments to the documents under review?",
-    "payments": "A customer pays 2,000 MAD of 6,000 MAD. Where can you see the 4,000 MAD outstanding?",
+    "payments": "A customer pays MAD 3,000 of MAD 5,400. Where can you see the remaining MAD 2,400?",
     "reports": "Sales are up but margins are down. Which activity explains the difference?",
     "bank": "A transfer appears on the statement. Which customer payment does it match?",
     "books": "Before closing, how do you check whether a journal entry balances?",
@@ -1063,10 +1109,10 @@
   "related": "Related features",
   "catalogSearch": "Find a feature",
   "emptySearch": "No matches. Try a different term.",
-  "scopeIntro": "Explore how teams work in Agent71. Inspect a screen, try a sale or choose a feature.",
+  "scopeIntro": "Agent71 brings 170 business views together in 12 workspaces. Move from stock to production, sales to cash flow or scheduling to payroll. Closed beta access depends on your plan and permissions.",
   "answersByFeature": {
     "crm": "Assign the lead to the person preparing the quote. Set a follow-up for tomorrow and record the hotel’s decision.",
-    "quotes": "Confirm the ten-chair order. Enter six units on the first delivery note. Four remain open on the order.",
+    "quotes": "Confirm twelve chairs, then enter eight on the first delivery note. The order shows the remaining four.",
     "history": "Pick a line from the previous customer quote and adjust the price before adding it. Check the quantity carried over.",
     "subscriptions": "At renewal, open the contract’s invoice draft. Check the period and amount before deciding whether to issue it.",
     "pos": "Select the table on the floor plan. Open its ticket and split the total across both payment methods.",
@@ -1079,7 +1125,7 @@
     "manufacturing": "Start with the table’s bill of materials. Compare batch requirements with stock on hand before assigning workstations.",
     "delivery": "Find the stop on the route. Record the rejected quantities and keep proof of delivery for the other packages.",
     "finance": "Trace a payment to its invoice and check the associated accounting entry before the file is reviewed.",
-    "payments": "Apply the 2,000 MAD payment to the invoice. Review the open balance and check the next due date.",
+    "payments": "Apply MAD 3,000 to the invoice. Review the open balance and the next due date.",
     "reports": "Compare the same periods across activities. Review purchases and sales for the activity with the largest margin change.",
     "bank": "Compare the amount, date and reference of the bank transaction with the customer payment before matching them.",
     "books": "Open the draft. Check account assignments and compare total debits with total credits. Posting is a separate step.",
@@ -1102,5 +1148,375 @@
     "roles": "Select the active company and check the team and permissions linked to the profile in that company.",
     "support": "Describe the affected step in a ticket. Follow replies there and review any request for temporary access.",
     "referrals": "Find the code in your referral area. After inviting the partner, review the invitation status there."
-  }
+  },
+  "hook": "without a complex rollout.",
+  "betaLabel": "Closed beta · By invitation",
+  "beta": "Agent71 is in closed beta.",
+  "available": "Available in the closed beta.",
+  "demoCopy": "Walk through a fictional example in a short demo, then request a beta invitation.",
+  "orderLead": "When a customer calls about an order, your team can check the quote, what shipped, what you invoiced and what the customer owes.",
+  "startDesc": "Explore Agent71 in closed beta. Try a sale and plan your team’s first steps.",
+  "cashCheck": "At closing, compare expected and counted cash and record the reason for any difference.",
+  "orbiteBeta": "Orbite is available in the closed beta.",
+  "getStarted": "Getting started in closed beta",
+  "cabinetLink": "For accounting firms",
+  "cabinetQuestion": "Are you an accounting firm?",
+  "migrationLink": "Migrate to Agent71",
+  "guidesLabel": "Guides in French",
+  "readAlso": "Further reading",
+  "faqDesc": "Learn about closed beta access, plans, imports and working with an accountant in Morocco.",
+  "guideLabels": [
+    "Partial delivery",
+    "Payment tracking",
+    "Cash discrepancies",
+    "Quote to invoice",
+    "Distributors",
+    "Service businesses",
+    "Accounting firms",
+    "Retail and restaurants"
+  ],
+  "onboarding": [
+    "Choose a company profile, activate the modules you need and name a lead.",
+    "Invite regular users, including the owner, and check permissions.",
+    "Send an anonymised Excel, Sage or Odoo sample and agree on a cutover date.",
+    "Prepare your logo, ICE, IF, RC and numbering. Ask your accountant to review the invoice.",
+    "Walk through a quote, order, delivery, invoice and payment.",
+    "Report any issues in Support."
+  ],
+  "financeLaw": "2027 Finance Law · DGI summary, p. 21",
+  "priceNote": "Prices in MAD. VAT-inclusive amounts use 20% VAT. Agent71 is currently in closed beta. Confirm available features during the demo.",
+  "free": "Free",
+  "owner": "1 owner",
+  "quoteHint": "Tell us how many people will use Agent71. We prepare your proposal after the demo.",
+  "phone": "Phone or WhatsApp (optional)",
+  "phoneHint": "If a call is easier for you.",
+  "prepareDemo": "Help us prepare your demo (optional)",
+  "cabinetCheck": "Accounting firm · Access my clients’ files",
+  "usersHint": "People using Agent71, including you",
+  "alreadyBeta": "Already using the closed beta?",
+  "supportHint": "For help, open a Support ticket in your Agent71 workspace. Never send payroll, customer lists or authentication codes.",
+  "sending": "Sending…",
+  "sent": "Thank you, we received your request. We’ll contact you to arrange a short demo.",
+  "sendError": "Your request could not be sent. Write to us directly at contact@agent71.ma.",
+  "priceLabels": [
+    "Plan",
+    "Users",
+    "Monthly excl. VAT",
+    "Monthly incl. VAT",
+    "Annual excl. VAT",
+    "Annual incl. VAT",
+    "Per month excl. VAT, billed annually"
+  ],
+  "pricesAnswer": "Essentiel is free for one user. Monthly rates excluding VAT are MAD {pro} for Pro, MAD {business} for Business and MAD {apex} for Apex, with a discount for annual billing. Apex Dédié is quoted individually. Agent71 is in closed beta. Confirm features in your demo.",
+  "cabinets": {
+    "title": "Closed beta for accounting firms | Agent71",
+    "description": "Pilot a client mandate, request documents and explore Fiscal Studio and Cabinet Pro planning in the closed beta.",
+    "heading": "An invitation for accounting firms",
+    "intro": "Agent71 connects sales, operations, invoicing and accounting for businesses in Morocco. Join the closed beta with a pilot on one client file.",
+    "sections": [
+      [
+        "Agent71 Cabinet",
+        [
+          "1. **Firm approval.** Submit your professional information for review. Approval alone grants no access to client data."
+        ]
+      ],
+      [
+        "2. **Mandate.** Accept a client invitation or request a mandate. The client decides the scope and term. Access starts when the client agrees.",
+        []
+      ],
+      [
+        "3. **Named accounts.** Assign individual staff members without using the client’s internal seats.",
+        []
+      ],
+      [
+        "Access for each engagement",
+        [
+          "The client selects view only, view and export, bookkeeping, or setup and closing. We check available levels against the client’s plan."
+        ]
+      ],
+      [
+        "Request missing documents",
+        [
+          "Describe what you need and set a deadline. The client replies within the mandate. Review, accept or request a replacement. Track open items and deadlines across assigned files."
+        ]
+      ],
+      [
+        "Plan the work",
+        [
+          "Cabinet Pro planning is available in closed beta. Managers assign tasks and due dates, review submitted work, record completion and prepare the next periods."
+        ]
+      ],
+      [
+        "Tax preparation",
+        [
+          "In closed beta, Fiscal Studio helps review customer and supplier legal names, ICE and tax identifiers. Qualified professionals decide which rules, rates and dates apply. External filing is a separate step."
+        ]
+      ],
+      [
+        "Pilot one client file",
+        [
+          "Choose a willing client with recurring missing paperwork. Confirm approval and consent before opening a real file. Follow one document request to closure, name a lead and set a review date."
+        ]
+      ],
+      [
+        "Recommendations",
+        [
+          "You can use Agent71, recommend it or both. Any referral agreement is explained separately in advance. Recommendations are never a condition of client access or service."
+        ]
+      ]
+    ]
+  },
+  "migration": {
+    "title": "Move from Excel, Sage or Odoo | Agent71",
+    "description": "Plan your cutover and test an export before moving balances and records to Agent71.",
+    "heading": "Move to Agent71 from Excel, Sage or Odoo",
+    "intro": "Agent71 is in closed beta. Keep your current system as the reference and move your records in stages.",
+    "sections": [
+      [
+        "Choose a cutover date",
+        [
+          "Agree with HikariTech and your accountant. Leave earlier history in your old system. Bring over master records, opening balances and open documents, then record new activity in Agent71."
+        ]
+      ],
+      [
+        "Excel or Google Sheets",
+        [
+          "Prepare one XLSX, XLS, CSV or TSV file per data type with one header row. Remove merged cells and subtotals. Check formula values and leading zeros on identifiers such as ICE."
+        ]
+      ],
+      [
+        "Sage",
+        [
+          "Export tables of contacts, items, balances or journals. Check account codes, auxiliary references, debits, credits, document dates and posting dates together."
+        ]
+      ],
+      [
+        "Odoo",
+        [
+          "Keep stable external IDs in your table. Review customer and supplier roles, lines, taxes, statuses, open balances and credit notes."
+        ]
+      ],
+      [
+        "Test a sample",
+        [
+          "Send anonymised data. We test the import and compare quantities, totals and document links. Keep Sage or Odoo as the reference until written validation."
+        ]
+      ],
+      [
+        "Outside standard imports",
+        [
+          "Proprietary backups, raw databases and PDF folders require separate review. Agent71 Prisme handles routine supplier invoice entry."
+        ]
+      ],
+      [
+        "After import",
+        [
+          "Check record counts, separate opening balances, match customer and supplier balances to the dirham and review each user’s access."
+        ]
+      ]
+    ]
+  },
+  "qualifiers": {
+    "role": [
+      "Your role",
+      "Owner or director",
+      "Sales lead",
+      "Logistics or stock lead",
+      "Finance lead",
+      "Accounting firm",
+      "Other"
+    ],
+    "structure": [
+      "Legal structure",
+      "Self-employed",
+      "SARL or SARL AU",
+      "SA or SAS or SASU",
+      "Other"
+    ],
+    "activity": [
+      "Activity",
+      "Services",
+      "Goods",
+      "Both"
+    ],
+    "segment": [
+      "Business type",
+      "Distributor",
+      "Service business",
+      "Retail or restaurant",
+      "Workshop",
+      "Accounting firm",
+      "Other"
+    ],
+    "tools": [
+      "Current tools",
+      "Excel or Google Sheets",
+      "Sage",
+      "Odoo",
+      "Custom software",
+      "Paper records"
+    ],
+    "timeline": [
+      "Timeline",
+      "As soon as possible",
+      "Within 3 months",
+      "Later",
+      "Just exploring"
+    ]
+  },
+  "allQuestions": "View all questions",
+  "levels": [
+    "View only · Review accounts without exporting statements.",
+    "View and export · Prepare an external review without editing or approval.",
+    "Bookkeeping · Enter, validate, reconcile and handle document requests within scope.",
+    "Setup and closing · Only authorised senior staff configure, reverse and close."
+  ],
+  "billingPeriod": "Billing period",
+  "monthly": "Monthly",
+  "yearly": "Yearly",
+  "recommended": "Recommended",
+  "perMonth": "excl. VAT / month",
+  "billedYear": "Billed annually",
+  "billedMonth": "Billed monthly",
+  "exTax": "excl. VAT",
+  "incTax": "incl. VAT",
+  "saved": "Annual savings",
+  "customUsers": "Custom team size",
+  "userCount": "{n} users",
+  "singleUser": "1 user",
+  "planCompare": "Compare all prices with and without VAT",
+  "currency": "MAD",
+  "planSelected": "Selected plan",
+  "planSubtitle": "The owner counts toward each plan’s user limit.",
+  "planDetails": {
+    "Essentiel": [
+      "Quotes",
+      "Customer orders",
+      "Customer invoices",
+      "Products",
+      "Basic stock"
+    ],
+    "Pro": [
+      "Payment collection",
+      "Purchase orders",
+      "Sales tracking",
+      "Warehouse and inventory management",
+      "Accounting, tax preparation and treasury"
+    ],
+    "Business": [
+      "MCP · Drafts for confirmation",
+      "Shipment and import tracking",
+      "Matching, fixed assets, statements and closing",
+      "Time, leave, expenses and payroll",
+      "Departments and responsibilities"
+    ],
+    "Apex": [
+      "Up to 3 companies",
+      "MCP · Simulations and confirmed operations",
+      "Analytics, budgets and commitments",
+      "Commissions and performance history",
+      "Planning, subcontracting, quality and costs"
+    ],
+    "Apex Dédié": [
+      "Up to 3 companies",
+      "Dedicated installation",
+      "MCP · Simulations and confirmed operations",
+      "Analytics, budgets and commitments",
+      "Commissions and performance history"
+    ]
+  },
+  "networkSample": [
+    "Quote",
+    "24 vases"
+  ],
+  "networkAvailability": "In the closed beta, Network must be enabled for partners to exchange documents.",
+  "navLabels": {
+    "discover": "Explore",
+    "tools": "Daily operations",
+    "dashboard": "Dashboard",
+    "guides": "Practical guides",
+    "help": "Support",
+    "demo": "Interactive demo",
+    "network": "Network"
+  },
+  "stepsLabel": "Steps in Agent71",
+  "saleCycle": "From the first quote to the final payment",
+  "capabilityHeading": "What you can do",
+  "nextChecks": "What to check on screen",
+  "teamViews": [
+    "What has the customer received?",
+    "Dispatch and workshop checks",
+    "Where does this balance come from?",
+    "Who can see what?"
+  ],
+  "demoChecks": "Three questions to bring to a demo",
+  "demoSubject": "I’d like to see a worked example of “{topic}” in the demo.",
+  "canvas": {
+    "sample": "Sample data",
+    "title": "How much was {client} billed for {item}?",
+    "intro": "Choose a customer and an item. The third window shows invoices that match both. Compare the value of the selected lines with the total for those invoices.",
+    "scope": "In Agent71 you can link lists, filter by period and return to the source documents. Each source requires permission in your workspace.",
+    "client": "Customer",
+    "item": "Item",
+    "items": [
+      "Chairs",
+      "Tables"
+    ],
+    "matches": "Matching invoices",
+    "lines": "Item only",
+    "documents": "Whole invoices",
+    "same": "These invoices contain only the selected item. Both totals agree.",
+    "other": "Invoice FA-04 also includes MAD {sum} for {item}."
+  },
+  "industriesTitle": "What would you like to try in your business?",
+  "industries": [
+    [
+      "Distribution",
+      "Your customer is waiting for four chairs but there are sixteen at the depot. Trace the shortage on the order and check the delivery note with the driver."
+    ],
+    [
+      "Manufacturing",
+      "The workshop needs to make ten tables on Monday and has just 36 legs. Find the missing parts before assigning a workstation."
+    ],
+    [
+      "Cafés and restaurants",
+      "A guest changes tables and pays partly by card. Retrieve the ticket and check how much cash should actually be in the drawer."
+    ],
+    [
+      "Service companies",
+      "A maintenance contract comes up for renewal. Compare the rate and period with the last invoice before approving the next draft."
+    ],
+    [
+      "Accounting firms",
+      "A document is missing from a client file. Check the mandate and trace the request, its due date and the response in that file."
+    ],
+    [
+      "Finance teams",
+      "Try importing an anonymised sample. Compare opening balances to the source and identify entries still to match."
+    ]
+  ],
+  "featureIntro": {
+    "appointments": "An inspection before a quote needs a time slot, a technician and someone to follow up. Keep the reason for the visit in CRM and agree on the next step with the person responsible for the opportunity.",
+    "planning": "Start with a typical week, adjust coverage after an absence and publish the agreed schedule. Compare planned hours with actual attendance before preparing pay. Changing a shift still calls for that check.",
+    "hr": "From recruitment to departure, keep contracts, training, leave and payroll records available to authorised staff. Manage access to Agent71 separately from the employee record.",
+    "finance": "Which receipts have arrived and how much do you owe suppliers? Separate actual settlements from forecasts and trace each amount back to the document your accountant needs.",
+    "clients": "Two customers with similar names? Check the legal name, city, ICE and billing contact. Review the balance and history before offering more credit. If a customer also supplies you, their purchase and sales histories stay separate.",
+    "subscriptions": "For the maintenance or cleaning contracts you sell, separate services due for billing from renewals and unpaid instalments. Check each recurring draft before issuing the invoice.",
+    "products": "Distinguish a service from merchandise for resale and equipment you use in the workshop. Set the unit, packaging and price basis including or excluding VAT so everyone quotes the right item.",
+    "assets": "Trace a machine from its purchase invoice to year-end closing. Review the original cost and depreciation schedule with your accountant, then check the proposed charge for the period.",
+    "crm": "Record the need and decision maker before creating a customer account. Use the opportunity board to find enquiries with no next action. Check for an existing customer when converting a lead to a quote.",
+    "activity": "Find work awaiting a decision in a separate list from events, invitations and incoming documents. Open the source record and check who can act. Being assigned a request does not automatically grant approval rights.",
+    "reports": "Compare sales and margins by activity or team. To explain a difference, use Data Canvas to connect customers, items and invoices that your role allows you to see.",
+    "referrals": "Know someone who wants to try Agent71? Find your personal link or code in Referrals and follow registrations attributed to you. Beta access and commission eligibility have separate conditions."
+  },
+  "areaIntro": {
+    "commercial": "Trace what you promised the customer from the first call to the accepted quote. Before billing, check what has shipped, what is still due for delivery and how much the customer has paid.",
+    "operations": "Start with a delivery at the warehouse. Count what arrived, check available lots for the workshop and prepare dispatch. If a customer refuses a parcel, review that stop with the driver.",
+    "finance": "Follow each receipt back to the invoice and bank statement. Gather the documents your accountant needs to explain a balance, review entries and check the tax file.",
+    "people": "A leave request changes warehouse coverage. Find the open shift, check who can pick up pending requests and publish the revised week. Use reviewed attendance to prepare pay.",
+    "partners": "Find a company on Agent71 Network, agree to connect and share a specific document. Each business keeps control of its own records. Your accounting firm works under a separate mandate.",
+    "workspace": "Start the day with the deadlines and decisions that need you. Find the current document and the colleague responsible for approval. Keep personal reminders in My Day."
+  },
+  "draftAction": "Prepare email",
+  "draftNote": "Review and send the draft in your email app. If it doesn’t open, copy the request and email it to contact@agent71.ma."
 }

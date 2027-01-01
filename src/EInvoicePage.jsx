@@ -6,6 +6,7 @@ import { ScreenStory } from './ProductCapture'
 import './pages.css'
 
 const sources = [
+  ['financeLaw','https://www.finances.gov.ma/Publication/dgi/2026/mesures-ficales-LF2027.PDF#page=21'],
   ['cgi', 'https://maroc.ma/fr/actualites/la-dgi-publie-ledition-2026-du-code-general-des-impots'],
   ['trust', 'https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2023-03/loi%2043-20.pdf'],
 ]
@@ -48,7 +49,7 @@ export default function EInvoicePage() {
           {sources.map(([key, url]) => <a key={key} href={url}>{t[key]}<ArrowRight aria-hidden="true" /></a>)}
         </div>
       </section>
-      <aside className="guide-band measure"><span>{t.ei}</span><a className="action-link" href="/contact.html?family=commercial">{t.demo}<ArrowRight/></a></aside>
+      <aside className="guide-band measure"><span>{t.ei}</span><a className="action-link" href="/contact?family=commercial">{t.demo}<ArrowRight/></a></aside>
     </main>
     <InfoFooter />
   </div>

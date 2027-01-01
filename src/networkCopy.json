@@ -1,0 +1,296 @@
+{
+  "fr": {
+    "title": [
+      "Un devis partagé.",
+      "Deux espaces privés."
+    ],
+    "intro": "Trouvez un partenaire au Maroc, négociez une quantité et gardez la version acceptée. Chaque entreprise garde la main sur ses données.",
+    "try": "Essayer l’échange",
+    "sample": "Exemple fictif · Aucun envoi réel",
+    "question": "Le riad change d’avis. Quel devis fait foi ?",
+    "stages": [
+      "Réception",
+      "Modification",
+      "Nouvelle offre",
+      "Accord",
+      "Commandes"
+    ],
+    "story": [
+      "L’atelier envoie au riad un devis pour 24 vases à 100 DH pièce. Le destinataire reçoit une copie fixe. Il peut encore discuter les quantités.",
+      "Le riad ajuste ses besoins. Choisissez la quantité à demander. L’original reste intact pendant que l’atelier étudie la demande.",
+      "L’atelier vérifie le stock et adresse la version 2. Comparez le nouveau total à la première offre avant de répondre.",
+      "Le riad accepte la version 2. L’accord porte sur cette quantité et ce montant. Les deux équipes peuvent aussi s’arrêter ici.",
+      "Dans cet exemple, le vendeur autorise la conversion, l’acheteur associe ses articles et les validations sont réunies. La vente et l’achat se retrouvent dans deux commandes liées. La livraison et le paiement restent à traiter."
+    ],
+    "actions": [
+      "Demander un changement",
+      "Envoyer la demande",
+      "Accepter la version 2",
+      "Voir les commandes liées",
+      "Rejouer"
+    ],
+    "sheet": [
+      "Devis",
+      "Vases en céramique",
+      "Quantité souhaitée",
+      "Total",
+      "Accepté",
+      "Commande client",
+      "Commande fournisseur",
+      "Quantité",
+      "Prix unitaire",
+      "Version initiale"
+    ],
+    "walkTitle": "Du premier contact au document partagé",
+    "walk": [
+      [
+        "Retrouver la bonne entreprise",
+        "L’entreprise choisit sa visibilité. Cherchez par nom, ICE ou code Agent71 et vérifiez l’identité avant l’invitation. Votre partenaire doit accepter la relation."
+      ],
+      [
+        "Relier les deux dossiers",
+        "Une fois connectés, associez le partenaire à votre fiche client, fournisseur ou aux deux. La liste donne accès aux documents échangés et à la conversation autorisée."
+      ],
+      [
+        "Poser une question au bon endroit",
+        "Utilisez le fil partenaire pour évoquer la quantité. Gardez les discussions sur votre marge dans le groupe interne. Un message ne vaut pas acceptation du devis."
+      ]
+    ],
+    "scope": "Les échanges entre partenaires nécessitent l’activation de Network. L’accès aux annonces, à la messagerie et aux appels dépend de l’offre, des options de la bêta fermée et des droits de chaque équipe.",
+    "business": "Au-delà du devis",
+    "examples": [
+      [
+        "Achats",
+        "500 cartons à Fès",
+        "Publiez le format, le lieu et le délai. Comparez les réponses privées, puis soumettez le fournisseur retenu à votre circuit d’achat."
+      ],
+      [
+        "Transport",
+        "4 palettes au retour",
+        "Un transporteur signale de la place de Tanger à Rabat. Demandez-en une partie et précisez la date. Les partenaires confirment encore les conditions du trajet."
+      ],
+      [
+        "Services",
+        "Une mission de trois jours",
+        "Précisez le lieu et les dates de pose. Examinez les candidatures reçues avant de confier le travail à un prestataire."
+      ]
+    ],
+    "privacy": "Qui voit quoi ?",
+    "questions": [
+      [
+        "Un partenaire peut-il consulter nos comptes ?",
+        "La connexion donne accès aux échanges autorisés. Vos autres clients, vos coûts et vos écritures restent dans votre espace. Vous pouvez retirer la relation. Les copies déjà reçues restent chez leur destinataire."
+      ],
+      [
+        "Le client doit-il rejoindre mon équipe ?",
+        "Les entreprises connectées utilisent chacune leur espace. Pour une transaction ponctuelle, un accès destinataire limité peut suffire si le document et votre offre le permettent. Vérifiez les actions disponibles avant de le transmettre."
+      ],
+      [
+        "Une facture reçue est-elle comptabilisée automatiquement ?",
+        "Elle arrive dans la boîte de réception. Vérifiez le fournisseur, rapprochez les lignes de votre catalogue et contrôlez les montants avant toute validation comptable."
+      ],
+      [
+        "Comment donner un accès à mon cabinet ?",
+        "Un mandat distinct fixe le périmètre, la durée et les tâches autorisées du cabinet agréé dans Agent71. Vous pouvez révoquer le mandat sans modifier les relations commerciales."
+      ]
+    ],
+    "close": "Quel document échangez-vous le plus ?",
+    "closing": "Choisissez un devis ou une facture pour la démo. Nous montrerons ce que voit chaque entreprise sur un exemple fictif."
+  },
+  "en": {
+    "title": [
+      "One shared quote.",
+      "Two private workspaces."
+    ],
+    "intro": "Find a partner in Morocco, agree on a quantity and keep the exact quote both sides approved. Each company controls its own records.",
+    "try": "Try the exchange",
+    "sample": "Sample data · Nothing is sent",
+    "question": "The riad changes the quantity. Which quote counts?",
+    "stages": [
+      "Received",
+      "Change",
+      "Revision",
+      "Agreement",
+      "Orders"
+    ],
+    "story": [
+      "The workshop sends a quote for 24 vases at MAD 100 each. The riad receives a fixed copy and can still ask to change the quantity.",
+      "The riad revises its needs. Pick a new quantity to request. The original stays intact while the workshop reviews the change.",
+      "The workshop checks stock and sends version 2. Compare the new total with the first offer before replying.",
+      "The riad accepts version 2. That specific quantity and price are now agreed. Both teams can stop here.",
+      "In this example, the seller allows conversion, the buyer matches the items and the required approvals are in place. Each business gets its own linked order. Delivery and payment are still pending."
+    ],
+    "actions": [
+      "Request a change",
+      "Send request",
+      "Accept version 2",
+      "View linked orders",
+      "Start again"
+    ],
+    "sheet": [
+      "Quote",
+      "Ceramic vases",
+      "Requested quantity",
+      "Total",
+      "Accepted",
+      "Sales order",
+      "Purchase order",
+      "Quantity",
+      "Unit price",
+      "Original quote"
+    ],
+    "walkTitle": "From first contact to shared document",
+    "walk": [
+      [
+        "Identify the right company",
+        "Each business chooses whether to appear in the directory. Search by name, ICE or Agent71 code. Check the company before inviting it. Your partner must accept the connection."
+      ],
+      [
+        "Match the partner to your records",
+        "Link the partner to a customer, a supplier or both in your own workspace. From the partner list, open shared documents or an authorised conversation."
+      ],
+      [
+        "Choose who sees the question",
+        "Discuss the quantity in the partner thread. Keep questions about your margin in the internal group. A chat reply does not formally accept a quote."
+      ]
+    ],
+    "scope": "Partner exchange requires Network access. Listings, messaging and calls depend on the plan, closed beta settings and each team’s permissions.",
+    "business": "Beyond the quote",
+    "examples": [
+      [
+        "Purchasing",
+        "500 boxes in Fez",
+        "Post the size, location and deadline. Compare private replies, then put your preferred supplier through your purchasing checks."
+      ],
+      [
+        "Transport",
+        "Room for four pallets",
+        "A carrier lists space on the return trip from Tangier to Rabat. Request part of that capacity for a date. Both partners still confirm the trip terms."
+      ],
+      [
+        "Services",
+        "A three-day installation",
+        "List the site and dates, then review the applications before choosing a contractor for the job."
+      ]
+    ],
+    "privacy": "Who can see what?",
+    "questions": [
+      [
+        "Can a partner see our accounts?",
+        "Partners can access authorised exchanges. Your other customers, costs and ledger stay in your workspace. You can remove the connection. Copies already received stay with the recipient."
+      ],
+      [
+        "Does my buyer need to join my team?",
+        "Connected companies each use their own workspace. For a single transaction, limited recipient access may be enough if the document and plan support it. Check which replies are enabled before sharing."
+      ],
+      [
+        "Does an incoming invoice post automatically?",
+        "It lands in the inbox. Check the supplier, match the lines with your own catalogue and review the totals before posting anything."
+      ],
+      [
+        "How can I involve my accountant?",
+        "A separate mandate defines which files an approved practice can work on, for how long and with which permissions. You can revoke it independently of commercial relationships."
+      ]
+    ],
+    "close": "Which document do you send most often?",
+    "closing": "Choose a quote or an invoice for the demo. We’ll use sample data to show you what each company sees."
+  },
+  "ar": {
+    "title": [
+      "عرض سعر مشترك.",
+      "لكل شركة مساحتها."
+    ],
+    "intro": "اعثر على شريك في المغرب واتفق معه على الكمية واحتفظ بالنسخة المقبولة من العرض. تتحكّم كل شركة في بياناتها.",
+    "try": "جرّب التبادل",
+    "sample": "مثال افتراضي من دون إرسال فعلي",
+    "question": "غيّر الرياض طلبه. ما العرض المعتمد؟",
+    "stages": [
+      "الاستلام",
+      "التعديل",
+      "عرض جديد",
+      "الموافقة",
+      "الطلبيات"
+    ],
+    "story": [
+      "ترسل الورشة عرضاً يضم 24 مزهرية بثمن 100 درهم للقطعة. يتسلّم الرياض نسخة ثابتة ويمكنه طلب تعديل الكمية.",
+      "تغيّرت حاجة الرياض. اختر الكمية المطلوبة. يظلّ العرض الأصلي كما هو بينما تراجع الورشة الطلب.",
+      "تتحقّق الورشة من المخزون وترسل النسخة الثانية. قارن المبلغ الجديد بالأول قبل الرد.",
+      "يقبل الرياض النسخة الثانية بالكمية والمبلغ المحدّدين فيها. يمكن للطرفين الاكتفاء بهذا الاتفاق.",
+      "في هذا المثال أذن البائع بالتحويل وطابق المشتري الأصناف واكتملت الموافقات اللازمة. لكل شركة طلبية مرتبطة بالأخرى. تبقى مرحلتا التسليم والأداء."
+    ],
+    "actions": [
+      "طلب تعديل",
+      "إرسال الطلب",
+      "قبول النسخة الثانية",
+      "عرض الطلبيات المرتبطة",
+      "إعادة التجربة"
+    ],
+    "sheet": [
+      "عرض سعر",
+      "مزهريات خزفية",
+      "الكمية المطلوبة",
+      "المجموع",
+      "مقبول",
+      "طلبية العميل",
+      "طلبية المورّد",
+      "الكمية",
+      "ثمن الوحدة",
+      "العرض الأصلي"
+    ],
+    "walkTitle": "من التعارف إلى تبادل المستندات",
+    "walk": [
+      [
+        "تحديد الشركة المناسبة",
+        "تختار كل شركة الظهور في الدليل. ابحث بالاسم أو المعرّف الموحد للمقاولة أو رمز Agent71. تحقّق من الهوية قبل الدعوة وانتظر قبول الطرف الآخر."
+      ],
+      [
+        "ربط الشريك بسجلاتك",
+        "اربط الشريك ببطاقة العميل أو المورّد أو بكليهما في مساحتك. افتح المستندات المشتركة أو المحادثة المأذون بها من قائمة الشركاء."
+      ],
+      [
+        "اختيار من يرى السؤال",
+        "ناقش الكمية مع الشريك واترك أسئلة هامش الربح في مجموعة الفريق الداخلية. الرد في المحادثة لا يعني قبول عرض السعر رسمياً."
+      ]
+    ],
+    "scope": "يتطلّب التبادل بين الشركاء تفعيل Network. يعتمد الوصول إلى الإعلانات والرسائل والمكالمات على الباقة وإعدادات التجربة المغلقة وصلاحيات الفريق.",
+    "business": "أبعد من عرض السعر",
+    "examples": [
+      [
+        "المشتريات",
+        "500 صندوق في فاس",
+        "انشر المقاسات والموقع والمهلة. قارن الردود الخاصة ثم اعرض المورّد الذي اخترته على مسار اعتماد المشتريات."
+      ],
+      [
+        "النقل",
+        "مكان لأربع منصات",
+        "يعرض ناقل سعة متاحة عند العودة من طنجة إلى الرباط. اطلب جزءاً منها وحدّد التاريخ. يؤكّد الطرفان شروط الرحلة."
+      ],
+      [
+        "الخدمات",
+        "تركيب في ثلاثة أيام",
+        "حدّد موقع التركيب وتواريخه، ثم راجع الترشيحات قبل إسناد المهمة إلى مقدّم الخدمة."
+      ]
+    ],
+    "privacy": "من يرى ماذا؟",
+    "questions": [
+      [
+        "هل يطّلع الشريك على حساباتنا؟",
+        "يصل الشريك إلى التبادلات المصرّح بها. تظل بيانات العملاء الآخرين والتكاليف والقيود في مساحتك. يمكنك إنهاء الربط، وتبقى النسخ المستلمة لدى المستلم."
+      ],
+      [
+        "هل يحتاج العميل إلى الانضمام لفريقي؟",
+        "تستخدم كل شركة مرتبطة مساحتها الخاصة. قد يكفي وصول محدود للمستلم لمعاملة واحدة حسب المستند والباقة. راجع الردود المتاحة قبل المشاركة."
+      ],
+      [
+        "هل تُسجَّل الفاتورة الواردة محاسبياً بشكل آلي؟",
+        "تصل إلى صندوق الوارد. تحقّق من المورّد وطابق السطور مع أصنافك وراجع المبالغ قبل أي اعتماد محاسبي."
+      ],
+      [
+        "كيف أمنح مكتب المحاسبة صلاحية الوصول؟",
+        "يحدّد تفويض مستقل الملفات والمدة والمهام المسموح بها للمكتب المعتمد داخل Agent71. يمكنك إلغاء التفويض من دون تغيير علاقاتك التجارية."
+      ]
+    ],
+    "close": "ما المستند الذي تتبادله أكثر؟",
+    "closing": "اختر عرض سعر أو فاتورة للعرض التوضيحي. سنستعمل بيانات افتراضية لشرح ما تراه كل شركة."
+  }
+}

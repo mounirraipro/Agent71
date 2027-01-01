@@ -1,0 +1,164 @@
+{
+  "fr": {
+    "sample": "Simulation · Données fictives",
+    "pick": "Que voulez-vous vérifier ?",
+    "commercial": [
+      "Combien de chaises reste-t-il à livrer ?",
+      "Un riad commande douze chaises. Modifiez la quantité du premier bon de livraison pour préparer le second passage.",
+      "Chaises livrées",
+      "Reste à livrer",
+      "Le solde reste sur la commande. Prévenez le client et vérifiez le stock avant de promettre une autre date.",
+      "Les douze chaises ont été remises. Vérifiez les factures liées avant de demander le règlement."
+    ],
+    "operations": [
+      "Le fournisseur a facturé 50 cartons. Combien en avez-vous reçus ?",
+      "Comptez les cartons arrivés au dépôt. Comparez le bon de réception à la facture avant de la valider.",
+      "Cartons reçus",
+      "Cartons à justifier",
+      "Recherchez une seconde réception ou demandez une correction au fournisseur. Un écart de quantité mérite un contrôle avant validation.",
+      "Les quantités concordent. Comparez aussi les références, les prix et les taxes à la commande."
+    ],
+    "finance": [
+      "Que doit encore l’hôtel à la boulangerie ?",
+      "240 croissants à 8 DH TTC donnent une facture de 1 920 DH. Affectez tout ou partie des virements à cette facture.",
+      "Montant affecté",
+      "Solde client",
+      "La facture reste ouverte pour le solde. Relancez le client sur ce montant en tenant compte de l’échéance.",
+      "La facture est soldée. Le rapprochement avec le relevé bancaire reste un contrôle distinct."
+    ],
+    "people": [
+      "Qui ouvre la boutique samedi ?",
+      "Il faut six personnes à l’ouverture. Après les demandes de congé, ajustez l’effectif disponible avant de publier la semaine.",
+      "Personnes disponibles",
+      "Postes à couvrir",
+      "Repérez les horaires concernés et cherchez un remplacement. Publiez la version revue pour toute l’équipe.",
+      "Le nombre prévu est atteint. Vérifiez la présence d’un responsable et communiquez les horaires."
+    ],
+    "partners": [
+      "Quelle place reste-t-il dans le camion ?",
+      "Un transporteur propose quatre emplacements pour le trajet retour. Choisissez le nombre de palettes convenu avec un premier partenaire.",
+      "Palettes convenues",
+      "Places restantes",
+      "Le reste peut faire l’objet d’une autre proposition. Vérifiez le gabarit et le point de chargement avant tout engagement.",
+      "Les quatre places sont prises. Confirmez les horaires et le chargement avec le transporteur."
+    ],
+    "workspace": [
+      "Un dirham peut-il changer le circuit d’achat ?",
+      "Cette entreprise exige l’accord de la direction au-delà de 30 000 DH HT. Modifiez le montant pour tester cette règle interne fictive. Ce type de circuit nécessite une configuration Apex éligible.",
+      "Achat HT",
+      "Décision requise",
+      "Le seuil n’est pas dépassé. La demande suit le circuit habituel.",
+      "Le montant dépasse le seuil. La direction reçoit la demande et peut demander une correction.",
+      "Circuit habituel",
+      "Direction"
+    ]
+  },
+  "en": {
+    "sample": "Simulation · Sample data",
+    "pick": "What would you like to check?",
+    "commercial": [
+      "How many chairs still need delivery?",
+      "A riad orders twelve chairs. Change the first delivery note to see what the driver needs to take on the next trip.",
+      "Chairs delivered",
+      "Still to deliver",
+      "The open quantity stays on the order. Check stock and agree a second date with the customer.",
+      "All twelve chairs have arrived. Check the linked invoices before asking for payment."
+    ],
+    "operations": [
+      "The supplier billed 50 boxes. How many arrived?",
+      "Count the boxes at the warehouse. Match the goods receipt to the supplier invoice before approving it.",
+      "Boxes received",
+      "Boxes to account for",
+      "Look for a second receipt or ask the supplier to correct the invoice. Resolve the quantity gap before approval.",
+      "The quantities match. Check the item codes, prices and taxes against the purchase order too."
+    ],
+    "finance": [
+      "How much does the hotel still owe the bakery?",
+      "At MAD 8 each including VAT, 240 croissants make a MAD 1,920 invoice. Apply some or all of the transfers to this invoice.",
+      "Amount applied",
+      "Customer balance",
+      "The balance stays open. Use this amount and the due date to prepare your follow-up.",
+      "This invoice is settled. Reconciling the payments with the bank statement is a separate check."
+    ],
+    "people": [
+      "Who opens the shop on Saturday?",
+      "Six people are needed for opening. Adjust the available headcount after leave requests, before publishing the week.",
+      "People available",
+      "Shifts to cover",
+      "Check the affected hours and arrange cover. Publish the revised schedule for the team.",
+      "All shifts are covered. Confirm a supervisor is present and share the opening schedule."
+    ],
+    "partners": [
+      "How much room is left on the truck?",
+      "A carrier offers four pallet spaces on the way back. Choose the number agreed with the first partner.",
+      "Pallets agreed",
+      "Spaces remaining",
+      "The remaining space can be offered to another partner. Confirm dimensions and the pickup point before committing.",
+      "All four spaces are taken. Confirm loading arrangements and timing with the carrier."
+    ],
+    "workspace": [
+      "Can one dirham change who signs off?",
+      "This company needs a director’s decision above MAD 30,000 before VAT. Change the amount to test this fictional company rule. This workflow requires an eligible Apex setup.",
+      "Purchase before VAT",
+      "Decision owner",
+      "The amount is within the threshold. The normal purchasing route applies.",
+      "The amount exceeds the threshold. A director reviews the request and can send it back for correction.",
+      "Standard route",
+      "Director"
+    ]
+  },
+  "ar": {
+    "sample": "محاكاة ببيانات افتراضية",
+    "pick": "ما الذي تريد التحقّق منه؟",
+    "commercial": [
+      "كم كرسيّاً بقي للتسليم؟",
+      "طلب رياض اثني عشر كرسياً. غيّر الكمية في سند التسليم الأوّل لمعرفة ما سيحمله السائق في الجولة التالية.",
+      "الكراسي المسلّمة",
+      "المتبقّي للتسليم",
+      "تظلّ الكمية المتبقّية في الطلبية. تحقّق من المخزون واتفق مع العميل على الموعد الثاني.",
+      "تسلّم العميل الكراسي الاثني عشر. راجع الفواتير المرتبطة قبل طلب الأداء."
+    ],
+    "operations": [
+      "المورّد فوتر 50 صندوقاً. كم استلمت؟",
+      "عُدّ الصناديق التي وصلت إلى المخزن وقارن سند الاستلام بفاتورة المورّد قبل اعتمادها.",
+      "الصناديق المستلمة",
+      "صناديق تحتاج إلى توضيح",
+      "ابحث عن سند استلام ثانٍ أو اطلب من المورّد تصحيح الفاتورة. عالج فرق الكمية قبل الاعتماد.",
+      "الكميات متطابقة. قارن أيضاً رموز الأصناف والأسعار والضرائب بالطلبية."
+    ],
+    "finance": [
+      "كم بقي على الفندق أداؤه للمخبزة؟",
+      "240 قطعة كرواسون بسعر 8 دراهم شاملة الضريبة تعطي فاتورة بقيمة 1,920 درهماً. خصّص لها مبلغاً من التحويلات.",
+      "المبلغ المخصّص",
+      "رصيد العميل",
+      "يبقى الرصيد مستحقاً. اعتمد المبلغ المتبقّي وتاريخ الاستحقاق عند التذكير بالأداء.",
+      "سُدّدت الفاتورة. تبقى مطابقة الأداء مع كشف الحساب البنكي خطوة مستقلة."
+    ],
+    "people": [
+      "من يفتح المتجر يوم السبت؟",
+      "يحتاج المتجر إلى ستة أشخاص عند الفتح. عدّل عدد المتاحين بعد طلبات الإجازة قبل نشر جدول الأسبوع.",
+      "الأشخاص المتاحون",
+      "مناوبات تحتاج إلى تغطية",
+      "حدّد الساعات المعنية وابحث عن بديل. انشر الجدول المعدّل لجميع أفراد الفريق.",
+      "اكتمل العدد. تحقّق من حضور مسؤول وشارك مواعيد العمل."
+    ],
+    "partners": [
+      "كم بقي من سعة الشاحنة؟",
+      "يعرض ناقل أربع أماكن للمنصات في رحلة العودة. اختر عدد المنصات المتّفق عليه مع الشريك الأول.",
+      "المنصات المتّفق عليها",
+      "الأماكن المتبقّية",
+      "يمكن عرض السعة المتبقّية على شريك آخر. تحقّق من الأبعاد ونقطة التحميل قبل الالتزام.",
+      "حُجزت الأماكن الأربعة. أكّد مواعيد التحميل وترتيباته مع الناقل."
+    ],
+    "workspace": [
+      "هل يغيّر درهم واحد مسار الموافقة؟",
+      "تشترط هذه الشركة موافقة الإدارة عند تجاوز 30,000 درهم قبل الضريبة. غيّر المبلغ لاختبار هذه القاعدة الداخلية الافتراضية. يتطلب هذا المسار إعدادات مؤهّلة في باقة Apex.",
+      "المبلغ قبل الضريبة",
+      "جهة القرار",
+      "لم يتجاوز المبلغ الحدّ. يتّبع الطلب مسار الشراء العادي.",
+      "تمّ تجاوز الحدّ. تراجع الإدارة الطلب ويمكنها إعادته للتصحيح.",
+      "المسار العادي",
+      "الإدارة"
+    ]
+  }
+}

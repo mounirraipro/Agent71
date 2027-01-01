@@ -1,4 +1,5 @@
-import { pages, pageMeta } from './routes'
+import { Check } from 'lucide-react'
+import { pageMeta } from './metadata'
 import { createContext, useContext, useLayoutEffect, useState } from 'react'
 import { useInitialFragment } from './useInitialFragment'
 import fr from './fr.json'
@@ -18,35 +19,25 @@ function preferredLanguage() {
   return 'fr'
 }
 
-const metadata = {
-  'contact.html': ['contactMeta', 'contactDesc'],
-  'solutions.html': ['solutionsMeta', 'solutionsDesc'],
-  'network.html': ['networkMeta', 'networkDesc'],
-  'index.html': ['homeMeta', 'homeIntro'],
-  'pricing.html': ['pricingMeta', 'pricingDesc'],
-  'start.html': ['scopeMeta', 'scopeIntro'],
-  'einvoicing.html': ['eiMeta', 'eiDesc'],
-  'terms.html': ['termsMeta', 'termsDesc'],
-  'privacy.html': ['privacyMeta', 'privacyDesc'],
-}
-
-export function I18nProvider({ children }) {
-  const [language, setLanguage] = useState(preferredLanguage)
+export function I18nProvider({ children, route, article }) {
+  const [language, update] = useState('fr')
   const t = messages[language]
-
+  useLayoutEffect(() => { update(preferredLanguage()) }, [])
+  function setLanguage(code) {
+    update(code)
+    try { localStorage.setItem(storageKey, code) } catch { /* Optional preference. */ }
+  }
   useLayoutEffect(() => {
     document.documentElement.lang = language
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
-    const [title, description] = metadata[location.pathname.split('/').pop()] || metadata['index.html']
-    const meta = pageMeta(pages[location.pathname],t)
-    document.title = meta ? meta[0]+' | Agent71' : t[title]
-    document.querySelector('meta[name="description"]').content = meta?.[1] ?? t[description]
-    try { localStorage.setItem(storageKey, language) } catch { /* Optional preference. */ }
-  }, [language, t])
+    const [title, description] = pageMeta(route, t, article)
+    document.title = title
+    document.querySelector('meta[name="description"]').content = description
+  }, [language, t, route, article])
 
   useInitialFragment()
 
-  return <I18nContext.Provider value={{ language, setLanguage, t }}>{children}</I18nContext.Provider>
+  return <I18nContext.Provider value={{ language, setLanguage, t, route }}>{children}</I18nContext.Provider>
 }
 
 export function useI18n() {
@@ -59,7 +50,7 @@ export function LanguageSwitcher() {
     {Object.entries(languageNames).map(([code, name]) => (
       <button type="button" key={code} lang={code} aria-label={name} title={name}
         aria-pressed={code === language} onClick={() => setLanguage(code)}>
-        {code === 'ar' ? name : code.toUpperCase()}
+        <span dir="auto">{name}</span>{code === language && <Check size={16} aria-hidden="true"/>}
       </button>
     ))}
   </div>

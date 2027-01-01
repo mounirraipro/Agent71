@@ -49,7 +49,7 @@ export function Tour({ step }) {
             play(!playing)
           }}>{playing ? <Pause/> : <Play/>}</button>
           <button type="button" disabled={index === 0} aria-label={t.prev} onClick={() => {select(index-1);play(false)}}><ArrowLeft /></button>
-          {index < views.length-1 ? <button type="button" className="action-link" onClick={() => {select(index+1);play(false)}}>{t.next}<ArrowRight/></button> : step === undefined ? <a className="action-link" href="/features.html" onClick={()=>dialog.current.close()}>{t.modules}<ArrowRight/></a> : <a className="action-link" href="/simulation.html">{t.tryNow}<ArrowRight/></a>}
+          {index < views.length-1 ? <button type="button" className="action-link" onClick={() => {select(index+1);play(false)}}>{t.next}<ArrowRight/></button> : step === undefined ? <a className="action-link" href="/features" onClick={()=>dialog.current.close()}>{t.modules}<ArrowRight/></a> : <a className="action-link" href="/simulation">{t.tryNow}<ArrowRight/></a>}
         </footer>
       </div>
     </dialog>
@@ -63,7 +63,7 @@ export function Workflow() {
     <div className="measure">
       <header>
         <p className="kicker">{t.teamLabel}</p>
-        <h2>{t.orderStory[0]} <em>{t.orderStory[1]}</em></h2>
+        <h2>{t.orderStory[0]} <em>{t.orderStory[1]}</em></h2><p className="order-lead">{t.orderLead}</p>
       </header>
       <div className="rooms" style={{'--room':active}}>
         <img src="/art/passage.webp" alt="" loading="lazy" width="2061" height="763" />
@@ -81,7 +81,7 @@ export function Workflow() {
             <h3>{t.orderCaptions[active][0]}</h3>
             <p>{t.orderCaptions[active][1]}</p>
           </div>
-          <div className="workshop-links"><Tour step={active}/><a className="text-link" href="/simulation.html">{t.tryNow}<ArrowRight/></a></div>
+          <div className="workshop-links"><Tour step={active}/><a className="text-link" href="/simulation">{t.tryNow}<ArrowRight/></a></div>
         </div>
         <button type="button" aria-label={t.next} onClick={() => select((active+1)%3)}><ArrowRight/></button>
       </div>
@@ -92,15 +92,13 @@ export function Workflow() {
 export function Harbor() {
   const { t } = useI18n()
   return <section className="harbor" id="network">
-    <div className="night">
-      <img src="/art/port.webp" loading="lazy" width="2022" height="778" alt=""/>
-      <Connection/>
-    </div>
-    <div className="night-copy" data-reveal>
+    <div className="harbor-copy" data-reveal>
       <p className="kicker" dir="ltr">Agent71 Network</p>
       <h2>{t.harborTitle[0]} <em>{t.harborTitle[1]}</em></h2>
       <p>{t.harborCopy}</p>
-      <a className="watch" href="/network.html">{t.networkMore}<ArrowRight size={18}/></a>
+      <a className="text-link" href="/network">{t.networkMore}<ArrowRight size={18}/></a>
     </div>
+    <Connection/>
+    <small>{t.networkAvailability}</small>
   </section>
 }

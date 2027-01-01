@@ -1,0 +1,160 @@
+/* Navigation is shared by all pages. Keep positioning relative to the bar
+   so the wider panels stay inside both edges of the viewport in either direction. */
+.public-header {
+  position:absolute; inset:0 0 auto; z-index:10; padding-top:14px;
+  --nav-edge:#152c4519;
+  --nav-shadow:0 18px 42px -12px #10253f29, 0 4px 12px #10253f08;
+  --rollover:#eff4f7;
+}
+.nav-shade {
+  position:absolute; inset:0 0 auto; height:100dvh;
+  background:linear-gradient(to bottom,#182f430a,#182f431c);
+  -webkit-backdrop-filter:blur(5px); backdrop-filter:blur(6px);
+  animation:nav-fade .22s ease-out;
+}
+@keyframes nav-fade { from { opacity:0 } }
+.public-bar,.public-nav,.header-end,.nav-page,.drop,.drop>button,.brand-home {
+  display:flex; align-items:center;
+}
+.public-bar {
+  width:min(92%,1232px); min-height:68px; margin:auto; justify-content:space-between; position:relative;
+  gap:16px; padding:10px 12px; padding-inline-start:24px;
+  border:1px solid var(--nav-edge); border-radius:22px; background:rgb(255 255 255 / 94%);
+  box-shadow:0 4px 12px #172b4406,0 1px 2px #172b4405;
+  font-size:14px; font-weight:600; letter-spacing:-.018em;
+}
+.brand-home { min-height:44px; border-radius:10px }
+.brand-home .agent71-lockup { gap:4px; font-size:23px; font-weight:740; white-space:nowrap }
+.brand-home .agent71-lockup>span:last-child { letter-spacing:-.057em }
+.brand-fold { display:block; position:relative; width:42px; margin-left:-4px; transform-origin:50% 77% }
+.brand-fold img { width:100%; margin:0 }
+.brand-fold:before,.brand-fold:after {
+  content:""; position:absolute; inset:0; pointer-events:none; mask:url(/studio/fold.webp) center/contain no-repeat;
+  background:linear-gradient(107deg,transparent 37%,#ffffff20 43%,#ffffffb8 50%,#ffffff20 57%,transparent 63%) 110% 50% / 310% 100% no-repeat;
+}
+@media(prefers-reduced-motion:no-preference) {
+  .brand-fold { animation:fold-settle .88s cubic-bezier(.18,.72,.2,1) both; transition:transform .45s cubic-bezier(.2,.8,.2,1) }
+  .brand-fold:before { animation:fold-light 1.16s .32s ease-in-out }
+  .brand-home:is(:hover,:focus-visible) .brand-fold { transform:translateY(-1px) rotate(-3deg) }
+  .brand-home:is(:hover,:focus-visible) .brand-fold:after { animation:fold-light .92s ease-in-out }
+  @keyframes fold-settle { from { opacity:.2; scale:.86; rotate:-7deg } 65% { opacity:1; scale:1.025; rotate:1deg } to { scale:1; rotate:0deg } }
+  @keyframes fold-light { to { background-position:-10% 50% } }
+}
+.public-nav { gap:clamp(3px,1.1vw,18px); margin-inline-start:3% }
+.header-end { gap:14px }
+.public-bar :focus-visible { outline:2px solid var(--ocean); outline-offset:2px }
+.public-nav>.drop,.public-nav>.nav-page,.drop-lang>button { border-radius:12px; transition:background-color .2s,color .2s }
+.nav-page,.drop>button { min-height:42px; letter-spacing:inherit; white-space:nowrap; padding-inline:12px; border-radius:10px }
+.drop>button { justify-content:center; gap:7px }
+.drop>button .lucide-chevron-down { transition:transform .24s; stroke-width:2.2; color:#556370 }
+.drop>button[aria-expanded=true] .lucide-chevron-down { transform:rotate(180deg); color:inherit }
+.nav-page+button { padding:0; min-width:32px; margin-inline-end:2px }
+.drop .nav-page { padding-inline-end:0 }
+.public-nav .current,.public-nav>a[aria-current] { color:var(--ocean) }
+.public-nav>:is(.drop,.nav-page):hover,.public-nav>.drop:has([aria-expanded=true]),.drop-lang>button:is(:hover,[aria-expanded=true]) { background:var(--rollover) }
+.public-nav .drop:has([aria-expanded=true])> :is(.nav-page,button) { color:var(--ocean) }
+.drop .nav-page:hover,.public-nav>.nav-page:hover { color:var(--ocean) }
+.nav-page+button:hover { background:#142d4c0c }
+.header-demo,.mobile-demo { border-radius:13px; gap:12px; min-height:44px; padding:0 19px; font-size:14px; font-weight:630; white-space:nowrap }
+.public-header .action-link:hover { background:#133753 }
+.public-header .action-link:hover svg { transform:translate(2px,-2px) }
+.mobile-demo,.public-toggle { display:none }
+.drop-list,.public-nav.expanded {
+  background:#fff; color:var(--ink); border:1px solid var(--nav-edge); border-radius:21px;
+  box-shadow:var(--nav-shadow); max-height:calc(100dvh - var(--nav) - 16px); overflow-y:auto;
+  overscroll-behavior:contain; animation:nav-open .26s cubic-bezier(.2,.75,.25,1);
+}
+@keyframes nav-open { from { opacity:0; transform:translateY(-6px) scale(.989) } }
+.drop-list { position:absolute; top:calc(100% + 9px); display:grid; align-items:start; padding:14px; gap:8px; transform-origin:50% 0 }
+#menu-erp { inset-inline:0; margin:auto; width:min(750px,100%); grid-template-columns:1.2fr 1.1fr .96fr }
+#menu-teams { inset-inline:0; margin:auto; width:min(624px,100%); grid-template-columns:repeat(2,minmax(0,1fr)) }
+#menu-resources { inset-inline-end:9%; width:min(610px,100%); grid-template-columns:1.16fr 1fr }
+.menu-column { min-width:0; display:grid; gap:1px; padding:4px }
+.menu-column strong,.menu-trial small {
+  display:block; font-size:11px; text-transform:uppercase; letter-spacing:.085em; color:#5a6571; font-weight:670;
+}
+.menu-column strong { padding:8px 12px 10px }
+.menu-link {
+  display:flex; align-items:center; gap:12px; border-radius:13px; min-height:52px; padding:9px 11px;
+  font-size:14px; font-weight:620; line-height:1.4; letter-spacing:-.018em;
+}
+.tone-blue { --tile:#e9f3ff; --tone:#075bb5 }
+.tone-green { --tile:#e2f6ee; --tone:#037451 }
+.tone-gold { --tile:#fff2d9; --tone:#965907 }
+.tone-slate { --tile:#edf0f4; --tone:#405373 }
+.menu-icon { width:34px; height:34px; display:grid; flex:none; place-items:center; color:var(--tone); background:var(--tile); border-radius:10px; transition:transform .28s }
+.menu-link:is(:hover,:focus-visible) { background:color-mix(in srgb,var(--tile) 52%,white); color:var(--tone) }
+.menu-link:is(:hover,:focus-visible) .menu-icon { transform:translateY(-1px) rotate(-4deg) }
+.menu-link small { display:block; color:#58616b; font-size:13px; font-weight:450; letter-spacing:-.01em; margin-top:3px }
+#menu-teams .menu-link { padding:13px }
+.menu-trial {
+  isolation:isolate; align-self:stretch; display:grid; grid-template-columns:1fr auto; align-items:center; padding:12px 15px 15px;
+  overflow:hidden; background:linear-gradient(144deg,#fffaf0,#f7ebce); border-radius:14px;
+  font-size:14px; font-weight:690; color:#312615; line-height:1.35;
+}
+.menu-trial img {
+  grid-column:1/-1; width:134px; margin:0 auto 10px; mix-blend-mode:multiply;
+  transition:transform .5s cubic-bezier(.16,.66,.22,1);
+}
+.menu-trial small { color:#78521b; font-size:10px; margin-bottom:4px }
+.menu-trial:hover img,.menu-trial:focus-visible img { transform:scale(1.045) translateY(-2px) }
+.menu-trial svg { align-self:end; margin-bottom:2px }
+.drop-lang>button { font-size:13px; font-weight:630; gap:6px }
+#menu-lang { width:172px; inset-inline-end:clamp(139px,17vw,206px); padding:6px; border-radius:16px }
+.language-switcher button {
+  font-size:14px; width:100%; min-height:44px; display:flex; align-items:center; justify-content:space-between;
+  padding-inline:13px; border-radius:11px; letter-spacing:normal;
+}
+.language-switcher button:hover { background:var(--rollover) }
+.language-switcher button[aria-pressed=true] { background:#e7f6ef; color:#096549 }
+@media(max-width:1160px) {
+  .public-bar { width:96%; gap:8px; padding-inline-start:18px }
+  .public-nav { margin-inline-start:0; gap:3px }
+  .nav-page,.drop>button { padding-inline:9px }
+  .nav-page+button { padding-inline:0; min-width:28px }
+  .header-end { gap:6px }
+}
+@media(max-width:960px) {
+  .public-header { padding-top:10px }
+  .public-bar { width:92%; min-height:64px; padding:7px 10px; padding-inline-start:18px; border-radius:19px }
+  .brand-home .agent71-lockup { font-size:21px; gap:3px }
+  .brand-fold { width:38px }
+  .header-demo,.public-nav { display:none }
+  .public-toggle { display:grid; place-items:center; width:44px; height:44px; border-radius:13px; background:#eff4f7 }
+  .public-toggle[aria-expanded=true] { background:#172432; color:white }
+  .public-toggle svg { height:21px }
+  .public-nav.expanded { display:block; position:absolute; top:calc(100% + 7px); inset-inline:0; padding:10px; overscroll-behavior:contain }
+  .public-nav>.drop { flex-wrap:wrap }
+  .public-nav .nav-page,.public-nav .drop>button { font-size:16px; padding:0 14px; min-height:48px }
+  .public-nav .drop>.nav-page { flex:1 }
+  .public-nav .drop>.nav-page+button { min-width:48px; min-height:44px; padding:0; margin-inline-end:2px; background:#f1f5f7 }
+  .public-nav .drop>button:first-child { width:100%; justify-content:space-between; padding-inline-end:17px }
+  .drop-resources>button { position:relative }
+  .drop-resources>button:before { content:""; position:absolute; inset-inline-end:2px; width:48px; height:44px; border-radius:10px; background:#f1f5f7 }
+  .drop-resources>button svg { position:relative }
+  .public-nav .drop>button .lucide-chevron-down { width:18px; height:18px }
+  .public-nav>.drop:hover,.public-nav>.drop:has([aria-expanded=true]) { background:none }
+  .public-nav .drop-list { position:static; box-shadow:none; max-height:none; overflow:visible; border:0; padding:4px; gap:6px }
+  .public-nav #menu-erp,.public-nav #menu-teams,.public-nav #menu-resources { width:100%; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .menu-column { padding:0 }
+  .menu-column strong { padding:9px 10px 6px }
+  .menu-link,#menu-teams .menu-link { padding:6px 9px; min-height:44px; gap:10px }
+  .menu-icon { width:31px; height:31px }
+  .menu-trial { grid-column:1/-1; display:flex; padding:6px 12px; gap:12px; margin-block:4px }
+  .menu-trial img { width:60px; margin:0 }
+  .menu-trial svg { margin-inline-start:auto; align-self:center }
+  .mobile-demo { display:flex; margin:10px 4px 4px }
+  #menu-lang { inset-inline-end:50px }
+}
+@media(max-width:640px) {
+  .public-header { padding-top:8px }
+  .public-bar { width:94%; min-height:56px; border-radius:17px; padding:5px 6px; padding-inline-start:14px }
+  .public-nav #menu-erp,.public-nav #menu-teams,.public-nav #menu-resources { grid-template-columns:minmax(0,1fr) }
+  .public-nav .drop-list { gap:4px }
+  .public-nav .menu-link { padding-block:5px }
+  .menu-icon svg { width:17px }
+  .menu-trial img { width:52px }
+  #menu-teams .menu-link { padding-block:10px }
+  .drop-lang>button { gap:5px; padding-inline:6px }
+  .header-end { gap:4px }
+}
