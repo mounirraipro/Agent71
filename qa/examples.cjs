@@ -144,7 +144,11 @@ async function verify(browser,base,lang,phone) {
 async function run(){
   fs.mkdirSync('qa/evidence',{recursive:true})
   const {website}=await import('../server.js')
-  const server=website({production:false,handleContact:()=>{throw Error('No submissions expected')}})
+  const {contact}=await import('../server/contact.js')
+  const server=website({production:false,handleContact:(req,res)=>{
+    assert.equal(req.method,'GET','Only the contact delivery check is expected')
+    return contact(req,res)
+  }})
   server.listen(0,'127.0.0.1')
   await once(server,'listening')
   const browser=await chromium.launch({channel:'chrome'})
